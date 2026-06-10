@@ -1,0 +1,44 @@
+{
+  "_source": "domain-little-italy, lygon-street-history, unesco-royal-exhibition (see sources.json)",
+  "heritage_landmarks": [
+    {
+      "name": "Royal Exhibition Building & Carlton Gardens",
+      "rank": "Only Australian building with standalone UNESCO World Heritage status",
+      "year_listed": 2004,
+      "year_built": 1880,
+      "area_hectares": 26,
+      "includes": ["Melbourne Museum", "IMAX Cinema", "tennis courts", "playground"]
+    },
+    {
+      "name": "Royal Park",
+      "rank": "Largest open space adjoining Carlton",
+      "area_hectares": 72,
+      "includes": ["Melbourne Zoo"]
+    },
+    {
+      "name": "University of Melbourne",
+      "rank": "Largest single institution / employer in the area",
+      "note": "Drives Carlton's student population, cafe/bookshop economy, and Education and Training being the #1 industry by jobs (see business-economy.json)"
+    }
+  ],
+  "food_culture_history": {
+    "identity": "Lygon Street = 'birthplace of Melbourne's cafe culture', historically Melbourne's 'Little Italy'",
+    "oldest_cafe": {
+      "name": "University Cafe",
+      "established": 1952,
+      "note": "One of Lygon Street's original espresso bars"
+    },
+    "oldest_pizzeria": {
+      "name": "Toto's Pizza House",
+      "established": 1961,
+      "note": "Widely cited as Australia's original pizzeria"
+    },
+    "most_iconic_cafe": {
+      "name": "Brunetti Classico Carlton",
+      "established": 1985,
+      "note": "Still trading at its original Lygon Street location; also currently #1 by indoor seating capacity (see business-economy.json)"
+    },
+    "other_legacy_venues": ["Tiamo", "D.O.C. Espresso", "King & Godfree", "Jimmy Watson's Wine Bar"]
+  },
+  "demographic_shift_note": "Carlton's popular image as 'Little Italy' is historical; the 2021 census shows China as the #1 overseas birthplace, with Italy outside the top 5."
+}

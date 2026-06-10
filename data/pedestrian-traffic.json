@@ -1,0 +1,25 @@
+{
+  "_source": "com-pedestrian-counting-system (see sources.json)",
+  "dataset": "pedestrian-counting-system-monthly-counts-per-hour",
+  "month": "2026-05",
+  "fetched_at": "2026-06-10T03:24:41.487Z",
+  "rankings": {
+    "busiest_carlton_sensor": {
+      "sensor_name": "Lyg309_T",
+      "description": "Lygon St near Grattan St (University of Melbourne end)",
+      "pedestrians_2026-05": 174010
+    }
+  },
+  "sensors": [
+    {
+      "sensor_name": "Lyg309_T",
+      "description": "Lygon St near Grattan St (University of Melbourne end)",
+      "pedestrians_2026-05": 174010
+    },
+    {
+      "sensor_name": "Lyg161_T",
+      "description": "Lygon St near Queensberry St (CBD-facing end)",
+      "pedestrians_2026-05": 142169
+    }
+  ]
+}

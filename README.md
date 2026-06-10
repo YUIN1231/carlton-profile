@@ -1,0 +1,47 @@
+# Carlton Profile
+
+Structured data profile of Carlton, VIC 3053 (Melbourne) — built incrementally,
+mixing fixed historical/census snapshots with live-refreshable open data.
+
+## Files
+
+| File | Kind | Contents |
+|---|---|---|
+| `data/rankings.json` | index | Every "#1 in category" finding, with pointers to source files |
+| `data/demographics.json` | static | 2021 census: population, birthplace, religion, housing, income, house prices |
+| `data/population-history.json` | static | Population by census year 2001-2021, founding year, oldest building |
+| `data/landmarks-and-culture.json` | static | Heritage sites, parks, food culture history (Lygon Street) |
+| `data/education.json` | static | University presence, top-ranked nearby school, largest employer |
+| `data/crime-and-safety.json` | static | Crime rates (Carlton FY2022, Melbourne LGA FY2025) |
+| `data/business-economy.json` | live | CLUE 2024: industries by establishments/jobs, top venues by seating |
+| `data/pedestrian-traffic.json` | live | Monthly pedestrian counts for Lygon St sensors |
+| `data/sources.json` | meta | Provenance — every source URL, retrieval date, what it covers |
+
+## Refreshing live data
+
+```bash
+node scripts/fetch-clue-data.mjs       # business-economy.json (CLUE industries, top venues)
+node scripts/fetch-pedestrian-data.mjs # pedestrian-traffic.json (Lygon St foot traffic)
+```
+
+Both pull from the City of Melbourne Open Data Portal. No API key required.
+
+## Dashboard
+
+```bash
+node dashboard/server.mjs   # http://localhost:5151/
+```
+
+Static no-build dashboard (`dashboard/index.html`) that fetches the JSON in
+`data/` and renders the rankings list plus population/industry/pedestrian
+charts. `dashboard/verify.mjs` is a Playwright smoke test (run
+`npm install playwright && npx playwright install chromium` in `dashboard/`
+first) that screenshots the page and dumps each section's rendered text.
+
+## Next data passes (see `rankings.json#open_questions_for_next_pass`)
+
+- Carlton-specific FY2024/2025 crime figures (suburb-level data currently stops at FY2022)
+- Tram/PTV patronage data for Lygon St / Carlton routes
+- Carlton-specific University of Melbourne staff/building headcount
+- Primary school options and rankings
+- Reconcile the two ABS boundary definitions (postcode 3053 vs SAL Carlton (Vic.))

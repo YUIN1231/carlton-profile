@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Carlton, VIC — Town Profile</title>
+<style>
+  :root {
+    --bg: #111314;
+    --panel: #181b1d;
+    --line: #2c3033;
+    --text: #e9e7e2;
+    --muted: #9aa0a6;
+    --accent: #e0743c; /* single accent: terracotta, nods to Lygon St brick */
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: Georgia, 'Times New Roman', serif;
+    line-height: 1.5;
+  }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, Consolas, monospace; }
+  header {
+    padding: 48px 24px 32px;
+    border-bottom: 1px solid var(--line);
+  }
+  header .eyebrow {
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    color: var(--accent);
+    text-transform: uppercase;
+  }
+  header h1 {
+    margin: 8px 0 4px;
+    font-size: clamp(32px, 6vw, 56px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  header p {
+    color: var(--muted);
+    max-width: 60ch;
+    margin: 0;
+  }
+  main {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 32px 24px 80px;
+  }
+  section { margin-bottom: 48px; }
+  h2 {
+    font-size: 13px;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 8px;
+    margin-bottom: 16px;
+  }
+  .ranking {
+    display: grid;
+    grid-template-columns: 2.5em 1fr auto;
+    gap: 4px 16px;
+    align-items: baseline;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .ranking:last-child { border-bottom: none; }
+  .ranking .num {
+    font-family: 'JetBrains Mono', monospace;
+    color: var(--accent);
+    font-size: 20px;
+    font-weight: 700;
+  }
+  .ranking .category {
+    font-weight: 700;
+    grid-column: 2;
+  }
+  .ranking .value {
+    grid-column: 2;
+    color: var(--muted);
+    font-size: 15px;
+  }
+  .ranking .badge {
+    grid-row: 1 / 3;
+    grid-column: 3;
+    align-self: center;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    padding: 2px 8px;
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    color: var(--muted);
+    height: fit-content;
+    white-space: nowrap;
+  }
+  .badge.live { color: var(--accent); border-color: var(--accent); }
+
+  .bar-row {
+    display: grid;
+    grid-template-columns: 7em 1fr 5em;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 10px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+  }
+  .bar-track {
+    background: var(--panel);
+    border-radius: 3px;
+    height: 18px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+  }
+  .bar-fill {
+    background: var(--accent);
+    height: 100%;
+    border-radius: 2px 0 0 2px;
+  }
+  .bar-row .value-label { text-align: right; color: var(--muted); }
+
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 24px;
+    color: var(--muted);
+    font-size: 13px;
+    text-align: center;
+  }
+  footer a { color: var(--accent); }
+  .loading { color: var(--muted); font-family: 'JetBrains Mono', monospace; font-size: 13px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow mono">Town Profile · Open Data</div>
+  <h1>Carlton, VIC 3053</h1>
+  <p>Every "#1" we could pull from public, historical and live City of Melbourne / ABS data — population, economy, food culture, pedestrian traffic, schools, crime and more.</p>
+</header>
+<main>
+  <section>
+    <h2>The Rankings</h2>
+    <div id="rankings" class="loading">Loading…</div>
+  </section>
+
+  <section>
+    <h2>Population by Census Year</h2>
+    <div id="population" class="loading">Loading…</div>
+  </section>
+
+  <section>
+    <h2>Top Industries by Establishments (2024)</h2>
+    <div id="industries" class="loading">Loading…</div>
+  </section>
+
+  <section>
+    <h2>Lygon St Pedestrian Traffic (latest month)</h2>
+    <div id="pedestrians" class="loading">Loading…</div>
+  </section>
+</main>
+<footer>
+  Data current as of <span id="last-updated"></span> ·
+  Sources: <a href="../data/sources.json" target="_blank">sources.json</a> ·
+  Refresh live data with <code class="mono">scripts/fetch-clue-data.mjs</code> and <code class="mono">scripts/fetch-pedestrian-data.mjs</code>
+</footer>
+<script>
+async function getJSON(path) {
+  const res = await fetch(path);
+  if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`);
+  return res.json();
+}
+
+function barChart(container, rows, { labelKey, valueKey, formatValue = (v) => v.toLocaleString() }) {
+  const max = Math.max(...rows.map((r) => r[valueKey]));
+  container.innerHTML = '';
+  for (const row of rows) {
+    const pct = (row[valueKey] / max) * 100;
+    const div = document.createElement('div');
+    div.className = 'bar-row';
+    div.innerHTML = `
+      <div>${row[labelKey]}</div>
+      <div class="bar-track"><div class="bar-fill" style="width:${pct}%"></div></div>
+      <div class="value-label">${formatValue(row[valueKey])}</div>
+    `;
+    container.appendChild(div);
+  }
+}
+
+(async () => {
+  try {
+    const rankings = await getJSON('../data/rankings.json');
+    document.getElementById('last-updated').textContent = rankings.last_updated;
+
+    const rankingsEl = document.getElementById('rankings');
+    rankingsEl.innerHTML = '';
+    rankings.rankings.forEach((r, i) => {
+      const div = document.createElement('div');
+      div.className = 'ranking';
+      div.innerHTML = `
+        <div class="num">${String(i + 1).padStart(2, '0')}</div>
+        <div class="category">${r.category}</div>
+        <div class="value">${r.value}</div>
+        <div class="badge ${r.kind}">${r.kind === 'live' ? 'LIVE' : 'STATIC'}</div>
+      `;
+      rankingsEl.appendChild(div);
+    });
+  } catch (e) {
+    document.getElementById('rankings').textContent = `Failed to load rankings.json: ${e.message}`;
+  }
+
+  try {
+    const pop = await getJSON('../data/population-history.json');
+    barChart(
+      document.getElementById('population'),
+      pop.population_by_census_year,
+      { labelKey: 'year', valueKey: 'population' }
+    );
+  } catch (e) {
+    document.getElementById('population').textContent = `Failed to load population-history.json: ${e.message}`;
+  }
+
+  try {
+    const biz = await getJSON('../data/business-economy.json');
+    const top6 = biz.industries_by_establishments.slice(0, 6);
+    barChart(
+      document.getElementById('industries'),
+      top6,
+      { labelKey: 'industry', valueKey: 'establishments' }
+    );
+  } catch (e) {
+    document.getElementById('industries').textContent = `Failed to load business-economy.json: ${e.message}`;
+  }
+
+  try {
+    const ped = await getJSON('../data/pedestrian-traffic.json');
+    const key = `pedestrians_${ped.month}`;
+    barChart(
+      document.getElementById('pedestrians'),
+      ped.sensors,
+      { labelKey: 'description', valueKey: key }
+    );
+  } catch (e) {
+    document.getElementById('pedestrians').textContent = `Failed to load pedestrian-traffic.json: ${e.message}`;
+  }
+})();
+</script>
+</body>
+</html>

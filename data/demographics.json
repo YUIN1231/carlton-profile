@@ -1,0 +1,39 @@
+{
+  "_source": "abs-census-2021, yip-suburb-profile (see sources.json)",
+  "as_of": "2021 census / mid-2025 property data",
+  "population": {
+    "total_3053_postcode": 16055,
+    "total_2016": 18535,
+    "change_2016_to_2021_pct": -13.4,
+    "median_age": 28,
+    "predominant_age_group": "20-29"
+  },
+  "birthplace_and_language": {
+    "born_overseas_pct": 55,
+    "speaks_other_language_at_home_pct": 48,
+    "largest_overseas_birthplace": {
+      "country": "China",
+      "share_pct": 10,
+      "note": "Italy no longer in top 5 as of 2021 census, despite Carlton's 'Little Italy' reputation"
+    }
+  },
+  "religion": {
+    "largest_group": "No religion / secular beliefs",
+    "share_pct": 56.8
+  },
+  "housing": {
+    "flats_apartments_3plus_storeys_pct": 82,
+    "renting_households_pct": 68,
+    "median_house_price_aud": 1761500,
+    "median_house_price_yoy_pct": 24.0,
+    "median_house_price_as_of": "2025-Q2",
+    "median_unit_price_aud": 332500,
+    "median_unit_price_yoy_pct": -19.9
+  },
+  "income": {
+    "median_personal_weekly_aud": 659,
+    "median_personal_annual_aud_approx": 34300,
+    "median_household_weekly_aud": 1292,
+    "median_family_weekly_aud": 2066
+  }
+}

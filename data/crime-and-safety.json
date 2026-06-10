@@ -1,0 +1,31 @@
+{
+  "_source": "crime-stats-2022-summary, melbourne-lga-crime-2025 (see sources.json)",
+  "_note": "Suburb-level data for Carlton is only confirmed up to FY2022 in available secondary sources. For current figures, query the Crime Statistics Agency Victoria 'Latest crime data by area' tool directly (data.crimestatistics.vic.gov.au) — not yet wired up as a live source here.",
+  "carlton_suburb_fy2022": {
+    "incidents_per_100k": 14872,
+    "yoy_change_pct": 26,
+    "victimisation_odds": "1 in 7 (vs Victoria average 1 in 19)",
+    "safety_percentile": 8,
+    "safety_percentile_meaning": "92% of Victorian suburbs are safer than Carlton",
+    "most_common_offence": "Steal from motor vehicle",
+    "most_common_violent_offence": "Assault",
+    "most_common_property_offence": "Theft"
+  },
+  "melbourne_lga_fy2025": {
+    "incidents_per_100k": 17792.1,
+    "yoy_change_pct": 21.3,
+    "rank": "Highest criminal incident rate of any LGA in Victoria",
+    "note": "Carlton sits within the Melbourne LGA; this is the broader municipality figure, not Carlton-specific."
+  },
+  "rankings": {
+    "highest_crime_lga_containing_carlton": {
+      "lga": "Melbourne",
+      "incidents_per_100k_fy2025": 17792.1,
+      "note": "#1 of all Victorian LGAs by incident rate"
+    },
+    "carlton_safety_percentile_fy2022": 8
+  },
+  "open_questions_for_next_pass": [
+    "Pull Carlton-specific FY2024/FY2025 figures directly from the Crime Statistics Agency Victoria data API/CSV download"
+  ]
+}

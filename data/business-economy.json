@@ -1,0 +1,219 @@
+{
+  "_source": "com-clue-cafes-restaurants, com-clue-business-jobs (see sources.json)",
+  "clue_small_area": "Carlton",
+  "census_year": "2024",
+  "fetched_at": "2026-06-10T03:19:43.331Z",
+  "rankings": {
+    "top_industry_by_establishments": {
+      "industry": "Food and Beverage Services",
+      "establishments": 244
+    },
+    "top_industry_by_jobs": {
+      "industry": "Education and Training",
+      "jobs": 7756
+    },
+    "top_venue_by_seats": {
+      "trading_name": "Brunetti Classico Carlton",
+      "business_address": "Shop 17-18, 368-384 Lygon Street CARLTON VIC 3053",
+      "industry_anzsic4_description": "Cafes and Restaurants",
+      "seating_type": "Seats - Indoor",
+      "number_of_seats": 300
+    }
+  },
+  "cafes_restaurants_bars": {
+    "total_seating_records": 385,
+    "top_10_by_seats": [
+      {
+        "trading_name": "Brunetti Classico Carlton",
+        "business_address": "Shop 17-18, 368-384 Lygon Street CARLTON VIC 3053",
+        "industry_anzsic4_description": "Cafes and Restaurants",
+        "seating_type": "Seats - Indoor",
+        "number_of_seats": 300
+      },
+      {
+        "trading_name": "Ballers Clubhouse",
+        "business_address": "171-175 Elgin Street CARLTON VIC 3053",
+        "industry_anzsic4_description": "Pubs, Taverns and Bars",
+        "seating_type": "Seats - Indoor",
+        "number_of_seats": 300
+      },
+      {
+        "trading_name": "Johnny, Vince And Sam's",
+        "business_address": "Ground 306-308 Lygon Street CARLTON VIC 3053",
+        "industry_anzsic4_description": "Cafes and Restaurants",
+        "seating_type": "Seats - Indoor",
+        "number_of_seats": 225
+      },
+      {
+        "trading_name": "Il Gambero",
+        "business_address": "166-168 Lygon Street CARLTON VIC 3053",
+        "industry_anzsic4_description": "Cafes and Restaurants",
+        "seating_type": "Seats - Indoor",
+        "number_of_seats": 221
+      },
+      {
+        "trading_name": "Market Cafe / Station Cafe / Mercury Restaurant",
+        "business_address": "Restaurant 11 Nicholson Street CARLTON VIC 3053",
+        "industry_anzsic4_description": "Cafes and Restaurants",
+        "seating_type": "Seats - Indoor",
+        "number_of_seats": 215
+      },
+      {
+        "trading_name": "King & Godfree",
+        "business_address": "293 Lygon Street CARLTON VIC 3053",
+        "industry_anzsic4_description": "Cafes and Restaurants",
+        "seating_type": "Seats - Indoor",
+        "number_of_seats": 200
+      },
+      {
+        "trading_name": "Graduate Union Of The University Of Melbourne Inc",
+        "business_address": "230-234 Leicester Street CARLTON VIC 3053",
+        "industry_anzsic4_description": "Accommodation",
+        "seating_type": "Seats - Indoor",
+        "number_of_seats": 200
+      },
+      {
+        "trading_name": "Panda Hot Pot",
+        "business_address": "96-100 Victoria Street CARLTON VIC 3053",
+        "industry_anzsic4_description": "Cafes and Restaurants",
+        "seating_type": "Seats - Indoor",
+        "number_of_seats": 198
+      },
+      {
+        "trading_name": "Di Stasio Pizzeria",
+        "business_address": "Part Ground 224 Faraday Street CARLTON VIC 3053",
+        "industry_anzsic4_description": "Cafes and Restaurants",
+        "seating_type": "Seats - Indoor",
+        "number_of_seats": 170
+      },
+      {
+        "trading_name": "Copperwood",
+        "business_address": "316-318 Lygon Street CARLTON VIC 3053",
+        "industry_anzsic4_description": "Cafes and Restaurants",
+        "seating_type": "Seats - Indoor",
+        "number_of_seats": 160
+      }
+    ]
+  },
+  "industries_by_establishments": [
+    {
+      "industry": "Food and Beverage Services",
+      "establishments": 244,
+      "jobs": 2318,
+      "jobs_has_undisclosed": false
+    },
+    {
+      "industry": "Other Services",
+      "establishments": 118,
+      "jobs": 1290,
+      "jobs_has_undisclosed": true
+    },
+    {
+      "industry": "Retail Trade",
+      "establishments": 109,
+      "jobs": 724,
+      "jobs_has_undisclosed": false
+    },
+    {
+      "industry": "Health Care and Social Assistance",
+      "establishments": 107,
+      "jobs": 2876,
+      "jobs_has_undisclosed": false
+    },
+    {
+      "industry": "Business Services",
+      "establishments": 101,
+      "jobs": 1473,
+      "jobs_has_undisclosed": true
+    },
+    {
+      "industry": "Education and Training",
+      "establishments": 94,
+      "jobs": 7756,
+      "jobs_has_undisclosed": false
+    },
+    {
+      "industry": "Accommodation",
+      "establishments": 78,
+      "jobs": 534,
+      "jobs_has_undisclosed": false
+    },
+    {
+      "industry": "Arts and Recreation Services",
+      "establishments": 49,
+      "jobs": 454,
+      "jobs_has_undisclosed": true
+    },
+    {
+      "industry": "Manufacturing",
+      "establishments": 22,
+      "jobs": 89,
+      "jobs_has_undisclosed": true
+    },
+    {
+      "industry": "Finance and Insurance",
+      "establishments": 21,
+      "jobs": 230,
+      "jobs_has_undisclosed": false
+    },
+    {
+      "industry": "Electricity, Gas, Water and Waste Services",
+      "establishments": 15,
+      "jobs": 0,
+      "jobs_has_undisclosed": true
+    },
+    {
+      "industry": "Information Media and Telecommunications",
+      "establishments": 14,
+      "jobs": 344,
+      "jobs_has_undisclosed": true
+    },
+    {
+      "industry": "Real Estate Services",
+      "establishments": 14,
+      "jobs": 57,
+      "jobs_has_undisclosed": true
+    },
+    {
+      "industry": "Admin and Support Services",
+      "establishments": 10,
+      "jobs": 92,
+      "jobs_has_undisclosed": true
+    },
+    {
+      "industry": "Wholesale Trade",
+      "establishments": 10,
+      "jobs": 41,
+      "jobs_has_undisclosed": true
+    },
+    {
+      "industry": "Construction",
+      "establishments": 10,
+      "jobs": 52,
+      "jobs_has_undisclosed": true
+    },
+    {
+      "industry": "Public Administration and Safety",
+      "establishments": 9,
+      "jobs": 44,
+      "jobs_has_undisclosed": true
+    },
+    {
+      "industry": "Rental and Hiring Services",
+      "establishments": 3,
+      "jobs": 15,
+      "jobs_has_undisclosed": false
+    },
+    {
+      "industry": "Transport, Postal and Storage",
+      "establishments": 3,
+      "jobs": 14,
+      "jobs_has_undisclosed": false
+    }
+  ],
+  "totals": {
+    "establishments": 1031,
+    "jobs_disclosed": 18403,
+    "note": "jobs_disclosed excludes large-business categories where ABS/CLUE withholds exact counts (jobs_has_undisclosed: true)"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "_source": "wikipedia-carlton-vic, university-of-melbourne-search (see sources.json)",
+  "university_presence": {
+    "claim": "One of Australia's highest concentrations of university students, due to proximity to three major institutions",
+    "institutions": [
+      "University of Melbourne (Parkville campus, with buildings extending into Carlton)",
+      "RMIT University (City campus)",
+      "Melbourne Business School"
+    ],
+    "residents_currently_attending_university_pct": 72.7
+  },
+  "rankings": {
+    "largest_single_employer_nearby": {
+      "name": "University of Melbourne",
+      "approx_staff": 22000,
+      "as_of": "2026-04",
+      "caveat": "Staff figure is university-wide across ~55 locations (Parkville campus + Carlton-area buildings + others), not a Carlton-only headcount. No source breaks out a Carlton-specific employee count."
+    },
+    "highest_ranked_nearby_state_secondary_school": {
+      "name": "Princes Hill Secondary College",
+      "note": "Continuation of a Lygon Street, North Carlton school established in the 1860s",
+      "vce_rank_2018": 14,
+      "rank_basis": "out of all Victorian state secondary schools by VCE results"
+    }
+  }
+}

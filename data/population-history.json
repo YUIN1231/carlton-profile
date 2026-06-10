@@ -1,0 +1,24 @@
+{
+  "_source": "wikipedia-carlton-vic (see sources.json)",
+  "_note": "Figures are for the Carlton (Vic.) Statistical Area Level / suburb boundary, which differs slightly from the postcode-3053 figures used in demographics.json — both report 16,055 for 2021 so they're consistent at that point, but other 2021 percentages differ slightly between the two boundary definitions. Treat as broadly comparable, not identical.",
+  "population_by_census_year": [
+    { "year": 2001, "population": 9966 },
+    { "year": 2006, "population": 12050, "change_pct": 20.9 },
+    { "year": 2011, "population": 13509, "change_pct": 12.1 },
+    { "year": 2016, "population": 18535, "change_pct": 37.2 },
+    { "year": 2021, "population": 16055, "change_pct": -13.4 }
+  ],
+  "rankings": {
+    "fastest_growth_period": { "period": "2011-2016", "change_pct": 37.2, "note": "likely driven by international-student housing boom" },
+    "only_decline_period": { "period": "2016-2021", "change_pct": -13.4, "note": "likely COVID-era international student drop" },
+    "lowest_recorded_population_this_century": { "year": 2001, "population": 9966 }
+  },
+  "founding": {
+    "established": 1851,
+    "context": "Coincided with the Victorian gold rush"
+  },
+  "oldest_surviving_building": {
+    "name": "St George's Catholic Church",
+    "built": 1855
+  }
+}

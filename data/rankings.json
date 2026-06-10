@@ -1,0 +1,134 @@
+{
+  "_comment": "Top-level index of every '#1 in category' finding for Carlton, VIC. Each entry points to the source file with full detail. Regenerate the 'live' entries with scripts/fetch-clue-data.mjs.",
+  "suburb": "Carlton, VIC 3053",
+  "last_updated": "2026-06-10",
+  "rankings": [
+    {
+      "category": "population (postcode 3053)",
+      "value": "16,055 people (2021)",
+      "kind": "static",
+      "source_file": "demographics.json#population"
+    },
+    {
+      "category": "largest overseas birthplace",
+      "value": "China (10% of residents) — overtook Italy, which is now outside the top 5",
+      "kind": "static",
+      "source_file": "demographics.json#birthplace_and_language"
+    },
+    {
+      "category": "largest religious group",
+      "value": "No religion / secular beliefs (56.8%)",
+      "kind": "static",
+      "source_file": "demographics.json#religion"
+    },
+    {
+      "category": "dominant housing type",
+      "value": "Flats/apartments 3+ storeys (82% of dwellings)",
+      "kind": "static",
+      "source_file": "demographics.json#housing"
+    },
+    {
+      "category": "median house price",
+      "value": "AUD 1,761,500 (2025-Q2, +24% YoY)",
+      "kind": "static",
+      "source_file": "demographics.json#housing"
+    },
+    {
+      "category": "top industry by number of businesses",
+      "value": "Food and Beverage Services — 244 establishments (2024)",
+      "kind": "live",
+      "source_file": "business-economy.json#rankings.top_industry_by_establishments"
+    },
+    {
+      "category": "top industry by jobs",
+      "value": "Education and Training — 7,756 jobs (2024), driven by University of Melbourne",
+      "kind": "live",
+      "source_file": "business-economy.json#rankings.top_industry_by_jobs"
+    },
+    {
+      "category": "venue with most seats",
+      "value": "Brunetti Classico Carlton — 300 indoor seats (tied with Ballers Clubhouse), 2024",
+      "kind": "live",
+      "source_file": "business-economy.json#rankings.top_venue_by_seats"
+    },
+    {
+      "category": "oldest cafe still trading",
+      "value": "University Cafe (est. 1952)",
+      "kind": "static",
+      "source_file": "landmarks-and-culture.json#food_culture_history.oldest_cafe"
+    },
+    {
+      "category": "oldest pizzeria (Australia-wide claim)",
+      "value": "Toto's Pizza House (est. 1961)",
+      "kind": "static",
+      "source_file": "landmarks-and-culture.json#food_culture_history.oldest_pizzeria"
+    },
+    {
+      "category": "only UNESCO World Heritage building in Carlton (and one of few in Australia)",
+      "value": "Royal Exhibition Building & Carlton Gardens (listed 2004, built 1880)",
+      "kind": "static",
+      "source_file": "landmarks-and-culture.json#heritage_landmarks"
+    },
+    {
+      "category": "largest adjoining open space",
+      "value": "Royal Park — 72 hectares (incl. Melbourne Zoo)",
+      "kind": "static",
+      "source_file": "landmarks-and-culture.json#heritage_landmarks"
+    },
+    {
+      "category": "longest population growth streak",
+      "value": "2001-2016, peaking at +37.2% growth in 2011-2016 (international student housing boom), before a -13.4% drop 2016-2021 (COVID)",
+      "kind": "static",
+      "source_file": "population-history.json#population_by_census_year"
+    },
+    {
+      "category": "founding year",
+      "value": "1851, during the Victorian gold rush",
+      "kind": "static",
+      "source_file": "population-history.json#founding"
+    },
+    {
+      "category": "oldest surviving building",
+      "value": "St George's Catholic Church (built 1855)",
+      "kind": "static",
+      "source_file": "population-history.json#oldest_surviving_building"
+    },
+    {
+      "category": "highest-ranked nearby state secondary school (VCE)",
+      "value": "Princes Hill Secondary College — ranked 14th of all VIC state secondaries (2018)",
+      "kind": "static",
+      "source_file": "education.json#rankings.highest_ranked_nearby_state_secondary_school"
+    },
+    {
+      "category": "largest single employer in the area",
+      "value": "University of Melbourne — approx. 22,000 staff university-wide (2026-04); no Carlton-only breakdown available",
+      "kind": "static",
+      "source_file": "education.json#rankings.largest_single_employer_nearby"
+    },
+    {
+      "category": "busiest pedestrian location in Carlton",
+      "value": "Lygon St near Grattan St (sensor Lyg309_T) — 174,010 pedestrians in May 2026, ahead of Lygon St near Queensberry St (142,169)",
+      "kind": "live",
+      "source_file": "pedestrian-traffic.json#rankings.busiest_carlton_sensor"
+    },
+    {
+      "category": "highest-crime LGA containing Carlton",
+      "value": "Melbourne LGA — 17,792.1 incidents per 100,000 (year ending 2025-03, +21.3% YoY), the highest of any Victorian LGA",
+      "kind": "static",
+      "source_file": "crime-and-safety.json#rankings.highest_crime_lga_containing_carlton"
+    },
+    {
+      "category": "Carlton suburb safety percentile (FY2022, most recent suburb-level figure found)",
+      "value": "8th percentile — 92% of Victorian suburbs are safer than Carlton",
+      "kind": "static",
+      "source_file": "crime-and-safety.json#rankings.carlton_safety_percentile_fy2022"
+    }
+  ],
+  "open_questions_for_next_pass": [
+    "Carlton-specific FY2024/2025 crime figures direct from Crime Statistics Agency Victoria (suburb-level data currently stops at FY2022 in available sources)",
+    "Tram/PTV patronage data for Lygon St / Carlton routes",
+    "Carlton-specific University of Melbourne staff/building headcount (currently only have university-wide total)",
+    "Primary school options and rankings (only secondary covered so far)",
+    "Reconcile the two slightly different ABS boundary definitions for Carlton (postcode 3053 vs SAL Carlton (Vic.)) noted in population-history.json"
+  ]
+}

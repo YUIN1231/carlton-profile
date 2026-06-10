@@ -1,0 +1,119 @@
+{
+  "_comment": "Provenance for all data in this project. 'kind' = static (fixed snapshot, won't change) | live (re-fetchable via scripts/, may change over time)",
+  "sources": [
+    {
+      "id": "abs-census-2021",
+      "kind": "static",
+      "title": "2021 Carlton (Vic.), Census All persons QuickStats",
+      "publisher": "Australian Bureau of Statistics",
+      "url": "https://www.abs.gov.au/census/find-census-data/quickstats/2021/SAL20495",
+      "retrieved": "2026-06-10",
+      "covers": "demographics.json"
+    },
+    {
+      "id": "yip-suburb-profile",
+      "kind": "static",
+      "title": "Carlton, VIC 3053: Suburb Profile & Property Report",
+      "publisher": "Your Investment Property Magazine",
+      "url": "https://www.yourinvestmentpropertymag.com.au/top-suburbs/vic/3053-carlton",
+      "retrieved": "2026-06-10",
+      "covers": "demographics.json (income, house prices)"
+    },
+    {
+      "id": "domain-little-italy",
+      "kind": "static",
+      "title": "Carlton: Melbourne's Little Italy still serving nostalgia, Aperol and city-edge living",
+      "publisher": "Domain",
+      "url": "https://www.domain.com.au/news/carlton-neighbourhoods-1438013/",
+      "retrieved": "2026-06-10",
+      "covers": "landmarks-and-culture.json (demographic shift, Chinese now largest birthplace group)"
+    },
+    {
+      "id": "lygon-street-history",
+      "kind": "static",
+      "title": "History of Lygon Street",
+      "publisher": "lygonstreet.com.au",
+      "url": "https://lygonstreet.com.au/history-of-lygon-street/",
+      "retrieved": "2026-06-10",
+      "covers": "landmarks-and-culture.json (food culture history)"
+    },
+    {
+      "id": "unesco-royal-exhibition",
+      "kind": "static",
+      "title": "Royal Exhibition Building and Carlton Gardens",
+      "publisher": "UNESCO World Heritage Centre",
+      "url": "https://whc.unesco.org/en/list/1131/",
+      "retrieved": "2026-06-10",
+      "covers": "landmarks-and-culture.json (heritage)"
+    },
+    {
+      "id": "com-clue-cafes-restaurants",
+      "kind": "live",
+      "title": "Cafe, restaurant, bistro seats (CLUE)",
+      "publisher": "City of Melbourne Open Data Portal",
+      "url": "https://data.melbourne.vic.gov.au/explore/dataset/cafes-and-restaurants-with-seating-capacity/",
+      "api": "https://data.melbourne.vic.gov.au/api/explore/v2.1/catalog/datasets/cafes-and-restaurants-with-seating-capacity/records",
+      "filter": "clue_small_area=\"Carlton\"",
+      "retrieved": "2026-06-10",
+      "covers": "business-economy.json (top venues by seating)"
+    },
+    {
+      "id": "com-clue-business-jobs",
+      "kind": "live",
+      "title": "Business establishments and jobs data by business size and CLUE industry in small areas",
+      "publisher": "City of Melbourne Open Data Portal",
+      "url": "https://data.melbourne.vic.gov.au/explore/dataset/business-establishments-and-jobs-data-by-business-size-and-clue-industry/",
+      "api": "https://data.melbourne.vic.gov.au/api/explore/v2.1/catalog/datasets/business-establishments-and-jobs-data-by-business-size-and-clue-industry/records",
+      "filter": "clue_small_area=\"Carlton\"",
+      "retrieved": "2026-06-10",
+      "covers": "business-economy.json (industry breakdown, jobs)"
+    },
+    {
+      "id": "com-pedestrian-counting-system",
+      "kind": "live",
+      "title": "Pedestrian Counting System - Monthly (counts per hour)",
+      "publisher": "City of Melbourne Open Data Portal",
+      "url": "https://data.melbourne.vic.gov.au/explore/dataset/pedestrian-counting-system-monthly-counts-per-hour/",
+      "api": "https://data.melbourne.vic.gov.au/api/explore/v2.1/catalog/datasets/pedestrian-counting-system-monthly-counts-per-hour/records",
+      "filter": "sensor_name in (Lyg309_T, Lyg161_T) — Lygon St sensors located via lat/lon bounding box around Carlton",
+      "retrieved": "2026-06-10",
+      "covers": "pedestrian-traffic.json"
+    },
+    {
+      "id": "wikipedia-carlton-vic",
+      "kind": "static",
+      "title": "Carlton, Victoria",
+      "publisher": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Carlton,_Victoria",
+      "retrieved": "2026-06-10",
+      "covers": "population-history.json, education.json"
+    },
+    {
+      "id": "crime-stats-2022-summary",
+      "kind": "static",
+      "title": "Crime & Disadvantage Carlton Vic 3053",
+      "publisher": "Microburbs",
+      "url": "https://www.microburbs.com.au/Crime-Disadvantage/Carlton-(Vic.)",
+      "retrieved": "2026-06-10",
+      "covers": "crime-and-safety.json (carlton_suburb_fy2022)"
+    },
+    {
+      "id": "melbourne-lga-crime-2025",
+      "kind": "static",
+      "title": "Crime statistics roundup citing Crime Statistics Agency Victoria, year ending March 2025",
+      "publisher": "aggregated web search (CSA Victoria as primary source)",
+      "url": "https://www.crimestatistics.vic.gov.au/crime-statistics/latest-crime-data-by-area",
+      "retrieved": "2026-06-10",
+      "covers": "crime-and-safety.json (melbourne_lga_fy2025)"
+    },
+    {
+      "id": "university-of-melbourne-search",
+      "kind": "static",
+      "title": "University of Melbourne staff numbers (web search aggregate)",
+      "publisher": "various (Wikipedia, SignalHire, LeadIQ)",
+      "url": "https://en.wikipedia.org/wiki/University_of_Melbourne",
+      "retrieved": "2026-06-10",
+      "covers": "education.json (largest_single_employer_nearby)"
+    }
+  ]
+}
