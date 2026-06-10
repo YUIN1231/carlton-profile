@@ -26,6 +26,37 @@ node scripts/fetch-pedestrian-data.mjs # pedestrian-traffic.json (Lygon St foot 
 
 Both pull from the City of Melbourne Open Data Portal. No API key required.
 
+## Place review "interviews"
+
+Treats a place's accumulated Google Maps reviews as an interview transcript:
+who goes there, the vibe, recurring praise/complaints — without doing any
+live interviews. Genre-agnostic: cafes, restaurants, shops, services — any
+place in Carlton with Google Maps reviews can be added.
+
+```bash
+cp .env.example .env   # fill in APIFY_API_TOKEN and ANTHROPIC_API_KEY
+
+node scripts/fetch-place-reviews.mjs <slug>     # one place, e.g. brunetti-classico-carlton
+node scripts/fetch-place-reviews.mjs            # all places in data/places.json
+
+node scripts/interview-place.mjs <slug>         # summarize one place's reviews
+```
+
+| File | Contents |
+|---|---|
+| `data/places.json` | Target place list (name, category, address, search query) — add more entries of any genre to expand coverage |
+| `data/place-reviews/<slug>.json` | Raw reviews pulled via Apify's Google Maps Reviews Scraper |
+| `data/place-profiles/<slug>.json` | Claude-generated "interview" profile per place |
+
+`data/place-reviews/` is gitignored — it contains real reviewer names, photo
+URLs and profile links from Google Maps, which shouldn't be bulk-republished
+in a public repo. Run `fetch-place-reviews.mjs` locally to regenerate it;
+`data/place-profiles/` (anonymized analysis) is the only output that's committed.
+
+Cost: Apify's `solidcode/google-maps-reviews-scraper` is ~$0.25 per 1,000
+reviews — at 100 reviews/place x 8 places that's ~$0.20, well within the
+free $5/month Apify credit. Claude calls use Haiku and are negligible.
+
 ## Dashboard
 
 ```bash

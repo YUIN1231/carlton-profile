@@ -1,0 +1,27 @@
+{
+  "slug": "mercury-restaurant",
+  "name": "Market Cafe / Station Cafe / Mercury Restaurant",
+  "generated_at": "2026-06-11T00:00:00.000Z",
+  "review_count": 5,
+  "interview": {
+    "who_goes_there": "Melbourne Museum内に立地しているため、博物館を訪れた来館者(予約をして訪れるグループ含む)が中心と推測される。レビュー件数が非常に少なく、客層についての情報は限定的。",
+    "atmosphere": "レビュー内では雰囲気そのものについての具体的な言及はなく、主にオペレーション面の問題が語られている。",
+    "strengths": [
+      "1件のみ「初めての来店で素晴らしい接客だった」という好意的な評価あり"
+    ],
+    "weaknesses": [
+      "予約していたにも関わらず長時間案内されず、注文した4人分のパスタのうち1人分が最後まで提供されなかったという深刻なクレーム",
+      "スタッフ不足により案内・配膳・テーブルの片付けが追いつかず、空席があるのに案内されず諦めて帰った客がいる",
+      "支払い時にiPadでの操作に複数のスタッフが手間取り、非常に時間がかかった",
+      "スーパーバイザーとみられるスタッフの対応が「失礼だった」という指摘"
+    ],
+    "busy_times_or_waits": "予約客でも長時間着席できない、注文品が来ない、会計に長時間かかるなど、スタッフ不足を背景にした待ち時間の問題が複数報告されている。",
+    "price_perception": "価格に関する直接的な言及はレビュー内に見られない。",
+    "notable_quotes": [
+      "We had a booking. As we waited a very long time to be seated... 3 meals arrived. Mine did not. And it NEVER did!... I really wanted to warn the long queue of people waiting to be seated. Don't do it!! Never ever again. This eatery is inside Melbourne Museum! What a shame.",
+      "So understaffed that we waited 5 mins and didn't get hosted. Left because we had to wait to be seated (there were empty tables). Tables were filthy as there was nobody to clean them. Note to management: this is what understaffing gets you",
+      "Amazing first time here and excellent customer service."
+    ],
+    "summary": "レビュー件数は少ないが、直近の投稿はスタッフ不足によるオペレーション上の深刻な問題(長時間の放置・未提供の注文・会計の遅延)を訴える内容が大半を占めている。"
+  }
+}

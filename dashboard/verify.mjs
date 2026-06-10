@@ -12,7 +12,7 @@ await page.waitForTimeout(1000); // let fetches resolve
 
 await page.screenshot({ path: 'screenshot.png', fullPage: true });
 
-const sections = ['rankings', 'population', 'industries', 'pedestrians'];
+const sections = ['rankings', 'population', 'industries', 'pedestrians', 'places'];
 for (const id of sections) {
   const text = await page.locator(`#${id}`).innerText();
   console.log(`--- #${id} (${text.length} chars) ---`);

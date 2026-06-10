@@ -129,6 +129,57 @@
   }
   footer a { color: var(--accent); }
   .loading { color: var(--muted); font-family: 'JetBrains Mono', monospace; font-size: 13px; }
+
+  .section-intro { color: var(--muted); font-size: 14px; margin: -8px 0 16px; max-width: 60ch; }
+  .place-card {
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    padding: 20px;
+    margin-bottom: 16px;
+  }
+  .place-card h3 {
+    margin: 0 0 8px;
+    font-size: 20px;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .place-card .review-count {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--muted);
+    white-space: nowrap;
+  }
+  .place-card .summary { margin: 8px 0 12px; }
+  .place-card .who, .place-card .atmosphere { color: var(--muted); font-size: 14px; margin: 4px 0; }
+  .place-card .who strong, .place-card .atmosphere strong { color: var(--text); }
+  .place-pros-cons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 12px 0;
+  }
+  .place-pros-cons h4 {
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 6px;
+  }
+  .place-pros-cons ul { margin: 0; padding-left: 18px; font-size: 14px; }
+  .place-pros-cons li { margin-bottom: 4px; }
+  .place-quote {
+    border-left: 2px solid var(--accent);
+    padding-left: 12px;
+    margin: 12px 0 0;
+    font-style: italic;
+    color: var(--muted);
+    font-size: 14px;
+  }
+  @media (max-width: 600px) {
+    .place-pros-cons { grid-template-columns: 1fr; }
+  }
 </style>
 </head>
 <body>
@@ -157,6 +208,12 @@
     <h2>Lygon St Pedestrian Traffic (latest month)</h2>
     <div id="pedestrians" class="loading">Loading…</div>
   </section>
+
+  <section>
+    <h2>Carlton Places — Review "Interviews"</h2>
+    <p class="section-intro">No live interviews — each profile is synthesized only from that place's past Google Maps reviews (any genre: cafes, restaurants, shops, services): who actually goes there, the vibe, and what keeps coming up as praise or complaints.</p>
+    <div id="places" class="loading">Loading…</div>
+  </section>
 </main>
 <footer>
   Data current as of <span id="last-updated"></span> ·
@@ -168,6 +225,10 @@ async function getJSON(path) {
   const res = await fetch(path);
   if (!res.ok) throw new Error(`${path}: HTTP ${res.status}`);
   return res.json();
+}
+
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
 
 function barChart(container, rows, { labelKey, valueKey, formatValue = (v) => v.toLocaleString() }) {
@@ -241,6 +302,41 @@ function barChart(container, rows, { labelKey, valueKey, formatValue = (v) => v.
     );
   } catch (e) {
     document.getElementById('pedestrians').textContent = `Failed to load pedestrian-traffic.json: ${e.message}`;
+  }
+
+  try {
+    const { places } = await getJSON('../data/places.json');
+    const profiles = await Promise.all(
+      places.map((p) => getJSON(`../data/place-profiles/${p.slug}.json`).catch(() => null))
+    );
+    const placesEl = document.getElementById('places');
+    placesEl.innerHTML = '';
+    profiles.filter(Boolean).forEach((p) => {
+      const iv = p.interview;
+      const list = (items) => (items ?? []).map((s) => `<li>${escapeHtml(s)}</li>`).join('');
+      const card = document.createElement('div');
+      card.className = 'place-card';
+      card.innerHTML = `
+        <h3>${escapeHtml(p.name)}<span class="review-count">${p.review_count} reviews</span></h3>
+        <p class="who"><strong>Who goes there</strong> — ${escapeHtml(iv.who_goes_there ?? '—')}</p>
+        <p class="atmosphere"><strong>Atmosphere</strong> — ${escapeHtml(iv.atmosphere ?? '—')}</p>
+        <p class="summary">${escapeHtml(iv.summary ?? '')}</p>
+        <div class="place-pros-cons">
+          <div>
+            <h4>Strengths</h4>
+            <ul>${list(iv.strengths)}</ul>
+          </div>
+          <div>
+            <h4>Weaknesses</h4>
+            <ul>${list(iv.weaknesses)}</ul>
+          </div>
+        </div>
+        ${iv.notable_quotes?.[0] ? `<blockquote class="place-quote">"${escapeHtml(iv.notable_quotes[0])}"</blockquote>` : ''}
+      `;
+      placesEl.appendChild(card);
+    });
+  } catch (e) {
+    document.getElementById('places').textContent = `Failed to load place profiles: ${e.message}`;
   }
 })();
 </script>

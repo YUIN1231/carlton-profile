@@ -1,0 +1,31 @@
+{
+  "slug": "il-gambero",
+  "name": "Il Gambero",
+  "generated_at": "2026-06-11T00:00:00.000Z",
+  "review_count": 39,
+  "interview": {
+    "who_goes_there": "「30年通っている」「50周年を迎えるCarltonの老舗」といった長年の常連が多い一方、Lygon Stを歩いていて匂いに誘われて入る通りすがりの客や、海外(フランス語・オランダ語のレビューあり)からの旅行者、家族でのお祝いの席として利用するグループも見られる。",
+    "atmosphere": "「足を踏み入れた瞬間から本場イタリアを感じる」と評される温かく賑やかな雰囲気が好評な一方、「内装が古びていて薄暗い(dingy)」「グラスが汚れていた」「テーブルがベタついていた」という厳しい指摘も近年のレビューに見られ、評価が二極化している。",
+    "strengths": [
+      "ピザ・パスタ(特にラムラグーやカルボナーラ)の品質と量への高評価が多数",
+      "Emmaなど特定スタッフを名指しした丁寧で親切な接客への賞賛",
+      "「reasonable price」「good prices」とコストパフォーマンスを評価する声が一貫して多い",
+      "海外からの旅行者にも対応できる接客(食事制限への配慮など)"
+    ],
+    "weaknesses": [
+      "メインが提供されるまで1時間近くかかったという複数の報告(料理を出す前に感想を聞かれるなど『忘れられている』印象)",
+      "1つ星レビューで接客態度の悪さ(無愛想・高圧的なスタッフ、大声で対応する様子)が複数報告されている",
+      "ハラール対応について電話で問い合わせた際、店員の対応が高圧的だったという苦情",
+      "閉店時間(日曜14:30など)がオンラインで明記されておらず、まだ着席客がいる中で入店を断られたという苦情",
+      "曜日(木曜)やシェフによってパスタの量が極端に小さくなるとの常連からの指摘"
+    ],
+    "busy_times_or_waits": "混雑時でなくてもパスタ・リゾットの提供に1時間近くかかったという報告があり、スタッフ不足(2人体制)が要因として挙げられている。",
+    "price_perception": "全体として「reasonable」「good prices」と好意的な評価が多く、コストパフォーマンスは強みとして繰り返し言及されている。",
+    "notable_quotes": [
+      "We used to visit before we lived in Melbourne and made it a must to visit while we were there. Now we live here, any occasion is celebrated here.",
+      "Booked a table for a party of 8 at this 'iconic' Carlton restaurant which is celebrating 50 years in business... Service was deplorable... The décor is outdated and the ambience is dingy. Dirty glass set on the table. Table was so sticky, it was disgusting to touch.",
+      "I've been coming to this restaurant for over 30 years so disappointed to be giving this feedback... the attitude of the waitress was just rude."
+    ],
+    "summary": "50年近い歴史を持つLygon Stの老舗イタリアンで、料理の質とコスパを評価する常連・観光客が多い一方、近年は接客態度・提供スピード・店内の清潔感に関する厳しい1つ星レビューが目立ち、評価が二極化している。"
+  }
+}
