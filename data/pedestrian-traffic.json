@@ -2,7 +2,7 @@
   "_source": "com-pedestrian-counting-system (see sources.json)",
   "dataset": "pedestrian-counting-system-monthly-counts-per-hour",
   "month": "2026-05",
-  "fetched_at": "2026-06-10T03:24:41.487Z",
+  "fetched_at": "2026-06-11T05:03:30.691Z",
   "rankings": {
     "busiest_carlton_sensor": {
       "sensor_name": "Lyg309_T",

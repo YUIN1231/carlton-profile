@@ -1,0 +1,29 @@
+{
+  "slug": "topp-view-real-estate",
+  "name": "Topp View Real Estate",
+  "generated_at": "2026-06-11T10:08:37.975Z",
+  "review_count": 4,
+  "interview": {
+    "who_goes_there": "アパート借主（退居者・新規借主）。若い女性を含む",
+    "atmosphere": null,
+    "strengths": [
+      "解決志向的で対応が早い",
+      "スタッフがフレンドリー"
+    ],
+    "weaknesses": [
+      "クリーニング状態について不誠実で証拠を提示しない",
+      "メール返信に応じない・コミュニケーション不足",
+      "修理などの重要な問題を先送りにし、顧客を引き伸ばす",
+      "顧客に対して脅迫的な態度を取る（ボンド返却を条件に)",
+      "不当な請求を行い税務請求書の発行を拒否"
+    ],
+    "busy_times_or_waits": null,
+    "price_perception": "不当な請求（$400のクリーニング費用）に対する不満",
+    "notable_quotes": [
+      "I went in to the apartment that day to see for myself and was shocked to find an absolutely spotless apartment, it was cleaner than when we originally moved in",
+      "The real estate agent told me I should be careful as a young women as I would need them as a reference",
+      "At every stage I was strung along. The apartment should never have been rented."
+    ],
+    "summary": "長期顧客からは解決志向的でフレンドリーと評価される一方で、複数の新規・退居顧客から誠実性の欠如、透明性の不足、脅迫的対応、問題の先送りが報告されており、信頼性に大きな懸念がある。"
+  }
+}

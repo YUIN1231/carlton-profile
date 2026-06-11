@@ -1,0 +1,31 @@
+{
+  "slug": "kazuki-s-restaurant",
+  "name": "Kazuki's Restaurant",
+  "generated_at": "2026-06-11T05:48:55.202Z",
+  "review_count": 40,
+  "interview": {
+    "who_goes_there": "記念日・誕生日・デート・特別な機会を祝うカップルやグループ。複数人でのグループ食事（5〜8人）や「foodie friends」など、ある程度の経済力がある層",
+    "atmosphere": "落ち着いた、上品な雰囲気。「oasis of calm」「understated charm」と表現される。Victorianテラス内に白いテーブルクロス、大型の提灯による間接照明、静かで親密な空間。80s fine diningを思わせるクラシカルな設え",
+    "strengths": [
+      "サービス：「Service was lovely」「very good」「super friendly」「attentive」など複数レビューで高く評価される",
+      "料理の盛り付け・プレゼンテーション：「beautiful presentation」「extraordinary」「impeccable」が繰り返し言及される",
+      "ワイン・日本酒の品揃え：「extensive wine list」「sake options amazing」「excellent wine suggestions」が複数で言及",
+      "フレンチ・ジャパニーズ融合の技法と高い調理技術"
+    ],
+    "weaknesses": [
+      "価格に見合うかについての疑問：「overpriced」「way to upcharge」「better Japanese dining experiences in Melbourne」などが複数",
+      "料理品質のばらつき：「dishes were below average」「not up to par」「sent back most dishes」など複数レビューで言及",
+      "味が繊細すぎて物足りない：「flavours were a bit too subtle」「nothing was wow」「lacked oomph」",
+      "複数の料理に苦味が指摘：スパナークラブ、グリーンソース、えび料理などで「bitter」「unpleasantly bitter」と複数言及",
+      "海鮮の鮮度問題：「prawn was obviously not fresh」「deep-fried and not fresh」などの言及"
+    ],
+    "busy_times_or_waits": "待ち時間についての言及なし。ただし「7 courses served during 3 hours session」と食事時間の長さが複数言及される",
+    "price_perception": "一人200ドル以上の高価格帯。ネガティブ意見では「overpriced」「for the price tag, there is better」「didn't feel worth the price for a fine dining experience」。ポジティブ側でも「worth it if you want to treat yourself」と条件付き。評価に大きなばらつきがある",
+    "notable_quotes": [
+      "Unfortunately we didn't find that here. Despite everything being fine, flavours were a bit too subtle for us where it did not ignite the tastebuds.",
+      "Kazuki absolutely knocked this out of the park. Unbelievable from beginning to end.",
+      "It's over $200 per person, yet the first course foie gras had a bad, unpleasant smell…"
+    ],
+    "summary": "洗練されたフレンチ・ジャパニーズ融合の高級料亭で、サービス・盛り付け・酒類のセレクションは定評があるが、料理の品質と繊細さが顧客の期待に一貫していないため、特に価格帯との見合いについて意見が大きく分かれている。"
+  }
+}

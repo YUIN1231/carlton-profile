@@ -1,0 +1,231 @@
+{
+  "_comment": "Cross-references data/business-economy.json (CLUE establishment/job counts) with data/community-pulse.json (Google Maps review ratings) — no external API calls. Re-run after either source updates.",
+  "last_updated": "2026-06-11",
+  "category_matrix": [
+    {
+      "group": "Food & Drink",
+      "clue_industry": "Food and Beverage Services",
+      "establishments": 244,
+      "jobs": 2318,
+      "jobs_per_establishment": 9.5,
+      "google_places_count": 115,
+      "google_review_count": 3470,
+      "google_avg_rating": 4.45,
+      "scale_rank": 1,
+      "satisfaction_rank": 3,
+      "rank_gap": -2
+    },
+    {
+      "group": "Shopping",
+      "clue_industry": "Retail Trade",
+      "establishments": 109,
+      "jobs": 724,
+      "jobs_per_establishment": 6.6,
+      "google_places_count": 36,
+      "google_review_count": 739,
+      "google_avg_rating": 4.14,
+      "scale_rank": 2,
+      "satisfaction_rank": 5,
+      "rank_gap": -3
+    },
+    {
+      "group": "Health & Beauty",
+      "clue_industry": "Health Care and Social Assistance",
+      "establishments": 107,
+      "jobs": 2876,
+      "jobs_per_establishment": 26.9,
+      "google_places_count": 33,
+      "google_review_count": 885,
+      "google_avg_rating": 4.61,
+      "scale_rank": 3,
+      "satisfaction_rank": 2,
+      "rank_gap": 1
+    },
+    {
+      "group": "Culture & Recreation",
+      "clue_industry": "Arts and Recreation Services",
+      "establishments": 49,
+      "jobs": 454,
+      "jobs_per_establishment": 9.3,
+      "google_places_count": 22,
+      "google_review_count": 375,
+      "google_avg_rating": 4.42,
+      "scale_rank": 4,
+      "satisfaction_rank": 4,
+      "rank_gap": 0
+    },
+    {
+      "group": "Real Estate",
+      "clue_industry": "Real Estate Services",
+      "establishments": 14,
+      "jobs": 57,
+      "jobs_per_establishment": 4.1,
+      "google_places_count": 16,
+      "google_review_count": 388,
+      "google_avg_rating": 4.67,
+      "scale_rank": 5,
+      "satisfaction_rank": 1,
+      "rank_gap": 4
+    }
+  ],
+  "biggest_overperformer": {
+    "group": "Real Estate",
+    "note": "Real Estate accounts for only 14 of Carlton's 1031 businesses (rank 5/5 by scale), but has the highest Google rating (4.67★) — punches well above its economic weight."
+  },
+  "biggest_underperformer": {
+    "group": "Shopping",
+    "note": "Shopping is one of Carlton's largest sectors by business count (109 establishments, rank 2/5), but ranks last on Google ratings (4.14★)."
+  },
+  "establishment_size_ranking": {
+    "_comment": "jobs / establishments per CLUE industry — proxy for average business size. Entries with jobs_has_undisclosed=true are a floor estimate (actual jobs may be higher).",
+    "largest": {
+      "industry": "Education and Training",
+      "establishments": 94,
+      "jobs": 7756,
+      "jobs_per_establishment": 82.5,
+      "jobs_has_undisclosed": false
+    },
+    "smallest_disclosed": {
+      "industry": "Transport, Postal and Storage",
+      "establishments": 3,
+      "jobs": 14,
+      "jobs_per_establishment": 4.7,
+      "jobs_has_undisclosed": false
+    },
+    "all": [
+      {
+        "industry": "Education and Training",
+        "establishments": 94,
+        "jobs": 7756,
+        "jobs_per_establishment": 82.5,
+        "jobs_has_undisclosed": false
+      },
+      {
+        "industry": "Health Care and Social Assistance",
+        "establishments": 107,
+        "jobs": 2876,
+        "jobs_per_establishment": 26.9,
+        "jobs_has_undisclosed": false
+      },
+      {
+        "industry": "Information Media and Telecommunications",
+        "establishments": 14,
+        "jobs": 344,
+        "jobs_per_establishment": 24.6,
+        "jobs_has_undisclosed": true
+      },
+      {
+        "industry": "Business Services",
+        "establishments": 101,
+        "jobs": 1473,
+        "jobs_per_establishment": 14.6,
+        "jobs_has_undisclosed": true
+      },
+      {
+        "industry": "Finance and Insurance",
+        "establishments": 21,
+        "jobs": 230,
+        "jobs_per_establishment": 11,
+        "jobs_has_undisclosed": false
+      },
+      {
+        "industry": "Other Services",
+        "establishments": 118,
+        "jobs": 1290,
+        "jobs_per_establishment": 10.9,
+        "jobs_has_undisclosed": true
+      },
+      {
+        "industry": "Food and Beverage Services",
+        "establishments": 244,
+        "jobs": 2318,
+        "jobs_per_establishment": 9.5,
+        "jobs_has_undisclosed": false
+      },
+      {
+        "industry": "Arts and Recreation Services",
+        "establishments": 49,
+        "jobs": 454,
+        "jobs_per_establishment": 9.3,
+        "jobs_has_undisclosed": true
+      },
+      {
+        "industry": "Admin and Support Services",
+        "establishments": 10,
+        "jobs": 92,
+        "jobs_per_establishment": 9.2,
+        "jobs_has_undisclosed": true
+      },
+      {
+        "industry": "Accommodation",
+        "establishments": 78,
+        "jobs": 534,
+        "jobs_per_establishment": 6.8,
+        "jobs_has_undisclosed": false
+      },
+      {
+        "industry": "Retail Trade",
+        "establishments": 109,
+        "jobs": 724,
+        "jobs_per_establishment": 6.6,
+        "jobs_has_undisclosed": false
+      },
+      {
+        "industry": "Construction",
+        "establishments": 10,
+        "jobs": 52,
+        "jobs_per_establishment": 5.2,
+        "jobs_has_undisclosed": true
+      },
+      {
+        "industry": "Rental and Hiring Services",
+        "establishments": 3,
+        "jobs": 15,
+        "jobs_per_establishment": 5,
+        "jobs_has_undisclosed": false
+      },
+      {
+        "industry": "Public Administration and Safety",
+        "establishments": 9,
+        "jobs": 44,
+        "jobs_per_establishment": 4.9,
+        "jobs_has_undisclosed": true
+      },
+      {
+        "industry": "Transport, Postal and Storage",
+        "establishments": 3,
+        "jobs": 14,
+        "jobs_per_establishment": 4.7,
+        "jobs_has_undisclosed": false
+      },
+      {
+        "industry": "Real Estate Services",
+        "establishments": 14,
+        "jobs": 57,
+        "jobs_per_establishment": 4.1,
+        "jobs_has_undisclosed": true
+      },
+      {
+        "industry": "Wholesale Trade",
+        "establishments": 10,
+        "jobs": 41,
+        "jobs_per_establishment": 4.1,
+        "jobs_has_undisclosed": true
+      },
+      {
+        "industry": "Manufacturing",
+        "establishments": 22,
+        "jobs": 89,
+        "jobs_per_establishment": 4,
+        "jobs_has_undisclosed": true
+      },
+      {
+        "industry": "Electricity, Gas, Water and Waste Services",
+        "establishments": 15,
+        "jobs": 0,
+        "jobs_per_establishment": 0,
+        "jobs_has_undisclosed": true
+      }
+    ]
+  }
+}

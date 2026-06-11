@@ -1,0 +1,33 @@
+{
+  "slug": "university-cafe",
+  "name": "University Cafe",
+  "generated_at": "2026-06-11T10:09:57.322Z",
+  "review_count": 40,
+  "interview": {
+    "who_goes_there": "常連客（数年以上訪問）、カップル・夫婦、家族連れ、友人グループ、メルボルン各地や豪州全土から訪れる観光客",
+    "atmosphere": "古典的で居心地の良いLygon Streetの雰囲気。屋内はコージーでロマンチック、屋外席もあり。本格的なイタリアンの雰囲気が漂い、リラックスした環境。スタッフの温かいおもてなしで落ち着きがある。",
+    "strengths": [
+      "本格的で質の高いイタリア料理、特にgnocchi、calamari ripieni、パスタ、ピザ、osso buco、ラザニアの評価が高い",
+      "スタッフが親切で丁寧、注意深いサービス",
+      "価格がフェアで良いコストパフォーマンス",
+      "大型グループでの対応が良い",
+      "野菜オプションが充実している",
+      "コーヒーの質が高い"
+    ],
+    "weaknesses": [
+      "シェフ交代等による食の一貫性の問題",
+      "ナポリソースが不適切な味付けになることがある（カレーのような味など）",
+      "Ragù系料理でスープのような軽い味付けになることがある",
+      "一部料理の油の鮮度管理の問題",
+      "料理によっては本格的でないという指摘も少数存在"
+    ],
+    "busy_times_or_waits": "忙しい日中・夜間は事前予約が必要。混雑時でも雰囲気が良好という肯定的な描写がある。",
+    "price_perception": "総じて価格がフェアで良心的。スターター2品、メイン2品、ワイン2杯で100ドル強と評価している顧客もいる。少数だが「やや高め」という意見もある。",
+    "notable_quotes": [
+      "It's a classic for a reason! I've been coming to University Cafe for years and years, and there's always hospitable service and the Italian staples you know and love.",
+      "I have the luxury of travelling all over australia with work and I still find this one of the best overall Italian restaurants to visit. It's not over top the restaurant doesn't reach or over complicate its traditional and enjoyable.",
+      "the gnocchi, its melted in my mouth, cooked perfectly and tasted like proper, authentic Italian food"
+    ],
+    "summary": "Carltonの Lygon Street にある University Cafe は、長年愛される本格的なイタリア料理店で、常連客から高く支持されている。スタッフの親切さと伝統的で質の高いイタリア料理、良心的な価格設定が強み。一方、シェフ交代に伴う食の一貫性や個別の料理の味付けについて時折批判がある。"
+  }
+}

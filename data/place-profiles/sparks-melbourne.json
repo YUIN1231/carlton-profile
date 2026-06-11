@@ -1,0 +1,28 @@
+{
+  "slug": "sparks-melbourne",
+  "name": "Sparks Melbourne",
+  "generated_at": "2026-06-11T04:57:16.239Z",
+  "review_count": 21,
+  "interview": {
+    "who_goes_there": "大学生と予算制約のある層。安い飲食・$1商品セクションを利用する常連客",
+    "atmosphere": "便利店（convenience store）",
+    "strengths": [
+      "chai latteの品質が高く、複数のレビューで「best in melbourne」と評価されている",
+      "店員がフレンドリーで親切だという点が繰り返し言及されている"
+    ],
+    "weaknesses": [
+      "多くの商品が過度に高い価格設定（例：通常13ドルのタバコを20ドルで請求、コーラが2.5ドルと表示されていても4ドル請求、牛乳とポテトチップスが11ドル）",
+      "消費期限切れの食品・飲料が割引価格で、または期限切れのまま販売されている",
+      "価格ラベルが欠落していることが多い",
+      "国際カード取引に違法な手数料を上乗せ、現金の釣銭が最大20ドルまでに制限されている"
+    ],
+    "busy_times_or_waits": null,
+    "price_perception": "重大な不信感。複数のレビューで「overpriced」と明言され、正規価格との大幅な乖離、虚偽表示、不当な取引慣行が報告されている",
+    "notable_quotes": [
+      "Coke advertised at $2.50 but was charged $4 for a can no refund",
+      "chai latte is best in melbourne ❤️❤️❤️",
+      "They charge above the transaction rate for international cards (illegal in Australia), have minimal payments for any card transaction, and using cash, they will only give back up to $20.00. Its a complete ripoff."
+    ],
+    "summary": "店員の人柄と chai latte の品質で顧客に支持されているが、違法な手数料、不当な価格設定、消費期限切れ商品の販売など信頼性を大きく損なう問題が複数報告されており、フェアな取引実践が急務。"
+  }
+}

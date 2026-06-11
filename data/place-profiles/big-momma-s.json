@@ -1,0 +1,37 @@
+{
+  "slug": "big-momma-s",
+  "name": "Big Momma's",
+  "generated_at": "2026-06-11T05:09:52.958Z",
+  "review_count": 39,
+  "interview": {
+    "who_goes_there": "家族連れ、同僚、観光客、常連客。幅広い年齢層が利用。",
+    "atmosphere": "静かで落ち着いた雰囲気。ホールインザウォール的な小規模な店。清潔で、家庭的な雰囲気。",
+    "strengths": [
+      "バーガーとフライ（複数レビューで高評価）",
+      "カテゴリッシュ（新鮮で高く評価）",
+      "ポテトサラダ",
+      "カスタマーサービスとスタッフの親切さ・対応",
+      "オーナー（Melvin）の人柄と誠実さ",
+      "手作り感と新鮮さの印象（肯定的レビュー）"
+    ],
+    "weaknesses": [
+      "食材の鮮度問題：冷凍食品を温め直しているという指摘が複数",
+      "肉の品質：乾燥、冷たい、古い、血が残っているなど",
+      "パン/バンズ：硬い、古い、ふやけている",
+      "フライ：脂っこい、焦げている、小ぶり",
+      "営業時間と実際の営業状態の乖立：閉まっているのに営業時間内と表示される",
+      "メニュー在庫が不十分：複数の品目が欠品",
+      "調理時間が長い",
+      "ポーション不足：価格に見合わないほど少ない",
+      "品質の大幅な低下：「数年前は良かった」という指摘が複数回"
+    ],
+    "busy_times_or_waits": "非常に空いている：昼食時や土曜夜でも客がほぼいない状態。バーガーで20分以上待った事例あり。",
+    "price_perception": "高すぎる、割に合わないという指摘が多数。$60の食事が無駄だったという事例が複数。一部では「reasonable cost」との評価もあるが、ポーション不足で不満が生じている。",
+    "notable_quotes": [
+      "Reviews say this place was great a few years ago. It's a shame they fell so far.",
+      "I think the ownership must have changed a few months ago because this just can't be the same as the reviews from 6 months ago.",
+      "Melvin's BBQ game is STRONG.... and his heart is STRONGer."
+    ],
+    "summary": "かつては高評価だったBBQ店だが、最近数ヶ月で品質が急速に低下している。食材の鮮度・品質、在庫管理、営業時間の信頼性に深刻な問題がある一方で、オーナーの人柄と一部の看板メニュー（バーガー、カテゴリッシュ）には定評がある。"
+  }
+}

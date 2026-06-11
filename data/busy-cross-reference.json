@@ -1,0 +1,627 @@
+{
+  "_description": "Cross-reference of place-profile \"busy times\" claims (extracted from review text via extract-busy-periods.mjs) against Lygon St pedestrian sensor rhythm (fetch-pedestrian-hourly-profile.mjs).",
+  "generated_at": "2026-06-11T11:04:06.399Z",
+  "area_profile_period": {
+    "month": "2026-05",
+    "start": "2026-05-01",
+    "end": "2026-06-01"
+  },
+  "area_weekday_vs_weekend": {
+    "weekday_avg_daily_total": 4408.833333333333,
+    "weekend_avg_daily_total": 6550.4
+  },
+  "buckets": {
+    "late_night": {
+      "area_pedestrian_avg": 161.06538829151734,
+      "area_pedestrian_index": 0.28693899692207225,
+      "places_claiming_busy": [
+        {
+          "slug": "7-eleven",
+          "name": "7-Eleven",
+          "day_types": []
+        },
+        {
+          "slug": "bar-galer",
+          "name": "Bar Galer",
+          "day_types": [
+            "weekday",
+            "weekend"
+          ]
+        },
+        {
+          "slug": "brunetti-classico-carlton",
+          "name": "Brunetti Classico Carlton",
+          "day_types": [
+            "weekend"
+          ]
+        },
+        {
+          "slug": "ct-mart",
+          "name": "CT Mart",
+          "day_types": []
+        },
+        {
+          "slug": "king-and-godfree",
+          "name": "King & Godfree",
+          "day_types": [
+            "weekend"
+          ]
+        },
+        {
+          "slug": "pidapipo-carlton",
+          "name": "Pidapipó Carlton",
+          "day_types": []
+        },
+        {
+          "slug": "prince-alfred-carlton",
+          "name": "Prince Alfred Carlton",
+          "day_types": []
+        },
+        {
+          "slug": "the-clyde-hotel",
+          "name": "The Clyde Hotel",
+          "day_types": [
+            "weekday"
+          ]
+        },
+        {
+          "slug": "zap-fitness-24-7-carlton",
+          "name": "Zap Fitness 24/7 Carlton",
+          "day_types": []
+        }
+      ]
+    },
+    "morning": {
+      "area_pedestrian_avg": 272.21505376344084,
+      "area_pedestrian_index": 0.484952821351025,
+      "places_claiming_busy": [
+        {
+          "slug": "attakai-japanese-cafe-carlton",
+          "name": "Attakai - Japanese Cafe Carlton",
+          "day_types": []
+        },
+        {
+          "slug": "baker-d-chirico",
+          "name": "Baker D. Chirico",
+          "day_types": []
+        },
+        {
+          "slug": "bakers-delight-carlton",
+          "name": "Bakers Delight Carlton",
+          "day_types": [
+            "weekend"
+          ]
+        },
+        {
+          "slug": "brunetti-classico-carlton",
+          "name": "Brunetti Classico Carlton",
+          "day_types": [
+            "weekend"
+          ]
+        },
+        {
+          "slug": "club-cardi",
+          "name": "Club Cardi",
+          "day_types": []
+        },
+        {
+          "slug": "the-motley-bauhaus",
+          "name": "The Motley Bauhaus",
+          "day_types": []
+        }
+      ]
+    },
+    "midday": {
+      "area_pedestrian_avg": 838.6129032258065,
+      "area_pedestrian_index": 1.4939941337489255,
+      "places_claiming_busy": [
+        {
+          "slug": "attakai-japanese-cafe-carlton",
+          "name": "Attakai - Japanese Cafe Carlton",
+          "day_types": []
+        },
+        {
+          "slug": "capitano-carlton",
+          "name": "Capitano Carlton",
+          "day_types": [
+            "weekend"
+          ]
+        },
+        {
+          "slug": "club-cardi",
+          "name": "Club Cardi",
+          "day_types": []
+        },
+        {
+          "slug": "the-curtin-john-curtin-hotel",
+          "name": "THE CURTIN (John Curtin hotel)",
+          "day_types": []
+        },
+        {
+          "slug": "tiamo",
+          "name": "Tiamo",
+          "day_types": []
+        },
+        {
+          "slug": "university-cafe",
+          "name": "University Cafe",
+          "day_types": []
+        }
+      ]
+    },
+    "afternoon": {
+      "area_pedestrian_avg": 717.2688172043012,
+      "area_pedestrian_index": 1.2778188853310746,
+      "places_claiming_busy": [
+        {
+          "slug": "club-cardi",
+          "name": "Club Cardi",
+          "day_types": []
+        },
+        {
+          "slug": "la-cabra-mexican-carlton",
+          "name": "La Cabra Mexican Carlton",
+          "day_types": []
+        },
+        {
+          "slug": "queensberry-hotel",
+          "name": "Queensberry Hotel",
+          "day_types": []
+        },
+        {
+          "slug": "the-lincoln",
+          "name": "The Lincoln",
+          "day_types": [
+            "weekend"
+          ]
+        },
+        {
+          "slug": "university-cafe",
+          "name": "University Cafe",
+          "day_types": []
+        },
+        {
+          "slug": "zap-fitness-24-7-carlton",
+          "name": "Zap Fitness 24/7 Carlton",
+          "day_types": []
+        }
+      ]
+    },
+    "evening": {
+      "area_pedestrian_avg": 817.4516129032257,
+      "area_pedestrian_index": 1.4562951626469023,
+      "places_claiming_busy": [
+        {
+          "slug": "bar-galer",
+          "name": "Bar Galer",
+          "day_types": [
+            "weekday",
+            "weekend"
+          ]
+        },
+        {
+          "slug": "bws-lygon-court",
+          "name": "BWS Lygon Court",
+          "day_types": []
+        },
+        {
+          "slug": "carlton-yacht-club",
+          "name": "Carlton Yacht Club",
+          "day_types": [
+            "weekday"
+          ]
+        },
+        {
+          "slug": "club-cardi",
+          "name": "Club Cardi",
+          "day_types": []
+        },
+        {
+          "slug": "copperwood",
+          "name": "Copperwood",
+          "day_types": [
+            "weekend"
+          ]
+        },
+        {
+          "slug": "dumpling-chinese-cuisine",
+          "name": "Dumpling & Chinese Cuisine",
+          "day_types": [
+            "weekday"
+          ]
+        },
+        {
+          "slug": "johnny-vince-and-sams",
+          "name": "Johnny, Vince And Sam's",
+          "day_types": [
+            "weekday"
+          ]
+        },
+        {
+          "slug": "jang-gun-carlton",
+          "name": "Jang Gun Carlton",
+          "day_types": []
+        },
+        {
+          "slug": "johnny-s-green-room",
+          "name": "Johnny’s Green Room",
+          "day_types": [
+            "weekend"
+          ]
+        },
+        {
+          "slug": "la-cabra-mexican-carlton",
+          "name": "La Cabra Mexican Carlton",
+          "day_types": []
+        },
+        {
+          "slug": "moksha-dining-bar",
+          "name": "Moksha Dining & Bar",
+          "day_types": []
+        },
+        {
+          "slug": "nijuusan",
+          "name": "NIJUUSAN",
+          "day_types": []
+        },
+        {
+          "slug": "prince-alfred-carlton",
+          "name": "Prince Alfred Carlton",
+          "day_types": []
+        },
+        {
+          "slug": "shimbashi-soba-sake-bar-carlton-north",
+          "name": "Shimbashi Soba & Sake Bar - Carlton North",
+          "day_types": [
+            "weekend"
+          ]
+        },
+        {
+          "slug": "super-norma",
+          "name": "Super Norma",
+          "day_types": [
+            "weekday"
+          ]
+        },
+        {
+          "slug": "the-clyde-hotel",
+          "name": "The Clyde Hotel",
+          "day_types": [
+            "weekday"
+          ]
+        },
+        {
+          "slug": "the-village-seafood-steakhouse-bar",
+          "name": "The Village Seafood & Steakhouse Bar",
+          "day_types": [
+            "weekday"
+          ]
+        },
+        {
+          "slug": "university-cafe",
+          "name": "University Cafe",
+          "day_types": []
+        },
+        {
+          "slug": "zap-fitness-24-7-carlton",
+          "name": "Zap Fitness 24/7 Carlton",
+          "day_types": []
+        }
+      ]
+    }
+  },
+  "destination_venues": [
+    {
+      "slug": "7-eleven",
+      "name": "7-Eleven",
+      "time_buckets": [
+        "late_night"
+      ],
+      "day_types": []
+    },
+    {
+      "slug": "baker-d-chirico",
+      "name": "Baker D. Chirico",
+      "time_buckets": [
+        "morning"
+      ],
+      "day_types": []
+    },
+    {
+      "slug": "bakers-delight-carlton",
+      "name": "Bakers Delight Carlton",
+      "time_buckets": [
+        "morning"
+      ],
+      "day_types": [
+        "weekend"
+      ]
+    },
+    {
+      "slug": "brunetti-classico-carlton",
+      "name": "Brunetti Classico Carlton",
+      "time_buckets": [
+        "morning",
+        "late_night"
+      ],
+      "day_types": [
+        "weekend"
+      ]
+    },
+    {
+      "slug": "ct-mart",
+      "name": "CT Mart",
+      "time_buckets": [
+        "late_night"
+      ],
+      "day_types": []
+    },
+    {
+      "slug": "king-and-godfree",
+      "name": "King & Godfree",
+      "time_buckets": [
+        "late_night"
+      ],
+      "day_types": [
+        "weekend"
+      ]
+    },
+    {
+      "slug": "pidapipo-carlton",
+      "name": "Pidapipó Carlton",
+      "time_buckets": [
+        "late_night"
+      ],
+      "day_types": []
+    },
+    {
+      "slug": "the-motley-bauhaus",
+      "name": "The Motley Bauhaus",
+      "time_buckets": [
+        "morning"
+      ],
+      "day_types": []
+    }
+  ],
+  "foot_traffic_driven_venues": [
+    {
+      "slug": "bws-lygon-court",
+      "name": "BWS Lygon Court",
+      "time_buckets": [
+        "evening"
+      ],
+      "day_types": []
+    },
+    {
+      "slug": "capitano-carlton",
+      "name": "Capitano Carlton",
+      "time_buckets": [
+        "midday"
+      ],
+      "day_types": [
+        "weekend"
+      ]
+    },
+    {
+      "slug": "carlton-yacht-club",
+      "name": "Carlton Yacht Club",
+      "time_buckets": [
+        "evening"
+      ],
+      "day_types": [
+        "weekday"
+      ]
+    },
+    {
+      "slug": "copperwood",
+      "name": "Copperwood",
+      "time_buckets": [
+        "evening"
+      ],
+      "day_types": [
+        "weekend"
+      ]
+    },
+    {
+      "slug": "dumpling-chinese-cuisine",
+      "name": "Dumpling & Chinese Cuisine",
+      "time_buckets": [
+        "evening"
+      ],
+      "day_types": [
+        "weekday"
+      ]
+    },
+    {
+      "slug": "johnny-vince-and-sams",
+      "name": "Johnny, Vince And Sam's",
+      "time_buckets": [
+        "evening"
+      ],
+      "day_types": [
+        "weekday"
+      ]
+    },
+    {
+      "slug": "jang-gun-carlton",
+      "name": "Jang Gun Carlton",
+      "time_buckets": [
+        "evening"
+      ],
+      "day_types": []
+    },
+    {
+      "slug": "johnny-s-green-room",
+      "name": "Johnny’s Green Room",
+      "time_buckets": [
+        "evening"
+      ],
+      "day_types": [
+        "weekend"
+      ]
+    },
+    {
+      "slug": "la-cabra-mexican-carlton",
+      "name": "La Cabra Mexican Carlton",
+      "time_buckets": [
+        "afternoon",
+        "evening"
+      ],
+      "day_types": []
+    },
+    {
+      "slug": "moksha-dining-bar",
+      "name": "Moksha Dining & Bar",
+      "time_buckets": [
+        "evening"
+      ],
+      "day_types": []
+    },
+    {
+      "slug": "nijuusan",
+      "name": "NIJUUSAN",
+      "time_buckets": [
+        "evening"
+      ],
+      "day_types": []
+    },
+    {
+      "slug": "queensberry-hotel",
+      "name": "Queensberry Hotel",
+      "time_buckets": [
+        "afternoon"
+      ],
+      "day_types": []
+    },
+    {
+      "slug": "shimbashi-soba-sake-bar-carlton-north",
+      "name": "Shimbashi Soba & Sake Bar - Carlton North",
+      "time_buckets": [
+        "evening"
+      ],
+      "day_types": [
+        "weekend"
+      ]
+    },
+    {
+      "slug": "super-norma",
+      "name": "Super Norma",
+      "time_buckets": [
+        "evening"
+      ],
+      "day_types": [
+        "weekday"
+      ]
+    },
+    {
+      "slug": "the-curtin-john-curtin-hotel",
+      "name": "THE CURTIN (John Curtin hotel)",
+      "time_buckets": [
+        "midday"
+      ],
+      "day_types": []
+    },
+    {
+      "slug": "the-lincoln",
+      "name": "The Lincoln",
+      "time_buckets": [
+        "afternoon"
+      ],
+      "day_types": [
+        "weekend"
+      ]
+    },
+    {
+      "slug": "the-village-seafood-steakhouse-bar",
+      "name": "The Village Seafood & Steakhouse Bar",
+      "time_buckets": [
+        "evening"
+      ],
+      "day_types": [
+        "weekday"
+      ]
+    },
+    {
+      "slug": "tiamo",
+      "name": "Tiamo",
+      "time_buckets": [
+        "midday"
+      ],
+      "day_types": []
+    },
+    {
+      "slug": "university-cafe",
+      "name": "University Cafe",
+      "time_buckets": [
+        "midday",
+        "afternoon",
+        "evening"
+      ],
+      "day_types": []
+    }
+  ],
+  "mixed_venues": [
+    {
+      "slug": "attakai-japanese-cafe-carlton",
+      "name": "Attakai - Japanese Cafe Carlton",
+      "time_buckets": [
+        "morning",
+        "midday"
+      ],
+      "day_types": []
+    },
+    {
+      "slug": "bar-galer",
+      "name": "Bar Galer",
+      "time_buckets": [
+        "evening",
+        "late_night"
+      ],
+      "day_types": [
+        "weekday",
+        "weekend"
+      ]
+    },
+    {
+      "slug": "club-cardi",
+      "name": "Club Cardi",
+      "time_buckets": [
+        "morning",
+        "midday",
+        "afternoon",
+        "evening"
+      ],
+      "day_types": []
+    },
+    {
+      "slug": "prince-alfred-carlton",
+      "name": "Prince Alfred Carlton",
+      "time_buckets": [
+        "evening",
+        "late_night"
+      ],
+      "day_types": []
+    },
+    {
+      "slug": "the-clyde-hotel",
+      "name": "The Clyde Hotel",
+      "time_buckets": [
+        "evening",
+        "late_night"
+      ],
+      "day_types": [
+        "weekday"
+      ]
+    },
+    {
+      "slug": "zap-fitness-24-7-carlton",
+      "name": "Zap Fitness 24/7 Carlton",
+      "time_buckets": [
+        "afternoon",
+        "evening",
+        "late_night"
+      ],
+      "day_types": []
+    }
+  ]
+}

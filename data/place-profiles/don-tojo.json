@@ -1,0 +1,33 @@
+{
+  "slug": "don-tojo",
+  "name": "Don Tojo",
+  "generated_at": "2026-06-11T05:30:58.437Z",
+  "review_count": 40,
+  "interview": {
+    "who_goes_there": "主に学生、特にメルボルン大学周辺の学生。安価な食事を求める若年層。",
+    "atmosphere": "店内は比較的広く、混雑していないように感じられる。一方で騒音が多いという指摘が複数あり、音楽も大きいと言及されている。",
+    "strengths": [
+      "美味しい食事（「delicious」「tasty」が非常に多く言及）",
+      "手頃な価格とコストパフォーマンス（「great value」「cheap」「affordable」が繰り返し言及）",
+      "豪量（「generous portions」が複数回言及）",
+      "迅速なサービス（「quick」「fast」が複数回言及、支払い終了時には既に提供されていることも）",
+      "見栄え（「beautiful food」「pretty」）"
+    ],
+    "weaknesses": [
+      "店内の騒音（「noisy」「loud and completely insufferable」）",
+      "スタッフの対応のばらつき（「staff quite cold」という指摘がある一方、「friendly」という評価もある）",
+      "食品の鮮度に関する懸念（「food is not fresh」「chicken is a bit off」）",
+      "温度管理の問題（「not even warm/hot」）",
+      "衛生面の問題（1件のレビューで「cockroach」「rodents」言及、ただしこれは極めて稀な事例）",
+      "具体的な調理品質のばらつき（チキンが固い、ナスが淡白）"
+    ],
+    "busy_times_or_waits": "待ち時間に関する明確な不満は記載されていない。数分以内で提供される、支払い終了時には既に出来上がっているという迅速さが複数回言及されている。",
+    "price_perception": "例外的に高い評価。「$15.30で豪量のベントウが得られるのはどこにあるか」「市内で$29のベントウを売っている高級店との比較で圧倒的に安い」というコメントがあり、価格に対する満足度が極めて高い。学生向けであることが明示的に言及されている。",
+    "notable_quotes": [
+      "Don Tojo is how I imagine a detonated fast food Japanese restaurant would manifest. Your order is taken and just a few minutes later your name is called out and your food is ready.",
+      "Where can you find a full generous tasty bento with a fruit on the side in this world for $15.30 than in Melbourne.",
+      "Rain or shine donnies will be there for u. Just such a goated joint"
+    ],
+    "summary": "Don Tojoは、迅速で美味しい日本食を手頃な価格で提供する学生向けの飲食店であり、高いコストパフォーマンスと豪量が強く評価される。一方で、店内の騒音と食品の鮮度・温度管理に関する懸念が存在する。"
+  }
+}

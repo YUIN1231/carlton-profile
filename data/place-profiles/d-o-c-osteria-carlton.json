@@ -1,0 +1,31 @@
+{
+  "slug": "d-o-c-osteria-carlton",
+  "name": "D.O.C Osteria, Carlton",
+  "generated_at": "2026-06-11T05:29:07.721Z",
+  "review_count": 40,
+  "interview": {
+    "who_goes_there": "常連客（何度も訪れたリピーター）、結婚記念日や誕生日などの特別な日を過ごすカップル・グループ、メルボルン在住の新居住者や観光客、友人グループ",
+    "atmosphere": "イタリアンな雰囲気（\"Italy in Melbourne\"）。小ぶりな店舗で、屋外席もあり、週末の晴れた日は活気ある忙しい環境。窮屈さはないが予約必須の規模",
+    "strengths": [
+      "パスタの品質と調理技術（Gnocchi Gorgonzola、Linguine、Lasagnaが特に高く評価）",
+      "シーフードパスタ（「最高のシーフードパスタ」との複数言及）",
+      "スタッフのホスピタリティと親切さ（特に名指しされるBarnaba、Giacomoなど、イタリア人スタッフの温かいサービス）",
+      "ワインリスト、自家製リモンチェッロ、コーヒー",
+      "一貫性の高さ（常連からの「何度来ても失望しない」という評価）"
+    ],
+    "weaknesses": [
+      "調理の一貫性の問題（アンダーコック、オーバーコック、温度ムラ、味付けのばらつき）",
+      "シーフード量の不足（パスタに対するプリンまたはパイピーの不十分な量）",
+      "在庫管理（linguineやlasagneが早期に品切れになり、客への事前通知がない場合がある）",
+      "価格が高い"
+    ],
+    "busy_times_or_waits": "週末の晴れた日は混雑。小ぶりな店舗のため予約が必須",
+    "price_perception": "高価格帯。ドリンク単価が高い（ホットドリンク2杯で18ドル超）という指摘がある一方で、「高品質な食事と雰囲気に見合う価格」「価格に値する」という評価もあり、意見は分かれている。ただし「コスト当たりの期待値」への言及から、価格への敏感さは存在",
+    "notable_quotes": [
+      "Seriously the best Italian restaurant you could go to. Authentic Italian staff who are extremely kind and so helpful in picking out a perfect meal and drinks.",
+      "Italy in Melbourne. Unbeatable.",
+      "Linguine prawn/fish/pippies dish to die for; a simple dish with such flavour complexity and linguine sooooo well cooked."
+    ],
+    "summary": "イタリアンレストランとして、パスタとシーフード料理の品質、そしてスタッフのホスピタリティが強みで、常連客から高い支持を得ている。一方で調理の一貫性と在庫管理に課題があり、高い価格帯が全ての顧客層に受け入れられているわけではない。"
+  }
+}

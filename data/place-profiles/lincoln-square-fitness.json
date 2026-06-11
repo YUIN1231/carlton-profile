@@ -1,0 +1,29 @@
+{
+  "slug": "lincoln-square-fitness",
+  "name": "Lincoln Square Fitness",
+  "generated_at": "2026-06-11T05:52:13.856Z",
+  "review_count": 18,
+  "interview": {
+    "who_goes_there": "University of Melbourne(UniMelb)の学生、団体クラス参加者、一般的なジム会員",
+    "atmosphere": "静かで落ち着いている。インスタグラマーなどの目立つ利用者がいない",
+    "strengths": [
+      "施設が充実している",
+      "静かな環境",
+      "インスタグラマーがいない",
+      "スタッフが良好"
+    ],
+    "weaknesses": [
+      "24/7営業と謳いながら、宗教的祝日やクリスマス・イースターで長期閉鎖される",
+      "営業時間の制限が会員登録時に十分に説明されていない",
+      "24/7アクセス料金を支払った会員でも利用できないことがある"
+    ],
+    "busy_times_or_waits": null,
+    "price_perception": null,
+    "notable_quotes": [
+      "Good gym. A pro is you won't find any annoying instagrammers with their tripods taking up space.",
+      "This is a nice small gym, For class, It will be in a a studio room that can accommodate up to 10-15 people. The facilities are quite complete.",
+      "Good and quiet gym"
+    ],
+    "summary": "小規模で施設充実、静かでクラスが豊富なジムだが、24/7営業と実際のギャップ、および不十分な事前説明が大きな課題。"
+  }
+}

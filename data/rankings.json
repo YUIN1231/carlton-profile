@@ -1,7 +1,7 @@
 {
   "_comment": "Top-level index of every '#1 in category' finding for Carlton, VIC. Each entry points to the source file with full detail. Regenerate the 'live' entries with scripts/fetch-clue-data.mjs.",
   "suburb": "Carlton, VIC 3053",
-  "last_updated": "2026-06-10",
+  "last_updated": "2026-06-11",
   "rankings": [
     {
       "category": "population (postcode 3053)",
@@ -122,6 +122,54 @@
       "value": "8th percentile — 92% of Victorian suburbs are safer than Carlton",
       "kind": "static",
       "source_file": "crime-and-safety.json#rankings.carlton_safety_percentile_fy2022"
+    },
+    {
+      "category": "highest-rated place on Google Maps (min 10 reviews)",
+      "value": "Barfly Cocktail Catering | Bar Hire Melbourne — 5.00★ (22 reviews)",
+      "kind": "live",
+      "source_file": "community-pulse.json#rankings"
+    },
+    {
+      "category": "most-reviewed place on Google Maps",
+      "value": "Johnny, Vince And Sam's — 89 reviews (4.88★ avg)",
+      "kind": "live",
+      "source_file": "community-pulse.json#rankings"
+    },
+    {
+      "category": "highest-rated category on Google Maps",
+      "value": "Real Estate — 4.67★ avg across 388 reviews (town-wide avg: 4.45★)",
+      "kind": "live",
+      "source_file": "community-pulse.json#rankings"
+    },
+    {
+      "category": "Carlton's most-mentioned menu item (review text analysis)",
+      "value": "Coffee — mentioned in reviews for 23 different places",
+      "kind": "live",
+      "source_file": "review-insights.json#most_iconic_items"
+    },
+    {
+      "category": "liveliest vs. quietest spot (review text analysis)",
+      "value": "Carlton Baths (liveliest) vs. Al Dente Enoteca Restaurant (quietest)",
+      "kind": "live",
+      "source_file": "review-insights.json#atmosphere_extremes"
+    },
+    {
+      "category": "biggest gap: economic scale vs. Google satisfaction",
+      "value": "Real Estate punches above its weight — only 14 of Carlton's 1,031 businesses (smallest sector), yet #1 on Google ratings (4.67★). Shopping is the opposite — 2nd-largest sector (109 businesses) but last on ratings (4.14★)",
+      "kind": "live",
+      "source_file": "economy-satisfaction.json#category_matrix"
+    },
+    {
+      "category": "industry with the largest average business size",
+      "value": "Education and Training — 82.5 jobs per establishment (94 establishments, 7,756 jobs total), driven by University of Melbourne; next-largest is Health Care at 26.9",
+      "kind": "live",
+      "source_file": "economy-satisfaction.json#establishment_size_ranking"
+    },
+    {
+      "category": "Carlton's development pipeline (trailing 12 months)",
+      "value": "AUD 800.6M across 253 building permits — led by a $77.3M mixed-use residential build at 482-492 Drummond St, plus $46.8M for new student accommodation at 4-12 Leicester Place",
+      "kind": "live",
+      "source_file": "development-pipeline.json#summary"
     }
   ],
   "open_questions_for_next_pass": [

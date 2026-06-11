@@ -1,0 +1,31 @@
+{
+  "slug": "club-24",
+  "name": "Club 24",
+  "generated_at": "2026-06-11T05:24:09.280Z",
+  "review_count": 40,
+  "interview": {
+    "who_goes_there": "友達同士のグループ、初来店者を含む",
+    "atmosphere": "DJとライティングを中心とした、ヒップホップ系のナイトクラブ。肯定的評価では「Amazing atmosphere」「Great vibe」と表現されている一方で、音量に関する苦情や、DJの質のばらつきが報告されている",
+    "strengths": [
+      "DJと音楽（「Great music」「Hip-hop bar」など複数の好評価）",
+      "店の雰囲気（「Amazing atmosphere」「Great vibe」「灯光炸」）",
+      "バースタッフ（「Bar staff were awesome」「Great service」）"
+    ],
+    "weaknesses": [
+      "DJ・MCの質にばらつき（「absolutely terrible」「boring MC」という批判がある一方で高評価もあり）",
+      "セキュリティ体制の不備（「Security so bad」）",
+      "暴力事件と不当な料金請求（清掃費請求後の暴力を報告する複数レビュー）",
+      "スタッフの対応が不安定（「Impolite staff」の報告がある一方で高評価もあり）",
+      "営業時間の不透明さ（営業中にも関わらず閉鎖している報告）",
+      "近隣への騒音問題"
+    ],
+    "busy_times_or_waits": null,
+    "price_perception": "高額な清掃費請求に対する苦情があり。その他の価格・コスパ評価の明示的言及なし",
+    "notable_quotes": [
+      "Atmosphere was amazing. Met a new group of mates who got along easy with all of mine. first time I going and won't be the last. Bar staff were awesome.",
+      "非常差，收取我们高额的清洁费，我们拒绝后使用暴力手段殴打了我们，掐了我的脖子，翻了我朋友的包，扯掉了我一些女性朋友的头发",
+      "炸！音乐炸！氛围炸！灯光炸！超级大屏，No.1！ 夜店天花板"
+    ],
+    "summary": "Club 24はDJと音楽・雰囲気の質で高く評価される一方で、セキュリティ体制の不備、スタッフ対応のばらつき、暴力事件や不当な料金請求といった重大な懸念が複数報告されている"
+  }
+}

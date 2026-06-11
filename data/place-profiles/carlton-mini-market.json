@@ -1,0 +1,27 @@
+{
+  "slug": "carlton-mini-market",
+  "name": "Carlton Mini Market",
+  "generated_at": "2026-06-11T05:21:15.238Z",
+  "review_count": 12,
+  "interview": {
+    "who_goes_there": null,
+    "atmosphere": "Carlton特有の独特な雰囲気を持つ店",
+    "strengths": [
+      "mykiのチャージ・新規購入サービスを提供している",
+      "品揃えが豊富である",
+      "オーナーが親切で良い人である"
+    ],
+    "weaknesses": [
+      "チョコレートが溶けて再固化した状態で売られている問題が5年以上続いている",
+      "Googleマップに表示された営業時間（20時閉店）と実際の営業時間が一致していない"
+    ],
+    "busy_times_or_waits": null,
+    "price_perception": "毎日価格が変動する",
+    "notable_quotes": [
+      "Every time I buy chocolate from here it's gone all funky like it's melted then resolidified again. It hasn't changed in like 5 years.",
+      "Run by a great fella. A unique taste of Carlton life.",
+      "Services like recharging myki and buying new myki cards are available."
+    ],
+    "summary": "Carlton特有の雰囲気を持つ小売店で、mykiサービスや品揃えが評価される一方で、商品品質管理（チョコレート）と営業時間情報の正確性に課題を抱えている。"
+  }
+}

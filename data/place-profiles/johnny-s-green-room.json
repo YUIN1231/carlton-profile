@@ -1,0 +1,35 @@
+{
+  "slug": "johnny-s-green-room",
+  "name": "Johnny’s Green Room",
+  "generated_at": "2026-06-11T05:45:20.650Z",
+  "review_count": 10,
+  "interview": {
+    "who_goes_there": "友人グループ、昼間の女性グループ(ladies lunching)、誕生日祝いなどのグループ利用。カジュアルな若い世代も訪問",
+    "atmosphere": "屋上テラス席から都市景観を望める。狭い路地を入って階段またはエレベーターで到達。カジュアルな雰囲気だが、混雑時は騒々しい。夏は特に良いと評価される。室内は涼しいが屋外ヒーターは弱い",
+    "strengths": [
+      "屋上からの眺望と都市景観が優れている",
+      "テラス席のロケーション",
+      "食事の品質(特にピザ、ブラッタなど)",
+      "ドリンクメニュー(カクテル、ノンアルコール飲料)"
+    ],
+    "weaknesses": [
+      "スタッフ不足による長い待ち時間",
+      "QRコード注文などの仕組みについて来客への説明不足",
+      "サービス品質のばらつき(グリーティング、笑顔がない場合がある)",
+      "テーブルが小さく、料理を置くスペースが不足",
+      "ピザが未スライスで提供され、生地がべたべた(焼き不十分)の報告",
+      "メニュー選択肢がピザ中心で限定的",
+      "立地が分かりにくい",
+      "カクテルが高額な割にアルコール量が少ないことがある",
+      "テーブルの清潔さ"
+    ],
+    "busy_times_or_waits": "日曜19:45の予約で最低45分以上の待ち時間発生。食事とドリンクの提供に遅延。スタッフ不足が週末の利用時に顕著。注文追跡が必要になるほどの対応遅延",
+    "price_perception": "カクテルが$25で高いと評価される。全体的なコスパについては明確な言及なし",
+    "notable_quotes": [
+      "you're here! And indeed I was. Ladies lunching everywhere and no one stared at little old me on my own with a rose and a stunning plate of tomatoes & burrata.",
+      "WE FOUND A FLY ON OUR PIZZA.",
+      "The main issue is there's just not enough staff to meet the amount of people that come through on weekends."
+    ],
+    "summary": "都市景観に優れた屋上バーで、食事・ドリンクの品質は概ね高評価である一方、スタッフ不足による待ち時間の長さと顧客への情報提供の不足が課題となっている。"
+  }
+}

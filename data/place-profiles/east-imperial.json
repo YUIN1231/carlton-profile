@@ -1,0 +1,29 @@
+{
+  "slug": "east-imperial",
+  "name": "East Imperial",
+  "generated_at": "2026-06-11T05:32:33.453Z",
+  "review_count": 29,
+  "interview": {
+    "who_goes_there": "家族連れ（多世代を含む）、常連客、仕事仲間のグループ。オーストラリア人を含む国際的な来客もいる",
+    "atmosphere": "静かで落ち着いた雰囲気。フォーマルな設定。兵馬俑など中華の歴史的要素を取り入れた装飾がある",
+    "strengths": [
+      "料理の品質が高く本格的。複数レビューで『メルボルンで食べた最高の中華』『家庭の味』と評価される",
+      "スタッフの親切さと効率性。大人数のグループでも対応可能",
+      "ボリュームが充実しており、『Big serve』と複数言及",
+      "本物の中華料理で、毎回驚きがある"
+    ],
+    "weaknesses": [
+      "価格が高いと感じる顧客が複数。特にお茶などの飲み物が割高との指摘",
+      "営業日による品質のばらつき。火曜日は調理のクオリティが低下した例あり（チャーハンが温め直された、野菜が加熱不足）",
+      "営業時間管理の問題。ピーク外に『キッチンが閉じた』と突然告げられた事例あり。対応が不親切"
+    ],
+    "busy_times_or_waits": "火曜日は営業が低調で雰囲気が『a little dour』との報告。混雑時間帯や待ち時間についての具体的な言及はない",
+    "price_perception": "意見が分かれている。『ちょっと高い』と感じる顧客がいる一方で『妥当な価格』と評価する顧客もいる。チャイなど飲み物は割高との指摘あり",
+    "notable_quotes": [
+      "This is the best Chinese cuisine I ever had in Melbourne. Quiet atmosphere, Nice service, Big serve, Authentic food.",
+      "This is a restaurant that truly has a taste of home cooking. Every meal full of surprises.",
+      "Rude. Uninviting. Took our order then came back 30 mins later and said the kitchen was closed. Horrible experience!"
+    ],
+    "summary": "East Imperial は本格的で美味しい中華料理とスタッフの親切さで高く評価される一方で、営業日による品質のばらつき、価格の高さ、営業時間管理の一貫性に課題がある"
+  }
+}

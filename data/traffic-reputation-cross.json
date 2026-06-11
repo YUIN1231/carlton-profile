@@ -1,0 +1,1623 @@
+{
+  "_description": "Cross-reference of review-signals.json (rating trend/momentum/controversy) against busy-cross-reference.json (destination vs foot-traffic-driven classification). No API cost.",
+  "_methodology_note": "Trend/momentum averages are computed only from places with review_history_complete=true (review_count < 100, per review-signals.json), and withheld (null, reliable=false) when fewer than 5 such places exist in the group.",
+  "generated_at": "2026-06-11T13:05:40.194Z",
+  "groups": {
+    "destination": {
+      "label": "destination",
+      "count": 8,
+      "avg_rating_trend_delta": 0.203,
+      "n_with_trend": 6,
+      "avg_momentum": 9.418,
+      "n_with_momentum": 6,
+      "avg_overall_rating": 3.796,
+      "avg_rating_stddev": 1.346,
+      "reliable": true,
+      "note": null,
+      "places": [
+        {
+          "slug": "7-eleven",
+          "name": "7-Eleven",
+          "review_history_complete": true,
+          "overall_avg_rating": 2.89,
+          "rating_trend_delta": -1.79,
+          "momentum": 1.5
+        },
+        {
+          "slug": "baker-d-chirico",
+          "name": "Baker D. Chirico",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.05,
+          "rating_trend_delta": 0.07,
+          "momentum": 3.63
+        },
+        {
+          "slug": "bakers-delight-carlton",
+          "name": "Bakers Delight Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.05,
+          "rating_trend_delta": -0.34,
+          "momentum": 1.38
+        },
+        {
+          "slug": "brunetti-classico-carlton",
+          "name": "Brunetti Classico Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.77,
+          "rating_trend_delta": -0.24,
+          "momentum": 37
+        },
+        {
+          "slug": "ct-mart",
+          "name": "CT Mart",
+          "review_history_complete": true,
+          "overall_avg_rating": 2.5,
+          "rating_trend_delta": null,
+          "momentum": 0
+        },
+        {
+          "slug": "king-and-godfree",
+          "name": "King & Godfree",
+          "review_history_complete": true,
+          "overall_avg_rating": 3.5,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "pidapipo-carlton",
+          "name": "Pidapipó Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.16,
+          "rating_trend_delta": 2.28,
+          "momentum": null
+        },
+        {
+          "slug": "the-motley-bauhaus",
+          "name": "The Motley Bauhaus",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.45,
+          "rating_trend_delta": 1.24,
+          "momentum": 13
+        }
+      ]
+    },
+    "foot_traffic_driven": {
+      "label": "foot_traffic_driven",
+      "count": 19,
+      "avg_rating_trend_delta": -0.434,
+      "n_with_trend": 8,
+      "avg_momentum": 7.667,
+      "n_with_momentum": 6,
+      "avg_overall_rating": 4.3,
+      "avg_rating_stddev": 1.162,
+      "reliable": true,
+      "note": null,
+      "places": [
+        {
+          "slug": "bws-lygon-court",
+          "name": "BWS Lygon Court",
+          "review_history_complete": true,
+          "overall_avg_rating": 3.62,
+          "rating_trend_delta": -0.43,
+          "momentum": 4
+        },
+        {
+          "slug": "capitano-carlton",
+          "name": "Capitano Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.38,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "carlton-yacht-club",
+          "name": "Carlton Yacht Club",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.13,
+          "rating_trend_delta": -1.31,
+          "momentum": 1
+        },
+        {
+          "slug": "copperwood",
+          "name": "Copperwood",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.9,
+          "rating_trend_delta": -0.11,
+          "momentum": 9
+        },
+        {
+          "slug": "dumpling-chinese-cuisine",
+          "name": "Dumpling & Chinese Cuisine",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.45,
+          "rating_trend_delta": null,
+          "momentum": 0
+        },
+        {
+          "slug": "johnny-vince-and-sams",
+          "name": "Johnny, Vince And Sam's",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.91,
+          "rating_trend_delta": -0.09,
+          "momentum": null
+        },
+        {
+          "slug": "jang-gun-carlton",
+          "name": "Jang Gun Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 3.8,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "johnny-s-green-room",
+          "name": "Johnny’s Green Room",
+          "review_history_complete": true,
+          "overall_avg_rating": 3.5,
+          "rating_trend_delta": -0.63,
+          "momentum": 4
+        },
+        {
+          "slug": "la-cabra-mexican-carlton",
+          "name": "La Cabra Mexican Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.45,
+          "rating_trend_delta": -0.57,
+          "momentum": null
+        },
+        {
+          "slug": "moksha-dining-bar",
+          "name": "Moksha Dining & Bar",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.8,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "nijuusan",
+          "name": "NIJUUSAN",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.48,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "queensberry-hotel",
+          "name": "Queensberry Hotel",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.21,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "shimbashi-soba-sake-bar-carlton-north",
+          "name": "Shimbashi Soba & Sake Bar - Carlton North",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.21,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "super-norma",
+          "name": "Super Norma",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.34,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "the-curtin-john-curtin-hotel",
+          "name": "THE CURTIN (John Curtin hotel)",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.08,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "the-lincoln",
+          "name": "The Lincoln",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.62,
+          "rating_trend_delta": -0.39,
+          "momentum": 28
+        },
+        {
+          "slug": "the-village-seafood-steakhouse-bar",
+          "name": "The Village Seafood & Steakhouse Bar",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.87,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "tiamo",
+          "name": "Tiamo",
+          "review_history_complete": true,
+          "overall_avg_rating": 3.9,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "university-cafe",
+          "name": "University Cafe",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.05,
+          "rating_trend_delta": 0.06,
+          "momentum": null
+        }
+      ]
+    },
+    "mixed": {
+      "label": "mixed",
+      "count": 6,
+      "avg_rating_trend_delta": null,
+      "n_with_trend": 3,
+      "avg_momentum": null,
+      "n_with_momentum": 2,
+      "avg_overall_rating": 4.278,
+      "avg_rating_stddev": 1.178,
+      "reliable": false,
+      "note": "Sample too small (n_with_trend=3 < 5) — avg_rating_trend_delta/avg_momentum withheld.",
+      "places": [
+        {
+          "slug": "attakai-japanese-cafe-carlton",
+          "name": "Attakai - Japanese Cafe Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.13,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "bar-galer",
+          "name": "Bar Galer",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.58,
+          "rating_trend_delta": -0.38,
+          "momentum": 0.57
+        },
+        {
+          "slug": "club-cardi",
+          "name": "Club Cardi",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.95,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "prince-alfred-carlton",
+          "name": "Prince Alfred Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.21,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "the-clyde-hotel",
+          "name": "The Clyde Hotel",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.36,
+          "rating_trend_delta": -0.66,
+          "momentum": null
+        },
+        {
+          "slug": "zap-fitness-24-7-carlton",
+          "name": "Zap Fitness 24/7 Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 3.44,
+          "rating_trend_delta": -0.21,
+          "momentum": 2.45
+        }
+      ]
+    },
+    "unclassified": {
+      "label": "unclassified (no busy-time signal, 10+ reviews)",
+      "count": 162,
+      "avg_rating_trend_delta": -0.12,
+      "n_with_trend": 87,
+      "avg_momentum": 5.62,
+      "n_with_momentum": 81,
+      "avg_overall_rating": 4.473,
+      "avg_rating_stddev": 0.87,
+      "reliable": true,
+      "note": null,
+      "places": [
+        {
+          "slug": "7-eleven-2",
+          "name": "7-Eleven",
+          "review_history_complete": true,
+          "overall_avg_rating": 1.9,
+          "rating_trend_delta": 0.25,
+          "momentum": 2
+        },
+        {
+          "slug": "al-dente-enoteca-restaurant",
+          "name": "Al Dente Enoteca Restaurant",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.83,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "aligned-for-life-pilates-carlton",
+          "name": "Aligned For Life Pilates Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.89,
+          "rating_trend_delta": -0.57,
+          "momentum": 0.54
+        },
+        {
+          "slug": "anytime-fitness-carlton",
+          "name": "Anytime Fitness Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 2.1,
+          "rating_trend_delta": -3.22,
+          "momentum": null
+        },
+        {
+          "slug": "arrow-cafe-carlton",
+          "name": "Arrow Cafe Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.97,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "asakusa-ya",
+          "name": "Asakusa-ya",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.06,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "assembly-carlton",
+          "name": "Assembly - Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.84,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "atsu",
+          "name": "Atsu",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.14,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "ballers-clubhouse-carlton",
+          "name": "Ballers Clubhouse Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 5,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "bar-bellamy",
+          "name": "Bar Bellamy",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.84,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "bar-olo",
+          "name": "Bar Olo",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.42,
+          "rating_trend_delta": 0.47,
+          "momentum": 8.5
+        },
+        {
+          "slug": "barfly-cocktail-catering-bar-hire-melbourne",
+          "name": "Barfly Cocktail Catering | Bar Hire Melbourne",
+          "review_history_complete": true,
+          "overall_avg_rating": 5,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "beku-gelato-carlton",
+          "name": "Bekù Gelato - Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.9,
+          "rating_trend_delta": -0.11,
+          "momentum": null
+        },
+        {
+          "slug": "belle-property-carlton",
+          "name": "Belle Property Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.76,
+          "rating_trend_delta": 0.25,
+          "momentum": 0.2
+        },
+        {
+          "slug": "belle-property-melbourne",
+          "name": "Belle Property Melbourne",
+          "review_history_complete": true,
+          "overall_avg_rating": 5,
+          "rating_trend_delta": 0,
+          "momentum": null
+        },
+        {
+          "slug": "benty-flowers",
+          "name": "Benty Flowers",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.97,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "big-momma-s",
+          "name": "Big Momma's",
+          "review_history_complete": true,
+          "overall_avg_rating": 3.41,
+          "rating_trend_delta": -0.88,
+          "momentum": 0.86
+        },
+        {
+          "slug": "bigmama",
+          "name": "Bigmama",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.41,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "bistra",
+          "name": "Bistra",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.7,
+          "rating_trend_delta": -0.33,
+          "momentum": 9
+        },
+        {
+          "slug": "bloom-republica",
+          "name": "Bloom Republica",
+          "review_history_complete": true,
+          "overall_avg_rating": 5,
+          "rating_trend_delta": 0,
+          "momentum": 0.29
+        },
+        {
+          "slug": "body-concert",
+          "name": "Body Concert",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.65,
+          "rating_trend_delta": -0.07,
+          "momentum": 0.83
+        },
+        {
+          "slug": "bottega-tasca",
+          "name": "Bottega Tasca",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.74,
+          "rating_trend_delta": 0.3,
+          "momentum": 1
+        },
+        {
+          "slug": "bottlemart-on-rathdowne",
+          "name": "Bottlemart On Rathdowne",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.54,
+          "rating_trend_delta": null,
+          "momentum": 0
+        },
+        {
+          "slug": "brunetti-classico-gelato-bar",
+          "name": "Brunetti Classico Gelato Bar",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.24,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "bunjilaka-aboriginal-cultural-centre-museums-victoria",
+          "name": "Bunjilaka Aboriginal Cultural Centre (Museums Victoria)",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.65,
+          "rating_trend_delta": 0.08,
+          "momentum": 1.53
+        },
+        {
+          "slug": "bws-carlton",
+          "name": "BWS Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 2.5,
+          "rating_trend_delta": -0.24,
+          "momentum": 3
+        },
+        {
+          "slug": "cafe-carlton",
+          "name": "Cafe Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.03,
+          "rating_trend_delta": 0.03,
+          "momentum": 38
+        },
+        {
+          "slug": "cafe-tre-sette",
+          "name": "Cafe Tre Sette",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.84,
+          "rating_trend_delta": -0.06,
+          "momentum": 1.38
+        },
+        {
+          "slug": "cannoleria-carlton",
+          "name": "Cannoleria | Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.47,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "carlton-baths",
+          "name": "Carlton Baths",
+          "review_history_complete": true,
+          "overall_avg_rating": 4,
+          "rating_trend_delta": 0.31,
+          "momentum": 2.11
+        },
+        {
+          "slug": "carlton-gardens-playground",
+          "name": "Carlton Gardens Playground",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.47,
+          "rating_trend_delta": -0.53,
+          "momentum": 1.5
+        },
+        {
+          "slug": "carlton-mini-market",
+          "name": "Carlton Mini Market",
+          "review_history_complete": true,
+          "overall_avg_rating": 3.75,
+          "rating_trend_delta": -1,
+          "momentum": null
+        },
+        {
+          "slug": "carlton-set-hairdressing",
+          "name": "Carlton Set Hairdressing",
+          "review_history_complete": true,
+          "overall_avg_rating": 5,
+          "rating_trend_delta": 0,
+          "momentum": 0.5
+        },
+        {
+          "slug": "carlton-supermarket",
+          "name": "Carlton Supermarket",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.6,
+          "rating_trend_delta": -1,
+          "momentum": null
+        },
+        {
+          "slug": "carlton-wine-room",
+          "name": "Carlton Wine Room",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.28,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "casa-del-gelato",
+          "name": "Casa Del Gelato",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.49,
+          "rating_trend_delta": 0.13,
+          "momentum": 1.38
+        },
+        {
+          "slug": "channie-beauty",
+          "name": "Channie Beauty",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.92,
+          "rating_trend_delta": 0.15,
+          "momentum": 0.85
+        },
+        {
+          "slug": "children-s-gallery-melbourne-museum",
+          "name": "Children's Gallery (Melbourne Museum)",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.53,
+          "rating_trend_delta": -0.29,
+          "momentum": 1.53
+        },
+        {
+          "slug": "club-24",
+          "name": "Club 24",
+          "review_history_complete": true,
+          "overall_avg_rating": 3.38,
+          "rating_trend_delta": 0.41,
+          "momentum": 0.46
+        },
+        {
+          "slug": "cm-organics-salon",
+          "name": "CM Organics Salon",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.77,
+          "rating_trend_delta": 0.25,
+          "momentum": 2
+        },
+        {
+          "slug": "coffee-on-drummond",
+          "name": "Coffee On Drummond",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.74,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "coffee-place-189",
+          "name": "Coffee Place 189",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.85,
+          "rating_trend_delta": null,
+          "momentum": 0
+        },
+        {
+          "slug": "coffeeing-korean-eatery-cafe",
+          "name": "Coffeeing 잉커피 | Korean Eatery & Cafe",
+          "review_history_complete": true,
+          "overall_avg_rating": 3.83,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "colour-club",
+          "name": "Colour Club",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.53,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "commercial-real-estate-co",
+          "name": "Commercial Real Estate Co",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.78,
+          "rating_trend_delta": 0.24,
+          "momentum": 0.4
+        },
+        {
+          "slug": "cordelia",
+          "name": "Cordelia",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.33,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "craig-patterson-real-estate",
+          "name": "Craig Patterson Real Estate",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.74,
+          "rating_trend_delta": null,
+          "momentum": 0
+        },
+        {
+          "slug": "cyrus-artlounge",
+          "name": "Cyrus Artlounge",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.79,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "d-o-c-osteria-carlton",
+          "name": "D.O.C Osteria, Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.48,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "da-guido-la-pasta",
+          "name": "Da Guido La Pasta",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.89,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "dandelion-at105",
+          "name": "Dandelion.at105",
+          "review_history_complete": true,
+          "overall_avg_rating": 5,
+          "rating_trend_delta": 0,
+          "momentum": 1.75
+        },
+        {
+          "slug": "demartes-pharmacy",
+          "name": "Demartes Pharmacy",
+          "review_history_complete": true,
+          "overall_avg_rating": 2.97,
+          "rating_trend_delta": null,
+          "momentum": 0
+        },
+        {
+          "slug": "di-stasio-pizzeria",
+          "name": "Di Stasio Pizzeria",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.45,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "dingle-partners-carlton",
+          "name": "Dingle Partners - Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.68,
+          "rating_trend_delta": 0.5,
+          "momentum": 5.33
+        },
+        {
+          "slug": "don-tojo",
+          "name": "Don Tojo",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.41,
+          "rating_trend_delta": -0.62,
+          "momentum": 65
+        },
+        {
+          "slug": "donnini-s",
+          "name": "Donnini's",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.53,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "east-imperial",
+          "name": "East Imperial",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.31,
+          "rating_trend_delta": 0.97,
+          "momentum": 3.14
+        },
+        {
+          "slug": "eshel-salon",
+          "name": "ESHEL SALON",
+          "review_history_complete": true,
+          "overall_avg_rating": 5,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "ezra-hair-salon-korean-hair-salon",
+          "name": "Ezra Hair Salon - Korean Hair Salon",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.45,
+          "rating_trend_delta": -0.62,
+          "momentum": 13
+        },
+        {
+          "slug": "ezymart-599-swanston",
+          "name": "Ezymart 599 Swanston",
+          "review_history_complete": true,
+          "overall_avg_rating": 2.36,
+          "rating_trend_delta": -0.43,
+          "momentum": 0.71
+        },
+        {
+          "slug": "feliz-bakery-cafe",
+          "name": "Feliz Bakery & Cafe",
+          "review_history_complete": true,
+          "overall_avg_rating": 5,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "fernwood-fitness",
+          "name": "Fernwood Fitness",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.54,
+          "rating_trend_delta": 0.02,
+          "momentum": 1.69
+        },
+        {
+          "slug": "flovie-cafe",
+          "name": "FLOVIE CAFE",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.1,
+          "rating_trend_delta": 3.21,
+          "momentum": null
+        },
+        {
+          "slug": "fu-lu-chinese-cafe-take-away",
+          "name": "Fu Lu Chinese Cafe & Take Away",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.62,
+          "rating_trend_delta": 0.51,
+          "momentum": 1.77
+        },
+        {
+          "slug": "gelatissimo-lygon-st",
+          "name": "Gelatissimo Lygon St",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.49,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "gertrude-grocer-carlton",
+          "name": "Gertrude Grocer Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.79,
+          "rating_trend_delta": 0.43,
+          "momentum": 1
+        },
+        {
+          "slug": "glo-gelato",
+          "name": "GLO GELATO",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.8,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "glo-pasticceria",
+          "name": "GLO PASTICCERIA",
+          "review_history_complete": true,
+          "overall_avg_rating": 5,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "good-measure",
+          "name": "Good Measure",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.66,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "green-man-s-arms-bar-and-restaurant",
+          "name": "Green Man's Arms Bar and Restaurant",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.53,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "green-monday-studios",
+          "name": "Green Monday Studios",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.95,
+          "rating_trend_delta": 0.06,
+          "momentum": 0.25
+        },
+        {
+          "slug": "hair-enhance-carlton",
+          "name": "Hair Enhance Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.41,
+          "rating_trend_delta": -0.65,
+          "momentum": 8.67
+        },
+        {
+          "slug": "hakata-gensuke-carlton-tonkotsu-ramen",
+          "name": "Hakata Gensuke Carlton Tonkotsu Ramen",
+          "review_history_complete": true,
+          "overall_avg_rating": 3.86,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "hao-shi-guang",
+          "name": "Hǎo shí guāng",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.31,
+          "rating_trend_delta": -0.6,
+          "momentum": 0.67
+        },
+        {
+          "slug": "health-hub-pharmacies-carlton",
+          "name": "Health Hub Pharmacies Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.78,
+          "rating_trend_delta": -0.36,
+          "momentum": 2.2
+        },
+        {
+          "slug": "heartattack-and-vine",
+          "name": "Heartattack and Vine",
+          "review_history_complete": true,
+          "overall_avg_rating": 3.93,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "heebi",
+          "name": "HEEBI",
+          "review_history_complete": true,
+          "overall_avg_rating": 5,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "her-cafe",
+          "name": "Her Cafe",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.42,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "hidden-forest",
+          "name": "Hidden Forest",
+          "review_history_complete": true,
+          "overall_avg_rating": 3.4,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "honey-mi-city",
+          "name": "Honey Mi (City)",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.9,
+          "rating_trend_delta": -0.11,
+          "momentum": 27
+        },
+        {
+          "slug": "humble-rays-carlton",
+          "name": "Humble Rays Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "icake",
+          "name": "iCake",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.76,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "iga-local-grocer-lygon-st-plus-liquor",
+          "name": "IGA Local Grocer Lygon St Plus Liquor",
+          "review_history_complete": true,
+          "overall_avg_rating": 4,
+          "rating_trend_delta": -0.22,
+          "momentum": 1
+        },
+        {
+          "slug": "il-gambero",
+          "name": "Il Gambero",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.26,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "impacta-commercial-advocates",
+          "name": "Impacta Commercial Advocates",
+          "review_history_complete": true,
+          "overall_avg_rating": 5,
+          "rating_trend_delta": 0,
+          "momentum": 4.25
+        },
+        {
+          "slug": "international-equities-carlton",
+          "name": "International Equities Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.59,
+          "rating_trend_delta": 0.69,
+          "momentum": 10
+        },
+        {
+          "slug": "jimmy-watson-s",
+          "name": "Jimmy Watson's",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.41,
+          "rating_trend_delta": -0.27,
+          "momentum": 1.17
+        },
+        {
+          "slug": "kabuki-hair-studio",
+          "name": "Kabuki Hair Studio",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.79,
+          "rating_trend_delta": 0.23,
+          "momentum": 2
+        },
+        {
+          "slug": "kahaani",
+          "name": "Kahaani",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.31,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "kantin-carlton-halal-food",
+          "name": "Kantin - Carlton (HALAL Food)",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.62,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "karmart",
+          "name": "Karmart",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.6,
+          "rating_trend_delta": 0.44,
+          "momentum": 0.5
+        },
+        {
+          "slug": "katamo-hair-salon",
+          "name": "KATAMO HAIR SALON",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.59,
+          "rating_trend_delta": -0.43,
+          "momentum": 37
+        },
+        {
+          "slug": "katsuduo",
+          "name": "KatsuDuo",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.79,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "kazuki-s-restaurant",
+          "name": "Kazuki's Restaurant",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.63,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "kelly-shiel",
+          "name": "Kelly & Shiel",
+          "review_history_complete": true,
+          "overall_avg_rating": 3.83,
+          "rating_trend_delta": -1.91,
+          "momentum": 4
+        },
+        {
+          "slug": "kfc-carlton",
+          "name": "KFC Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.79,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "korean-celebrity-hair-salon-by-cho-a-in-melbourne",
+          "name": "korean celebrity hair salon by CHO A, in melbourne",
+          "review_history_complete": true,
+          "overall_avg_rating": 5,
+          "rating_trend_delta": 0,
+          "momentum": 1.25
+        },
+        {
+          "slug": "kumo-kitchen",
+          "name": "Kumo Kitchen",
+          "review_history_complete": true,
+          "overall_avg_rating": 5,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "la-spaghettata-restaurant",
+          "name": "La Spaghettata Restaurant",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.57,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "lagoon-dining",
+          "name": "Lagoon Dining",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.28,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "le-ciel-hair-salon",
+          "name": "Le Ciel Hair Salon",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.9,
+          "rating_trend_delta": -0.11,
+          "momentum": 38
+        },
+        {
+          "slug": "lincoln-square-fitness",
+          "name": "Lincoln Square Fitness",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.28,
+          "rating_trend_delta": -1.44,
+          "momentum": 1
+        },
+        {
+          "slug": "little-lygon-bar",
+          "name": "Little Lygon Bar",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.79,
+          "rating_trend_delta": -0.21,
+          "momentum": 38
+        },
+        {
+          "slug": "lord-lygon",
+          "name": "Lord Lygon",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.59,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "lorenzo-lygon-hairdressers",
+          "name": "Lorenzo Lygon Hairdressers",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.86,
+          "rating_trend_delta": -0.04,
+          "momentum": 1
+        },
+        {
+          "slug": "luna-bakery",
+          "name": "Luna Bakery",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.68,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "madam-frou-frou",
+          "name": "Madam Frou Frou",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.87,
+          "rating_trend_delta": null,
+          "momentum": 0
+        },
+        {
+          "slug": "madeleine-de-proust-patisserie",
+          "name": "Madeleine de Proust Patisserie",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.8,
+          "rating_trend_delta": -0.4,
+          "momentum": 1
+        },
+        {
+          "slug": "market-lane-coffee-carlton",
+          "name": "Market Lane Coffee - Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 3.11,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "melbourne-museum",
+          "name": "Melbourne Museum",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.63,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "momo-sushi-2",
+          "name": "Momo Sushi",
+          "review_history_complete": true,
+          "overall_avg_rating": 3.47,
+          "rating_trend_delta": 1.81,
+          "momentum": 1
+        },
+        {
+          "slug": "momo-sushi",
+          "name": "MoMo Sushi",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.71,
+          "rating_trend_delta": -0.63,
+          "momentum": 0.22
+        },
+        {
+          "slug": "museo-italiano",
+          "name": "Museo Italiano",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.44,
+          "rating_trend_delta": -0.88,
+          "momentum": 3
+        },
+        {
+          "slug": "musu-co",
+          "name": "musu&co",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.45,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "nage-studio",
+          "name": "Nage Studio",
+          "review_history_complete": true,
+          "overall_avg_rating": 5,
+          "rating_trend_delta": 0,
+          "momentum": 0.86
+        },
+        {
+          "slug": "nene-chicken-carlton",
+          "name": "Nene Chicken Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 2.7,
+          "rating_trend_delta": 0.9,
+          "momentum": 0.75
+        },
+        {
+          "slug": "new-international-bookshop",
+          "name": "New International Bookshop",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.76,
+          "rating_trend_delta": -0.86,
+          "momentum": 1.5
+        },
+        {
+          "slug": "one-plus-convenience",
+          "name": "One plus convenience 壹家便利店",
+          "review_history_complete": true,
+          "overall_avg_rating": 5,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "oporto-carlton",
+          "name": "Oporto Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.52,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "organika-hair-carlton",
+          "name": "Organika Hair Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.69,
+          "rating_trend_delta": -0.32,
+          "momentum": null
+        },
+        {
+          "slug": "panda-hot-pot",
+          "name": "Panda Hot Pot",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.97,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "paragon-real-estate",
+          "name": "Paragon Real Estate",
+          "review_history_complete": true,
+          "overall_avg_rating": 3.55,
+          "rating_trend_delta": -2.26,
+          "momentum": 1.25
+        },
+        {
+          "slug": "personal-training-prime-40",
+          "name": "Personal Training Prime 40",
+          "review_history_complete": true,
+          "overall_avg_rating": 5,
+          "rating_trend_delta": 0,
+          "momentum": 0.83
+        },
+        {
+          "slug": "piazza-italia",
+          "name": "Piazza Italia",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.63,
+          "rating_trend_delta": -0.39,
+          "momentum": 57
+        },
+        {
+          "slug": "piccolo-mondo",
+          "name": "Piccolo Mondo",
+          "review_history_complete": true,
+          "overall_avg_rating": 3.84,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "pickford-pharmacy",
+          "name": "Pickford Pharmacy",
+          "review_history_complete": true,
+          "overall_avg_rating": 5,
+          "rating_trend_delta": 0,
+          "momentum": 1.71
+        },
+        {
+          "slug": "pitch-real-estate",
+          "name": "Pitch Real Estate",
+          "review_history_complete": true,
+          "overall_avg_rating": 5,
+          "rating_trend_delta": 0,
+          "momentum": null
+        },
+        {
+          "slug": "players-on-lygon",
+          "name": "Players on Lygon",
+          "review_history_complete": true,
+          "overall_avg_rating": 3.4,
+          "rating_trend_delta": 1.5,
+          "momentum": 2
+        },
+        {
+          "slug": "rathdowne-reeves-cafe",
+          "name": "Rathdowne & Reeves Cafe",
+          "review_history_complete": true,
+          "overall_avg_rating": 5,
+          "rating_trend_delta": 0,
+          "momentum": null
+        },
+        {
+          "slug": "raw-element",
+          "name": "Raw Element",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.6,
+          "rating_trend_delta": 0.44,
+          "momentum": 0.33
+        },
+        {
+          "slug": "readings-carlton",
+          "name": "Readings Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.55,
+          "rating_trend_delta": -0.46,
+          "momentum": null
+        },
+        {
+          "slug": "readings-kids-carlton",
+          "name": "Readings Kids (Carlton)",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.67,
+          "rating_trend_delta": 0.16,
+          "momentum": 2
+        },
+        {
+          "slug": "rented-property-management",
+          "name": "Rented Property Management",
+          "review_history_complete": true,
+          "overall_avg_rating": 5,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "road-to-zero-experience-melbourne-museum",
+          "name": "Road to Zero experience (Melbourne Museum)",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.9,
+          "rating_trend_delta": -0.33,
+          "momentum": 1.5
+        },
+        {
+          "slug": "schneier-pharmacy",
+          "name": "Schneier Pharmacy",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.39,
+          "rating_trend_delta": -0.5,
+          "momentum": 2
+        },
+        {
+          "slug": "scopri-italian-food-and-wine",
+          "name": "Scopri Italian Food and Wine",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.89,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "secret-agent-property-advisory-research",
+          "name": "Secret Agent Property Advisory & Research",
+          "review_history_complete": true,
+          "overall_avg_rating": 5,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "seoul-pocha-korean-eatery-pub",
+          "name": "Seoul Pocha - Korean Eatery & Pub",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.4,
+          "rating_trend_delta": null,
+          "momentum": 0
+        },
+        {
+          "slug": "seven-seeds-coffee-roasters",
+          "name": "Seven Seeds Coffee Roasters",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.7,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "shinbashi-yakiniku",
+          "name": "Shinbashi Yakiniku",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.07,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "shukufuku-japanese-bento",
+          "name": "Shukufuku Japanese Bento",
+          "review_history_complete": true,
+          "overall_avg_rating": 3.2,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "snackmonster-bar",
+          "name": "SnackMonster Bar",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.95,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "somachi-yoga",
+          "name": "SomaChi Yoga",
+          "review_history_complete": true,
+          "overall_avg_rating": 5,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "sparks-melbourne",
+          "name": "Sparks Melbourne",
+          "review_history_complete": true,
+          "overall_avg_rating": 2.76,
+          "rating_trend_delta": 0.79,
+          "momentum": 2.33
+        },
+        {
+          "slug": "standing-room-coffee-carlton",
+          "name": "Standing Room Coffee - Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.58,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "sushi-ten",
+          "name": "Sushi Ten",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.52,
+          "rating_trend_delta": -0.09,
+          "momentum": 0.88
+        },
+        {
+          "slug": "tamagold-property-solutions",
+          "name": "Tamagold Property Solutions",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.56,
+          "rating_trend_delta": 0.63,
+          "momentum": 1.6
+        },
+        {
+          "slug": "the-french-lettuce",
+          "name": "The French Lettuce",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.1,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "the-heart-of-carlton",
+          "name": "The Heart of Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.74,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "the-martini-lounge-nightclub",
+          "name": "The Martini Lounge & Nightclub",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.92,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "timber-greens-carlton",
+          "name": "Timber + Greens - Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.9,
+          "rating_trend_delta": -0.4,
+          "momentum": 0.38
+        },
+        {
+          "slug": "torissong",
+          "name": "Torissong",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.16,
+          "rating_trend_delta": 0.18,
+          "momentum": null
+        },
+        {
+          "slug": "universal-restaurant",
+          "name": "Universal Restaurant",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.79,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "urban-antidote-wedding-event-florist",
+          "name": "Urban Antidote Wedding & Event Florist",
+          "review_history_complete": true,
+          "overall_avg_rating": 5,
+          "rating_trend_delta": 0,
+          "momentum": 1
+        },
+        {
+          "slug": "villa-pilates-carlton",
+          "name": "Villa Pilates Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 5,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "vintage-cellars-carlton",
+          "name": "Vintage Cellars Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.28,
+          "rating_trend_delta": -1.44,
+          "momentum": 0.67
+        },
+        {
+          "slug": "waves-hair-studio",
+          "name": "WAVES HAIR STUDIO",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.9,
+          "rating_trend_delta": -0.21,
+          "momentum": 1.17
+        },
+        {
+          "slug": "whitefox-real-estate-carlton",
+          "name": "WHITEFOX Real Estate - Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.9,
+          "rating_trend_delta": -0.15,
+          "momentum": 2
+        },
+        {
+          "slug": "woodfrog-bakery-carlton",
+          "name": "Woodfrog Bakery Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.5,
+          "rating_trend_delta": null,
+          "momentum": null
+        },
+        {
+          "slug": "woolworths-carlton",
+          "name": "Woolworths Carlton",
+          "review_history_complete": true,
+          "overall_avg_rating": 3.82,
+          "rating_trend_delta": -1.28,
+          "momentum": 18
+        },
+        {
+          "slug": "yoga-bhuja",
+          "name": "YOGA Bhuja",
+          "review_history_complete": true,
+          "overall_avg_rating": 5,
+          "rating_trend_delta": 0,
+          "momentum": null
+        },
+        {
+          "slug": "zowie-evans-hairdressing",
+          "name": "Zowie Evans Hairdressing",
+          "review_history_complete": true,
+          "overall_avg_rating": 4.85,
+          "rating_trend_delta": 0.16,
+          "momentum": 1
+        }
+      ]
+    }
+  }
+}

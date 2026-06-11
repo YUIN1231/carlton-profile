@@ -1,0 +1,33 @@
+{
+  "slug": "demartes-pharmacy",
+  "name": "Demartes Pharmacy",
+  "generated_at": "2026-06-11T05:30:01.086Z",
+  "review_count": 29,
+  "interview": {
+    "who_goes_there": "地元の常連客（4年以上通う人を含む）、処方箋が必要な患者、ワクチン接種者、緊急時・医療機関からの直後の来店者、子どもの薬が必要な親など幅広い年齢層",
+    "atmosphere": "待合スペースが狭く、処方箋情報が店内に聞こえやすい構造。肯定的レビューでは「Happy atmosphere」と評価される一方、負のレビューでは対応による不快感が目立つ",
+    "strengths": [
+      "特定スタッフ（Luna、Ryan、Josephなど）の親切さと親身な対応",
+      "迅速で効率的なサービス",
+      "薬学的なアドバイスの質",
+      "24時間営業（2023年3月現在）",
+      "珍しい医薬品の取り扱い"
+    ],
+    "weaknesses": [
+      "年配の男性スタッフ（オーナーと思われる）の無礼で横柄な態度、顧客を煩わしいとみなす姿勢",
+      "オーナーと思われるWendyの無礼さ、顧客への偏見、一貫性のない対応",
+      "患者の個人情報（処方箋内容）をプライバシーを守らずに話す",
+      "価格が高い、割高",
+      "スタッフの薬学知識に差がある",
+      "対応の一貫性の欠如（スタッフによって大きく異なる）"
+    ],
+    "busy_times_or_waits": "待合スペースが限定的で、プライバシーの懸念あり。閉店ぎりぎりでも対応可能との記述あり",
+    "price_perception": "「Too expensive」「horrific prices」との評価。統計宣誓供述書署名に$10の有料請求が問題指摘されている（本来無料）",
+    "notable_quotes": [
+      "I've been coming here for almost 4 years now for everything from the flu to vaccines to dog bites and I swear they are lifesavers.",
+      "This is the worst pharmacy I've ever been to. The pharmacist humiliated me during a very difficult time by querying my prescription, not giving me what I needed, making me emotional...",
+      "The pharmacist lacked all empathy, and I honestly don't know why she acted that way."
+    ],
+    "summary": "医療専門性は評価される一方で、スタッフ対応に極端な二面性がある。親切で熱心なスタッフがいるが、特定の年配男性スタッフと経営者の無礼さ・プライバシー軽視が複数レビューで批判されており、価格も高いと評価されている。"
+  }
+}

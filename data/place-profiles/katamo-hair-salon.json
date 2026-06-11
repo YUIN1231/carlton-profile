@@ -1,0 +1,31 @@
+{
+  "slug": "katamo-hair-salon",
+  "name": "KATAMO HAIR SALON",
+  "generated_at": "2026-06-11T05:47:52.992Z",
+  "review_count": 40,
+  "interview": {
+    "who_goes_there": "一見客、観光客、常連客、家族・パートナー同伴者。友人の紹介で訪れる人も多い。幅広い年齢層が利用している。",
+    "atmosphere": "プロフェッショナルだが親しみやすく、リラックスできる雰囲気。スタッフが友好的で歓迎的。サロンに犬（Luca）がいることも客の好感につながっている。",
+    "strengths": [
+      "個別スタッフ（特にKray、Elva、Jim、Dex）の高い技術力と丁寧な対応。ヘアスタイルの仕上がりについて繰り返し褒められている。",
+      "オンラインブッキングの利便性と、当日予約にも対応可能。待ち時間なしで対応している事例も複数。",
+      "カウンセリングの丁寧さ。スタイルの相談に耳を傾け、顧客のニーズに応じた提案をしている。",
+      "中国語対応など多言語でのコミュニケーション。",
+      "サービスに対して価格が妥当と感じる客が複数いる。"
+    ],
+    "weaknesses": [
+      "オンライン決済システムの不透明さ。GST表記なしの価格表示、カード支払い時の手数料強制。",
+      "スタッフ間の技術・対応品質に大きなばらつきがある。一部の男性スタッフについて否定的なレビューあり。",
+      "パーマ施術の失敗事例。完成度の不足に加え、化学薬品による目の充血や頭痛などの健康被害を報告した客がいる。",
+      "顧客対応の柔軟性に欠ける。時間誤解によるキャンセル時の返金対応が不十分だった例がある。"
+    ],
+    "busy_times_or_waits": "待ち時間なしでの対応が可能なケースが複数あるが、混雑時には混雑している様子もうかがえる。いずれのケースも対応されている。",
+    "price_perception": "「Very good price for the service received」という肯定的評価がある一方、GST別表示とカード手数料の存在が不満を招いている。",
+    "notable_quotes": [
+      "Absolutely loved how communicative Kray was about what I wanted and how we could achieve that for my hair. Loved the experience a lot!",
+      "Elva is the best hairdresser with creativity and carefully cater all my short term and long term.needs. Friendly, patient and excellent in cutting, colour and perm",
+      "My health is compromised because of this unethical behaviour - I am writing this so no one makes the same mistake as I do."
+    ],
+    "summary": "スタッフの個別対応と高い技術力が顧客に強く支持されており、多くの常連客と観光客が満足度の高いレビューを寄せている。一方で、オンライン決済システムの透明性不足、スタッフ間の品質差、パーマの失敗による健康被害といった課題が存在する。"
+  }
+}

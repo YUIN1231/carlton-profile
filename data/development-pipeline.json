@@ -1,0 +1,68 @@
+{
+  "_source": "building-permits (data.melbourne.vic.gov.au Open Data, see sources.json)",
+  "area_filter": "CARLTON VIC 3053",
+  "period": {
+    "from": "2025-06-11",
+    "to": "2026-06-11",
+    "label": "trailing 12 months"
+  },
+  "fetched_at": "2026-06-11T12:03:34.553Z",
+  "summary": {
+    "permit_count": 253,
+    "total_estimated_cost": 800641367
+  },
+  "by_certificate_type": [
+    {
+      "permit_certificate_type": "Building Permit",
+      "count": 126,
+      "total_cost": 332705723
+    },
+    {
+      "permit_certificate_type": "Certificate of Final Inspection",
+      "count": 110,
+      "total_cost": 266270359
+    },
+    {
+      "permit_certificate_type": "Occupancy Permit",
+      "count": 17,
+      "total_cost": 201665285
+    }
+  ],
+  "top_projects": [
+    {
+      "address": "482-492 Drummond Street, CARLTON VIC 3053",
+      "desc_of_works": "Construction of a new mixed use residential building - Stage 2 - Footings, slab on ground, in-ground services & structure up to ground floor slab only",
+      "estimated_cost_of_works": 77338799,
+      "issue_date": "2025-06-23",
+      "permit_certificate_type": "Building Permit"
+    },
+    {
+      "address": "4-12 Leicester Place, CARLTON VIC 3053",
+      "desc_of_works": "4-12 Leicester Place Carlton Student Accommodation - Stage 1: excavation, retention system, structural works up to ground floor slab and in ground services",
+      "estimated_cost_of_works": 46756787,
+      "issue_date": "2025-09-19",
+      "permit_certificate_type": "Building Permit"
+    },
+    {
+      "address": "171-197 Cardigan Street, CARLTON VIC 3053",
+      "desc_of_works": "Stage 1 - Basement Retention System",
+      "estimated_cost_of_works": 40370000,
+      "issue_date": "2025-11-14",
+      "permit_certificate_type": "Certificate of Final Inspection"
+    },
+    {
+      "address": "20 Elgin Street, CARLTON VIC 3053",
+      "desc_of_works": "Stage 2 - Demolition",
+      "estimated_cost_of_works": 12562521,
+      "issue_date": "2025-06-16",
+      "permit_certificate_type": "Building Permit"
+    },
+    {
+      "address": "141 Nicholson Street, CARLTON VIC 3053",
+      "desc_of_works": "Stage 2 - Demolition",
+      "estimated_cost_of_works": 12562521,
+      "issue_date": "2025-06-16",
+      "permit_certificate_type": "Building Permit"
+    }
+  ]
+}

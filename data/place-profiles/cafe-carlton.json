@@ -1,0 +1,35 @@
+{
+  "slug": "cafe-carlton",
+  "name": "Cafe Carlton",
+  "generated_at": "2026-06-11T05:18:44.264Z",
+  "review_count": 39,
+  "interview": {
+    "who_goes_there": "大学生（複数言及）、仕事帰りや勤務中に立ち寄る周辺オフィスワーカー、常連客、イスラム教徒を含む地元住民",
+    "atmosphere": "カジュアルで落ち着いた雰囲気。インテリアは凝っていないが、居心地が良く会話や仕事に向いた空間。音楽の評価も高い",
+    "strengths": [
+      "マッチャの種類と品質（「one of the best matchas in melb」、シナモンスクロール、クリームブリュレなど複数フレーバーで高評価）",
+      "ラム肉サンドイッチ（特にLamb Royaleは「masterpiece」や「best sandwich」との声が複数）",
+      "サンドイッチのボリュームと新鮮さ（「made fresh to order」、パンのクリスピーさが言及される）",
+      "コーヒーの安定した品質",
+      "ハラール認定による対応",
+      "スタッフの親切さ（肯定的レビューでの言及）"
+    ],
+    "weaknesses": [
+      "スタッフ対応のバラつき（親切と報告する一方で、「極めて失礼」「ガムを噛みながら対応」との苦情も複数）",
+      "トレーニング不足による品質低下（マッチャの配分比が「80%牛乳、15%シナモン、5%マッチャ」など、比率の不安定さ）",
+      "待ち時間と提供速度（無料マッチャキャンペーンで1時間待ち、通常時も遅いとの指摘）",
+      "価格の高さ（特に大学生向けエリアとしては、大きいマッチャ$13が複数レビューで批判）",
+      "品質のバラつき（「最初は完璧だったが最近は急速に低下」との報告）",
+      "サンドイッチのパンの乾燥",
+      "デカフなし、Wi-Fiなしの施設制限"
+    ],
+    "busy_times_or_waits": "営業時間中のラッシュ時は混雑。無料マッチャキャンペーン時は1時間待ちの報告あり。通常時も「提供が遅い」「待ち時間が長い」との複数言及",
+    "price_perception": "安いという評価（「Portions are so good for the price」）と高いという評価が対立。特に大学生層からは、品質に対してマッチャの$13は不相応に高いとの批判が複数件。同じ価格帯のコンペティターが周辺に多いことも指摘される",
+    "notable_quotes": [
+      "One of the best matchas in melb. Been coming here essentially every morning over the last few weeks as ive been working in the area. The matcha here is insaneeee.",
+      "Today, I paid $13 for a cinnamon scroll matcha and watched the waiter poor 80% milk, 15% cinnamon, and 5% matcha. Genuinely just tasted like straight sugar milk. Unappetising. You've lost my loyalty!",
+      "It knows what it is, and it does it well."
+    ],
+    "summary": "Cafe Carltonはマッチャとラム肉サンドイッチで地元と大学生から評価されているが、スタッフ対応のばらつき、品質低下、高い価格設定が顧客ロイヤルティを蝕んでいる。肯定的レビューと否定的レビューの間にスタッフとメニュー品質の一貫性の問題が潜在していることが読み取れる。"
+  }
+}

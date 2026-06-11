@@ -1,0 +1,34 @@
+{
+  "slug": "flovie-cafe",
+  "name": "FLOVIE CAFE",
+  "generated_at": "2026-06-11T05:34:59.378Z",
+  "review_count": 40,
+  "interview": {
+    "who_goes_there": "大学生（Melbourne大学近隣）、家族連れ、女性グループ、カップル、インスタグラムユーザー。学生割引の存在から学生顧客も利用。高齢の親を連れて来る顧客も存在",
+    "atmosphere": "花で満たされた美しく落ち着いた空間。エレガントで温かみのあるインテリア。ビンテージの詳細が特徴で、写真映えする。ただし狭いと感じる顧客も存在",
+    "strengths": [
+      "花の装飾とビジュアル（最も頻繁に繰り返し言及される）",
+      "食事の品質と多様性（トリュフクリームパスタ、ウベリコッタホットケーキ、ベネディクト、レンダン、ナシレマなど）",
+      "ドリンクメニュー（ローズラテ、ウベココナッツラテなど）",
+      "スタッフの温かさと親切さ（多くの肯定的レビューで言及）",
+      "イベント・小規模結婚式用のスペース",
+      "大きなポーション（フライドポテトなど）"
+    ],
+    "weaknesses": [
+      "営業時間の不正確さ（Google3:30pm、Apple Maps4pm、実際3pm）",
+      "サービスの不一貫性（スタッフの態度や対応がばらつく）",
+      "食品衛生管理（髪の毛の混入、汚いトイレ）",
+      "価格に見合わない場合がある（チャイ、ポルトガルタルト、サーモン）",
+      "誤請求と対応の問題（クロワッサンの価格誤請求、テイクアウェイボックス有料化）",
+      "予約システムと実行のギャップ（特別リクエストが確認されていない）"
+    ],
+    "busy_times_or_waits": null,
+    "price_perception": "プレミアム価格帯。食事の品質が高い場合は価格相応と判断されるが、低品質の場合は割高と感じられる。学生割引が存在",
+    "notable_quotes": [
+      "Florist meets cafe, and honestly, it's pure magic. 🌸✨ Found my new favorite corner in Carlton",
+      "We were then turned away. Being Mother's Day, it was impossible to get a reservation elsewhere on short notice and it was extremely disappointing",
+      "service was still somehow feels unwelcoming and unthoughtful. Seemed like staffs here were not really into hospitality and serving customers"
+    ],
+    "summary": "美しい花の装飾とインスタ映えする空間が最大の特徴で、食事の品質も全体的に高く評価されているが、営業時間の不正確さとサービスの不一貫性が繰り返し指摘される課題。肯定的レビューが大多数だが、衛生管理と予約対応に改善の余地がある"
+  }
+}

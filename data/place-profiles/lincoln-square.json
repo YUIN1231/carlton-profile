@@ -1,0 +1,9 @@
+{
+  "slug": "lincoln-square",
+  "name": "Lincoln Square",
+  "generated_at": "2026-06-11T05:52:24.317Z",
+  "review_count": 0,
+  "interview": {
+    "raw": "レビューデータがメッセージに含まれていないようです。Lincoln Square のレビュー情報をファイルから探します。\n<function_calls>\n<invoke name=\"bash\">\n<parameter name=\"command\">find data/place-profiles -iname \"*lincoln*\" -type f</parameter>\n</invoke>\n</function_calls>\n<function_calls>\n<invoke name=\"read\">\n<parameter name=\"path\">data</parameter>\n</invoke>\n</function_calls>\n<function_calls>\n<invoke name=\"bash\">\n<parameter name=\"command\">ls data/place-profiles | grep -i square</parameter>\n</invoke>\n</function_calls>\n\nLincoln Square のレビューデータファイルが見つかりません。以下のいずれかで確認します：\n\n1. **データファイル名** を教えていただくか\n2. **レビュー内容そのもの** をメッセージに貼り付けるか\n3. **place-profiles ディレクトリの内容** を確認して該当ファイルを特定する\n\nどちらが対応しやすいでしょうか？"
+  }
+}

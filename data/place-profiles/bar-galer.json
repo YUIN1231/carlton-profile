@@ -1,0 +1,33 @@
+{
+  "slug": "bar-galer",
+  "name": "Bar Galer",
+  "generated_at": "2026-06-11T05:07:10.788Z",
+  "review_count": 33,
+  "interview": {
+    "who_goes_there": "Carlton 大学周辺の大学生（特に通学生）、若い世代、カップル、グループ客。週末にライブミュージックを楽しむ来客が多い。パフォーマーとしても利用する常連ボーカリストも在籍。",
+    "atmosphere": "地下の vintage basement bar。moody で暗く、装飾が美しく落ち着いている。classic Western と Chinese style の融合。speakeasy スタイルの classic cocktail bar。週末はライブバンド演奏。",
+    "strengths": [
+      "ライブミュージック・ライブバンドの質の高さ",
+      "シグネチャーカクテルなどのドリンク品質",
+      "落ち着き（calm）で cozy、stylish な雰囲気・vibe",
+      "アジア風 finger food を含む食事（salt and pepper calamari、ox tongue skewers、matcha tiramisu など）",
+      "デザイン・装飾の質の高さ",
+      "パーティー・プライベートイベント時のスタッフサポート"
+    ],
+    "weaknesses": [
+      "entrance fee 規制の混乱と不平等な扱い（同じ客でも異なる制限・カクテル選択制限が不透明に適用される）",
+      "サービス品質の不一貫性（提供時間が長い、スタッフが顧客にサーブしないケースあり）",
+      "現金非対応",
+      "メニュー（黒地）が読みにくい",
+      "営業時間前の学生による騒音"
+    ],
+    "busy_times_or_waits": "待ち時間について「30分待つ」との言及あり。ライブミュージックは木曜～土曜夜間開催、19:30～22:00 が主な時間帯。",
+    "price_perception": "entry ticket $25（ドリンク無料含む）は「良い deal」との好評あり。全体的には「価格は適切」との評価が複数。ただしドリンク品質が「平均的」との指摘も 1 件。",
+    "notable_quotes": [
+      "We booked the downstairs bar for my partner's 40th birthday and could not be more happy with how the night turned out.",
+      "Atmosphere is 100% - moody, dimly lit, well decorated.",
+      "I love this bar so much! Truly a hidden gem."
+    ],
+    "summary": "Carlton 大学周辺のライブミュージック中心の basement bar。若い世代から高く評価されており、特に雰囲気と live performance が強み。一方、サービス品質の不一貫性と entrance fee 規制に関する顧客不満が課題。"
+  }
+}

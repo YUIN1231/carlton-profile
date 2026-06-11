@@ -1,0 +1,29 @@
+{
+  "slug": "schneier-pharmacy",
+  "name": "Schneier Pharmacy",
+  "generated_at": "2026-06-11T09:59:31.359Z",
+  "review_count": 18,
+  "interview": {
+    "who_goes_there": "4年以上〜20年超の長期的な地域常連客が中心。リピーター率が高く、信頼関係が構築されている",
+    "atmosphere": "アットホームでカジュアルな雰囲気（「funny little store」「charm」）。一方で外観・内装は質素で、清潔感に関する評価は混在している",
+    "strengths": [
+      "スタッフの親切さ・フレンドリーさ（「friendly service」「helpful and friendly」が繰り返し言及）",
+      "ファーマシスト（特にSam）の薬学専門性と人格（「Best Pharmacist in Melbourne」「genuine person」「go the extra mile」）",
+      "手頃な価格設定（「great price」「affordable prices」）",
+      "7日営業の対応（常連顧客から高く評価）"
+    ],
+    "weaknesses": [
+      "店舗の外観・清潔感（「Grubby」「run down」）",
+      "Chemist Warehouseとの価格競争で割高に見える場合がある（「paid double the price」）",
+      "営業時間表記の信頼性（「Weren't open, even tho Google said they were」）"
+    ],
+    "busy_times_or_waits": null,
+    "price_perception": "肯定的評価が優位（手頃・安い）だが、競合薬局との価格差を指摘する顧客も存在。価格認識に一定のばらつきがある",
+    "notable_quotes": [
+      "The aBest by far Pharmacist in Melbourne by my standards !",
+      "Sam, Wendy and the team work tirelessly 7 days a week for us all.",
+      "The loveliest and most compassionate service - including weekends. It's a funny little store, which just adds to the charm."
+    ],
+    "summary": "人格的に優れたスタッフとファーマシスト（特にSam）による信頼性の高いサービスが評判の核。20年超の常連に支えられた地域密着型薬局だが、店舗の外観・清潔感が課題として残っている。"
+  }
+}

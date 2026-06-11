@@ -1,0 +1,30 @@
+{
+  "slug": "bws-lygon-court",
+  "name": "BWS Lygon Court",
+  "generated_at": "2026-06-11T05:18:08.746Z",
+  "review_count": 29,
+  "interview": {
+    "who_goes_there": "夜間（19時以降）にアルコール購入目的で訪れる顧客。複数のレビューから同じ時間帯に複数人が来店していることが確認できる",
+    "atmosphere": "清潔で、ビール等の飲料が冷たく保たれている",
+    "strengths": [
+      "スタッフの親切さと対応の良さ（「very helpful」「nice」「friendly」「polite」が複数回言及）",
+      "品揃えの豊富さ（「Great range」「Well stocked」「Great selection」が複数回言及）",
+      "新しい店舗（複数のレビューで「new place」「new store」と肯定的に評価）",
+      "立地の良さ（ウールワースと駐車場に隣接）"
+    ],
+    "weaknesses": [
+      "Google Mapsの営業時間表示が実際の営業時間と一致していない（6件以上で言及）",
+      "営業再開予定時間が短すぎる表示（「back in 15 minutes」の表示より大幅に長い）",
+      "年齢確認が不十分（18歳未満への販売記録がある）",
+      "営業中でも客を応対できない時間がある（20分以上の待機発生）"
+    ],
+    "busy_times_or_waits": "19時～20時半の時間帯に20分以上の待機が発生した事例あり。複数の顧客が待機後に立ち去っている",
+    "price_perception": null,
+    "notable_quotes": [
+      "Been standing outside for over 20 mins waiting for a staff member to return. They left a sign saying back in a tick with the time 7.55pm and it's now 8.25pm. Going to be late and have to leave. About 10 ppl have come, waited and left. Unacceptable",
+      "The closing time is inaccurate, they actually close cash sales from 9.45pm and card sales from 9.50pm. Would be very considerate to have realistic time frames on google, so you don't waste your time on this store.",
+      "Great new store and location is so convenient next to Woolworths and car park"
+    ],
+    "summary": "新しいボトルショップで品揃えと親切なスタッフが強みだが、Google Mapsの営業時間表示が実際の営業状況と大きく異なるため、顧客が無駄な待機や訪問を強いられている。"
+  }
+}

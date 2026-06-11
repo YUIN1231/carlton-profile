@@ -4,6 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Carlton, VIC — Town Profile</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 <style>
   :root {
     --bg: #111314;
@@ -154,6 +155,24 @@
   .place-card .summary { margin: 8px 0 12px; }
   .place-card .who, .place-card .atmosphere { color: var(--muted); font-size: 14px; margin: 4px 0; }
   .place-card .who strong, .place-card .atmosphere strong { color: var(--text); }
+  .place-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 0 0 8px;
+  }
+  .place-tags .tag {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    padding: 3px 8px;
+    color: var(--muted);
+  }
+  .place-tags .tag.signature {
+    color: var(--accent);
+    border-color: var(--accent);
+  }
   .place-pros-cons {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -180,6 +199,98 @@
   @media (max-width: 600px) {
     .place-pros-cons { grid-template-columns: 1fr; }
   }
+
+  .map-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .map-filters button {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    background: var(--panel);
+    color: var(--muted);
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    padding: 6px 10px;
+    cursor: pointer;
+  }
+  .map-filters button.active {
+    color: var(--accent);
+    border-color: var(--accent);
+  }
+  #map {
+    height: 520px;
+    border: 1px solid var(--line);
+    border-radius: 3px;
+  }
+  .map-legend {
+    display: flex;
+    gap: 20px;
+    margin-top: 10px;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--muted);
+    align-items: center;
+  }
+  .map-legend .dot {
+    display: inline-block;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    margin-right: 6px;
+    vertical-align: middle;
+  }
+  .map-legend .dot.ready { background: var(--accent); }
+  .map-legend .dot.pending { background: #5a6066; }
+
+  .place-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 8px;
+  }
+  .place-filters input[type="search"] {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    background: var(--panel);
+    color: var(--text);
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    padding: 6px 10px;
+    flex: 1 1 220px;
+  }
+  .place-filters input[type="search"]::placeholder { color: var(--muted); }
+  .place-count {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--muted);
+    margin: 0 0 16px;
+  }
+  .leaflet-popup-content-wrapper, .leaflet-popup-tip {
+    background: var(--panel);
+    color: var(--text);
+    border: 1px solid var(--line);
+  }
+  .leaflet-popup-content { font-family: Georgia, 'Times New Roman', serif; margin: 12px 14px; }
+  .place-popup h4 {
+    margin: 0 0 4px;
+    font-size: 15px;
+  }
+  .place-popup .cat {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .place-popup .summary { font-size: 13px; margin: 8px 0 0; }
+  .place-popup .who { font-size: 12px; color: var(--muted); margin: 6px 0 0; }
+  .place-popup .pending { font-size: 12px; color: var(--muted); margin: 8px 0 0; font-style: italic; }
 </style>
 </head>
 <body>
@@ -189,6 +300,17 @@
   <p>Every "#1" we could pull from public, historical and live City of Melbourne / ABS data — population, economy, food culture, pedestrian traffic, schools, crime and more.</p>
 </header>
 <main>
+  <section>
+    <h2>Carlton Live Map</h2>
+    <p class="section-intro">Every place in Carlton we've identified from Google Maps, plotted by location. Highlighted markers have a review-based "interview" profile already; muted markers are still pending. Click a marker for details.</p>
+    <div class="map-filters" id="map-filters"></div>
+    <div id="map" class="loading">Loading…</div>
+    <div class="map-legend">
+      <span><span class="dot ready"></span>Profile ready</span>
+      <span><span class="dot pending"></span>Pending</span>
+    </div>
+  </section>
+
   <section>
     <h2>The Rankings</h2>
     <div id="rankings" class="loading">Loading…</div>
@@ -212,6 +334,11 @@
   <section>
     <h2>Carlton Places — Review "Interviews"</h2>
     <p class="section-intro">No live interviews — each profile is synthesized only from that place's past Google Maps reviews (any genre: cafes, restaurants, shops, services): who actually goes there, the vibe, and what keeps coming up as praise or complaints.</p>
+    <div class="place-filters">
+      <input type="search" id="place-search" placeholder="Search by name…" />
+    </div>
+    <div class="map-filters" id="place-category-filters"></div>
+    <p class="place-count" id="place-count"></p>
     <div id="places" class="loading">Loading…</div>
   </section>
 </main>
@@ -220,6 +347,7 @@
   Sources: <a href="../data/sources.json" target="_blank">sources.json</a> ·
   Refresh live data with <code class="mono">scripts/fetch-clue-data.mjs</code> and <code class="mono">scripts/fetch-pedestrian-data.mjs</code>
 </footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
 async function getJSON(path) {
   const res = await fetch(path);
@@ -229,6 +357,29 @@ async function getJSON(path) {
 
 function escapeHtml(s) {
   return String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
+function buildTagsHtml(insight, sceneTagMeta) {
+  if (!insight) return '';
+  const sceneBadges = (insight.tags ?? []).map((key) => {
+    const meta = sceneTagMeta[key];
+    return meta ? `<span class="tag">${meta.emoji} ${escapeHtml(meta.label)}</span>` : '';
+  });
+  const itemBadges = (insight.signature_items ?? []).map(
+    (item) => `<span class="tag signature">★ ${escapeHtml(item)}</span>`
+  );
+  const all = [...sceneBadges, ...itemBadges].filter(Boolean);
+  return all.length ? `<div class="place-tags">${all.join('')}</div>` : '';
+}
+
+function categoryGroup(category) {
+  const c = (category ?? '').toLowerCase();
+  if (/restaurant|cafe|coffee|bakery|bar|pub|pastry|cake|dessert|ice cream|food/.test(c)) return 'Food & Drink';
+  if (/grocery|supermarket|convenience|book store|pharmacy|medical supply|wine store|liquor|florist/.test(c)) return 'Shopping';
+  if (/salon|hairdresser|barber|gym|sports complex|trainer|pilates|beauty|waxing|nail|yoga/.test(c)) return 'Health & Beauty';
+  if (/museum|park|playground|tourist|exhibit|cultural|art school|night club|live music/.test(c)) return 'Culture & Recreation';
+  if (/real estate|property management/.test(c)) return 'Real Estate';
+  return 'Other';
 }
 
 function barChart(container, rows, { labelKey, valueKey, formatValue = (v) => v.toLocaleString() }) {
@@ -304,20 +455,114 @@ function barChart(container, rows, { labelKey, valueKey, formatValue = (v) => v.
     document.getElementById('pedestrians').textContent = `Failed to load pedestrian-traffic.json: ${e.message}`;
   }
 
+  let places = [];
+  let profiles = [];
+  let insightsBySlug = new Map();
+  let sceneTagMeta = {};
   try {
-    const { places } = await getJSON('../data/places.json');
-    const profiles = await Promise.all(
-      places.map((p) => getJSON(`../data/place-profiles/${p.slug}.json`).catch(() => null))
+    ({ places } = await getJSON('../data/places.json'));
+    const { slugs: profiledSlugs } = await getJSON('../data/place-profiles/index.json');
+    const profiledSet = new Set(profiledSlugs);
+    profiles = await Promise.all(
+      places.map((p) => (profiledSet.has(p.slug) ? getJSON(`../data/place-profiles/${p.slug}.json`).catch(() => null) : null))
     );
+  } catch (e) {
+    document.getElementById('map').textContent = `Failed to load places.json: ${e.message}`;
+    document.getElementById('places').textContent = `Failed to load place profiles: ${e.message}`;
+  }
+
+  try {
+    const insights = await getJSON('../data/review-insights.json');
+    insightsBySlug = new Map(Object.entries(insights.places));
+    sceneTagMeta = insights.scene_tags;
+  } catch (e) {
+    console.warn(`Failed to load review-insights.json: ${e.message}`);
+  }
+
+  if (places.length) {
+    try {
+      const located = places
+        .map((p, i) => ({ p, profile: profiles[i] }))
+        .filter(({ p }) => p.lat && p.lng);
+
+      const mapEl = document.getElementById('map');
+      mapEl.classList.remove('loading');
+      mapEl.textContent = '';
+
+      const centerLat = located.reduce((sum, { p }) => sum + p.lat, 0) / located.length;
+      const centerLng = located.reduce((sum, { p }) => sum + p.lng, 0) / located.length;
+
+      const map = L.map('map', { scrollWheelZoom: false }).setView([centerLat, centerLng], 16);
+      L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions">CARTO</a>',
+        subdomains: 'abcd',
+        maxZoom: 19,
+      }).addTo(map);
+
+      const markers = located.map(({ p, profile }) => {
+        const ready = !!profile;
+        const marker = L.circleMarker([p.lat, p.lng], {
+          radius: ready ? 6 : 4,
+          color: ready ? '#e0743c' : '#5a6066',
+          fillColor: ready ? '#e0743c' : '#5a6066',
+          fillOpacity: ready ? 0.9 : 0.4,
+          weight: 1,
+        });
+        const iv = profile?.interview;
+        const body = ready
+          ? `<p class="summary">${escapeHtml(iv.summary ?? '')}</p>
+             <p class="who"><strong>Who</strong> — ${escapeHtml(iv.who_goes_there ?? '—')}</p>`
+          : `<p class="pending">Review interview pending — not yet digitized.</p>`;
+        marker.bindPopup(`
+          <div class="place-popup">
+            <h4>${escapeHtml(p.name)}</h4>
+            <div class="cat">${escapeHtml(p.category)}</div>
+            ${body}
+          </div>
+        `);
+        marker._group = categoryGroup(p.category);
+        marker.addTo(map);
+        return marker;
+      });
+
+      const groups = ['All', ...new Set(markers.map((m) => m._group))].sort((a, b) => (a === 'All' ? -1 : b === 'All' ? 1 : a.localeCompare(b)));
+      const filtersEl = document.getElementById('map-filters');
+      filtersEl.innerHTML = '';
+      groups.forEach((group) => {
+        const btn = document.createElement('button');
+        btn.textContent = group;
+        btn.className = group === 'All' ? 'active' : '';
+        btn.addEventListener('click', () => {
+          filtersEl.querySelectorAll('button').forEach((b) => b.classList.remove('active'));
+          btn.classList.add('active');
+          markers.forEach((m) => {
+            const show = group === 'All' || m._group === group;
+            if (show && !map.hasLayer(m)) m.addTo(map);
+            if (!show && map.hasLayer(m)) map.removeLayer(m);
+          });
+        });
+        filtersEl.appendChild(btn);
+      });
+    } catch (e) {
+      document.getElementById('map').textContent = `Failed to render map: ${e.message}`;
+    }
+  }
+
+  try {
     const placesEl = document.getElementById('places');
     placesEl.innerHTML = '';
-    profiles.filter(Boolean).forEach((p) => {
+    const placesBySlug = new Map(places.map((p) => [p.slug, p]));
+    const cards = profiles.filter(Boolean).map((p) => {
       const iv = p.interview;
       const list = (items) => (items ?? []).map((s) => `<li>${escapeHtml(s)}</li>`).join('');
+      const group = categoryGroup(placesBySlug.get(p.slug)?.category);
       const card = document.createElement('div');
       card.className = 'place-card';
+      card.dataset.name = p.name.toLowerCase();
+      card.dataset.category = group;
       card.innerHTML = `
         <h3>${escapeHtml(p.name)}<span class="review-count">${p.review_count} reviews</span></h3>
+        ${buildTagsHtml(insightsBySlug.get(p.slug), sceneTagMeta)}
         <p class="who"><strong>Who goes there</strong> — ${escapeHtml(iv.who_goes_there ?? '—')}</p>
         <p class="atmosphere"><strong>Atmosphere</strong> — ${escapeHtml(iv.atmosphere ?? '—')}</p>
         <p class="summary">${escapeHtml(iv.summary ?? '')}</p>
@@ -334,7 +579,44 @@ function barChart(container, rows, { labelKey, valueKey, formatValue = (v) => v.
         ${iv.notable_quotes?.[0] ? `<blockquote class="place-quote">"${escapeHtml(iv.notable_quotes[0])}"</blockquote>` : ''}
       `;
       placesEl.appendChild(card);
+      return card;
     });
+
+    const countEl = document.getElementById('place-count');
+    const searchEl = document.getElementById('place-search');
+    const categoryFiltersEl = document.getElementById('place-category-filters');
+    let activeCategory = 'All';
+
+    function applyFilters() {
+      const query = searchEl.value.trim().toLowerCase();
+      let visible = 0;
+      cards.forEach((card) => {
+        const matchesCategory = activeCategory === 'All' || card.dataset.category === activeCategory;
+        const matchesSearch = !query || card.dataset.name.includes(query);
+        const show = matchesCategory && matchesSearch;
+        card.style.display = show ? '' : 'none';
+        if (show) visible++;
+      });
+      countEl.textContent = `${visible} / ${cards.length} places shown`;
+    }
+
+    const categoryGroups = ['All', ...new Set(cards.map((c) => c.dataset.category))].sort((a, b) => (a === 'All' ? -1 : b === 'All' ? 1 : a.localeCompare(b)));
+    categoryFiltersEl.innerHTML = '';
+    categoryGroups.forEach((group) => {
+      const btn = document.createElement('button');
+      btn.textContent = group;
+      btn.className = group === 'All' ? 'active' : '';
+      btn.addEventListener('click', () => {
+        categoryFiltersEl.querySelectorAll('button').forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeCategory = group;
+        applyFilters();
+      });
+      categoryFiltersEl.appendChild(btn);
+    });
+
+    searchEl.addEventListener('input', applyFilters);
+    applyFilters();
   } catch (e) {
     document.getElementById('places').textContent = `Failed to load place profiles: ${e.message}`;
   }

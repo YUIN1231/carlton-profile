@@ -1,0 +1,28 @@
+{
+  "slug": "her-cafe",
+  "name": "Her Cafe",
+  "generated_at": "2026-06-11T05:41:52.298Z",
+  "review_count": 19,
+  "interview": {
+    "who_goes_there": "コーヒーと抹茶好きな常連客が中心。スイーツを目当てに来る顧客、誕生日祝いで利用する顧客も見られる。朝間の時間帯に来店する顧客あり。",
+    "atmosphere": "かわいく、ウェルカミングで、居心地の良いカフェ",
+    "strengths": [
+      "コーヒーの品質（フラットホワイトへの高評価が特に目立つ）",
+      "抹茶がメルボルン屈指のレベルとして繰り返し称賛される",
+      "スタッフの対応が素晴らしいと複数言及されている",
+      "スイーツと食べ物が新鮮で美味しいと評価される"
+    ],
+    "weaknesses": [
+      "品質管理の問題（虫の混入、味がおかしい場合が複数報告されている）",
+      "サービスがやや距離感がある、との指摘が1件"
+    ],
+    "busy_times_or_waits": null,
+    "price_perception": null,
+    "notable_quotes": [
+      "I ordered a strawberry shortcake here for my birthday and it was without exaggeration the best birthday cake i have ever had! The staff were absolutely wonderful, the cake was visually gorgeous and tasted even better than it looked!! 11/10!!!",
+      "Best flat white in a 5k radius",
+      "The best Matcha in Melbourne with lovely staff."
+    ],
+    "summary": "ほぼ全てが高評価で、特にコーヒーと抹茶の品質、スタッフの親切さが強み。ただし品質管理（虫混入や味の問題）に関する懸念が複数報告されている。"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "anytime-fitness-carlton",
+  "name": "Anytime Fitness Carlton",
+  "generated_at": "2026-06-11T05:02:55.209Z",
+  "review_count": 10,
+  "interview": {
+    "who_goes_there": "ウェイトトレーニングを行う定期会員。メルボルンの複数のAnytime Fitness店舗を利用経験している。",
+    "atmosphere": "古い設備が目立ち、エアコンが効かず暑い環境。最近までは汚れや悪臭があったが、最新レビュー（5★）では改善されたとの報告。",
+    "strengths": [
+      "立地が良い（Carlton の好立地）",
+      "最近の改善により設備が良好に保たれている",
+      "ウェイト・カーディオ設備が利用可能"
+    ],
+    "weaknesses": [
+      "設備が古く時代遅れ（複数レビューで繰り返し指摘）",
+      "故障機器が修理されないまま放置される",
+      "エアコンがほぼ機能していない",
+      "清潔性が低い（汚れ、悪臭、清掃用具の不足）",
+      "使用メーカー（Precor）が他店舗より劣る",
+      "レイアウトが悪く他の利用者の邪魔になる",
+      "古い設備への安全性懸念"
+    ],
+    "busy_times_or_waits": null,
+    "price_perception": "会費が高いわりにメンテナンスと清潔性が不十分。サービスの質に対して割高感がある。",
+    "notable_quotes": [
+      "I've been to 6 different anytime fitness in Melbourne and this is the sadest one.",
+      "Air conditioning is basically never on — it feels like training in a sauna.",
+      "Recent reviews' criticisms have been addressed - nothing bad to say about it currently."
+    ],
+    "summary": "メルボルン内の他店舗比較で設備の老化とメンテナンス不足が重大な課題であるが、最新レビューでは改善が報告されており施設の向上途上にある。"
+  }
+}

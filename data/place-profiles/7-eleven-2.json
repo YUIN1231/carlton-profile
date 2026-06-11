@@ -1,0 +1,32 @@
+{
+  "slug": "7-eleven-2",
+  "name": "7-Eleven",
+  "generated_at": "2026-06-11T01:25:57.336Z",
+  "review_count": 10,
+  "interview": {
+    "who_goes_there": "夜勤者（近くで働いている複数の人が言及）、大学生（「close to uni」）、常連客（「come here daily」「come here often」）",
+    "atmosphere": "スタッフ対応に大きなばらつきがあり、特に夜間シフトではネガティブな雰囲気が支配的。昼間は比較的肯定的",
+    "strengths": [
+      "迅速なサービス（「service is always very quick」）",
+      "立地の良さと利便性（「very convenient」「saved me many times when I forgot to have breakfast」）",
+      "一部スタッフの良好な対応（「very nice staff, good customer service」「everyone is always welcoming and helpful」）"
+    ],
+    "weaknesses": [
+      "スタッフの態度が悪い、特に夜間シフト（「consistently rude」「extremely rude」「incredibly rude」が繰り返し言及）",
+      "24時間営業を謳いながら営業していない、または入店を拒否される",
+      "スタッフが電話対応で顧客への注意がない",
+      "顧客を急かせる、無理に退店させようとする",
+      "スタッフの対応が顧客の感情を悪化させる（激怒を招く、恐怖心を与えるケースもある）",
+      "プロモーションや価格説明が不正確・不親切",
+      "昼間のサンドイッチなど在庫が少ない"
+    ],
+    "busy_times_or_waits": "昼食時にサンドイッチの在庫が少ないという言及があるが、混雑や待ち時間についての明確な言及はない",
+    "price_perception": null,
+    "notable_quotes": [
+      "Don't turn the most convenient store to the most annoying store.",
+      "very nice staff, good customer service, i come here often and everyone is always welcoming and helpful 10/10 :)",
+      "Its the worst place i never give anyone bad rating but if anyone from 7-eleven seeing this contact me i have proof that i got denied entry to this so called 24 hour open place"
+    ],
+    "summary": "利便性と迅速なサービスで評価される一方、スタッフ対応（特に夜間）の悪さと24時間営業の実行不備が大きな問題。スタッフ教育と運営改善が急務。"
+  }
+}

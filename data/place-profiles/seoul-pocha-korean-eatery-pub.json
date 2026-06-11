@@ -1,0 +1,30 @@
+{
+  "slug": "seoul-pocha-korean-eatery-pub",
+  "name": "Seoul Pocha - Korean Eatery & Pub",
+  "generated_at": "2026-06-11T10:00:24.845Z",
+  "review_count": 10,
+  "interview": {
+    "who_goes_there": "友人グループ、家族連れ、カップル、KBBQ目的の社交客。予算を重視する学生や若年層を含む。",
+    "atmosphere": "本格的なコリアンインテリア、屋外と屋内の融合した可愛らしい装飾。居心地の良い雰囲気で、混雑し賑やかな状態。ただし椅子は小さく若干居心地が悪い。",
+    "strengths": [
+      "韓国唐揚げ：複数レビューで「外はカリカリ、中はジューシー、味付けも最高」と繰り返し高評価",
+      "KBBQ・BBQセット：豊富な具材、ボリューム、味付けが良いと複数で言及",
+      "パンケーキ（春ねぎ・シーフード）：「本当に最高」と強く推奨される",
+      "コストパフォーマンス：大盛りで安いと複数レビューで言及",
+      "サービス・スタッフ：親切で友好的、提供が速いと複数で言及"
+    ],
+    "weaknesses": [
+      "ジャージャー麺：複数レビューでソース・麺の質に不満（典型的な味と異なる、ブランド品のような質感がない、若干ふやけている）",
+      "衛生面：汚れたお皿やボウルが提供された事例",
+      "椅子の快適性：小さく不快"
+    ],
+    "busy_times_or_waits": "混雑している状況は言及されるが、待ち時間の長さについての具体的な苦情はない。むしろ注文から提供までが速いという好評コメントあり。",
+    "price_perception": "非常に好意的。「価格の割に最高のレストラン」「この食事の価値は狂っている」「予算重視者に最適」「その晩にしては良い価格」と複数レビューで称賛。具体例として12ドルの大盛りキムチチャーハンが言及される。",
+    "notable_quotes": [
+      "I couldn't be any happier than I am with what I had for dinner tonight, the value you get with these meals is insane!",
+      "They're literally THE BEST! (about spring onion/seafood pancake)",
+      "Not hyped or anything incredibly special but for huge servings at a reasonable price of good Korean food, don't discount this place for your next KBBQ outing."
+    ],
+    "summary": "Seoul Pochaは特に韓国唐揚げとKBBQで高く評価される、コスパ優秀な韓国料理店。親切なサービスと大盛りが売りだが、ジャージャー麺などの特定メニューと衛生管理に改善の余地がある。"
+  }
+}

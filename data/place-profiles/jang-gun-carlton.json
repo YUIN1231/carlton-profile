@@ -1,0 +1,32 @@
+{
+  "slug": "jang-gun-carlton",
+  "name": "Jang Gun Carlton",
+  "generated_at": "2026-06-11T05:44:35.539Z",
+  "review_count": 40,
+  "interview": {
+    "who_goes_there": "若い年代の学生グループ、友人同士で来客するユーザー層、複数回訪問する常連客（30回以上の訪問経験者も複数言及）",
+    "atmosphere": "混雑している、狭い空間、テーブルも小さい、非常に騒がしい、換気が悪く厨房の煙が充満しやすい",
+    "strengths": [
+      "キムチパンケーキ（複数のレビューで『最高』『必試』と言及）",
+      "海鮮料理全般（シーフードパンケーキ、スンドゥブ、ジャンポン）",
+      "コーンチーズ（『メルボルン最高の一つ』と複数言及）",
+      "スパイシーチキン（複数で『本物のスパイスがある』と言及）",
+      "アーミースチュー（常連の『必食メニュー』）"
+    ],
+    "weaknesses": [
+      "サービス品質の不安定性（注文を取りに来ない、スタッフが客を無視する、長時間の待機、『過去最悪のカスタマーサービス』と記述）",
+      "衛生状態への深刻な懸念（トイレが汚い、プレートにホコリや汚れがある、ハンドソープがない）",
+      "食事の品質にばらつき（肉が固い、冷めている、スパイスレベルが不安定、甘すぎる、麺が加熱不十分）",
+      "価格の割に内容が物足りないという指摘複数",
+      "狭い・うるさい・換気不良の環境"
+    ],
+    "busy_times_or_waits": "18時は比較的空いているが、19時には約80％満席に。注文から提供まで1時間以上待つケース複数、食事の到着が一品ずつになることもある",
+    "price_perception": "メインメニュー$19-$25、スープ類$35程度。『量の割に割高』『他店でもっと安い』との指摘と『価格競争力がある』という意見が混在。特に高額メニューで『価値に見合わない』というレビューあり",
+    "notable_quotes": [
+      "I have been eating from Jaggun Carlton for more than 30 times over the years and been constantly supporting even during the lockdowns. Hope you guys can improve your service!",
+      "Place is filthy and toilet is worse. No hand soap instead sanitizer. Toilet is filthy as if U r in a third world country.",
+      "Has one of the worst customer service now. 3 foh at counter but none come to the table to collect your order. When you call them over they ignore you even after making eye contact."
+    ],
+    "summary": "特定メニューの味とスタッフの親切さを評価する顧客がいる一方で、サービスの遅さと不確実性、衛生管理への深刻な懸念、および狭い・うるさい環境が繰り返し指摘されており、顧客体験が大きく二分している。"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "sushi-ten",
+  "name": "Sushi Ten",
+  "generated_at": "2026-06-11T10:03:50.344Z",
+  "review_count": 40,
+  "interview": {
+    "who_goes_there": "常連客（5年通う人含む）、親世代を連れてくる人、友人グループ、地元民、言語交換など交流目的で来店する若い客層",
+    "atmosphere": "小さな家族経営の日本的家庭的空間。オープンキッチン、シンプルで飾り気がない。温かくフレンドリーな雰囲気が支配的だが、一部では『基本的でぶっきらぼう』との評価もある",
+    "strengths": [
+      "新鮮で真正的な日本食（『authentic』『homemade』の繰り返し言及）",
+      "家族経営による温かいおもてなしと常連への強い親密感",
+      "優れたコストパフォーマンス（『Best priced sushi』『unreal value』『$25で最高の食事』）",
+      "ボリュームが多い（『generous portions』）"
+    ],
+    "weaknesses": [
+      "現金のみ対応（複数レビューで言及）",
+      "待ち時間が長い（『over 50 minutes』『LONG wait』『took a long time』）",
+      "オーナーの言動が顧客を不快にさせることがある（『yelling』『extremely rude』『cranky』『inconsolable』）"
+    ],
+    "busy_times_or_waits": "注文後50分以上の待機や著しい待ち時間が複数報告されている。一方、提供時間が長くても『worth it』と評価する顧客も存在。営業時間（夕方5時以降）での対応が限定的な可能性",
+    "price_perception": "極めて高い評価。『Best priced sushi in Melbourne』『$25で最高の食事』『Mind melting』『unreal value & super authentic』など、コスパへの賞賛が顕著",
+    "notable_quotes": [
+      "A little piece of Japan in Australia.",
+      "If you're after a Ma and Pa authentic Japanese eatery then this place is it. Food was great. Atmosphere warm and welcoming but it was the staff that got me.",
+      "I cannot speak more highly of this place. I have been coming here semi regularly for 5 years now and refuse to eat Japanese elsewhere."
+    ],
+    "summary": "新鮮な食材とコスパで定評がある家族経営の真正日本食レストランだが、オーナーの気性と待ち時間がリスク要因。常連には強固なロイヤリティがある一方、初回顧客はオーナーとの相性運による"
+  }
+}

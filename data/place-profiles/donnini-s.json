@@ -1,0 +1,32 @@
+{
+  "slug": "donnini-s",
+  "name": "Donnini's",
+  "generated_at": "2026-06-11T05:31:24.683Z",
+  "review_count": 19,
+  "interview": {
+    "who_goes_there": "50年以上続く家族連れ、世代を超えた常連客。年配層から若い世代まで幅広い客層。エレガントな食事を求める大人たちが来店",
+    "atmosphere": "温かく、昔の値が輝く古風で歴史的な雰囲気。歴史的な写真が誇らしく飾られている。一方、席間が密集しており、隣のテーブルとの距離が近い",
+    "strengths": [
+      "毎日新鮮に手作りされるパスタ",
+      "ティラミスを含むデザートの質の高さ",
+      "一貫性のあるクラシックなイタリア北部料理",
+      "温かく注意深いサービス",
+      "食べ物全体における品質と心遣い"
+    ],
+    "weaknesses": [
+      "装飾が古く、店内の更新が必要",
+      "サービスの一貫性の欠如（人や時期による)",
+      "スタッフの注意力不足（テーブルウォーター要求に応じない、注文遅延）",
+      "席間が密集していてプライバシーがない",
+      "ポーション調整への対応不備（了承後も実行されない）"
+    ],
+    "busy_times_or_waits": "注文までに遅延があったという言及あり。混雑による遅さか人員配置の問題かは特定できない",
+    "price_perception": "3人分のパスタで$100は「not good value」と指摘される。他の価格に関する言及はない",
+    "notable_quotes": [
+      "Our family has been coming to Donnini's for more than 50 years. It still serves the best, most consistent, classic Northern Italian food in Melbourne.",
+      "The only place to eat out that was approved by Nonna.",
+      "Hands down the best we've ever had. Rich, luscious, and utterly unforgettable."
+    ],
+    "summary": "1952年創業の歴史ある機関で、手作りパスタとティラミスが特に高く評価され、世代を超えた常連客が多い一方、装飾の古さとサービス対応の一貫性に改善の余地がある。"
+  }
+}

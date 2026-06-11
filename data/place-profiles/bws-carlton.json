@@ -1,0 +1,29 @@
+{
+  "slug": "bws-carlton",
+  "name": "BWS Carlton",
+  "generated_at": "2026-06-11T05:17:50.325Z",
+  "review_count": 40,
+  "interview": {
+    "who_goes_there": "地元の常連客から週末利用者まで幅広い層。若年層から中高年まで、アルコール飲料を購入する顧客が主。",
+    "atmosphere": "清潔で整理されている小規模な店舗。Lygon Streetの通り沿いに立地し、駐車が困難。スタッフの態度が顧客体験に大きく影響する。",
+    "strengths": [
+      "スタッフの親切さ・サービス品質（特に Chandana、Dee などの名指し賞賛）",
+      "豊富な品揃え（ビール、ワイン、スピリッツ、セルツァー）",
+      "立地の良さ（Lygon Street）と店舗の清潔さ"
+    ],
+    "weaknesses": [
+      "スタッフの接客品質にばらつき：不愛想で無愛想なスタッフ、挨拶がないという報告",
+      "配送パートナー（Drive Yellow）の信頼性の欠如：配送遅延、配送ミス、商品誤配",
+      "営業時間の不一致：掲示時間を超過した営業時間終了、営業時間の誤り",
+      "駐車困難"
+    ],
+    "busy_times_or_waits": "営業時間終了時刻付近で混雑し、スタッフが長く不在になることがある。配送遅延は複数事例報告（5時間40分待機、常時配送問題）。",
+    "price_perception": null,
+    "notable_quotes": [
+      "The service from Chandana is fantastic~The beer is also delicious",
+      "Waited at BWS lygon court for ages for a staff member to return. Left and went to this BWS only to find this staff member had also left. Their sign said 7.45pm and it was past 8.30pm. What is going on with your staff!!",
+      "Stop using Drive Yellow as your delivery partner. They are extremely unreliable and never deliver. Issues every single time we order."
+    ],
+    "summary": "品揃えと立地、そして一部スタッフの親切な対応で評価される一方、スタッフの接客品質のばらつき、配送パートナーの信頼性の問題、営業時間管理が顧客満足度を大きく損ねている。"
+  }
+}

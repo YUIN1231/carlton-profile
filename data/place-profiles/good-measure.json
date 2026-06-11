@@ -1,0 +1,32 @@
+{
+  "slug": "good-measure",
+  "name": "Good Measure",
+  "generated_at": "2026-06-11T05:38:03.274Z",
+  "review_count": 29,
+  "interview": {
+    "who_goes_there": "大学生、コーヒー愛好家、観光客、常連、カップルや友人グループ。年齢層は明記されていないが、夜間営業（土曜日1am営業）を活用する学生や社会人が利用している。",
+    "atmosphere": "温かみのある素朴な雰囲気（warm, rustic vibe）で木製インテリアが特徴。混雑時でも圧迫感を感じさせない空間設計。ただし音量が大きいという指摘もある。",
+    "strengths": [
+      "Mont Blancコーヒー：コーヒーとクリームのバランス、オレンジピール・シナモンなどの香りの絶妙な組み合わせが複数のレビューで賞賛されている",
+      "コーヒーの品質：「expertly brewed」「excellent quality」など、フィルターコーヒーの技術力が高く評価されている",
+      "デザート・その他メニューの充実：Tiramisu cake、Matcha、Vanilla Iced Latte、IPA、Basque cake等、複数のメニューが好評",
+      "サービス・スタッフ：「friendly」「lovely」「top-notch」など、混雑時でも顧客対応が丁寧との評価",
+      "営業時間：土曜日まで1am営業で、夜間の利用ニーズに対応"
+    ],
+    "weaknesses": [
+      "待ち時間・混雑：「queues at most times」「Be prepared for queues」として頻繁に指摘されている",
+      "価格：「pricey for what you get」と表現される高めの価格設定",
+      "音量：「music was too loud」との指摘",
+      "店舗の広さ：「a bit tiny」と表現されるコンパクトな店舗サイズ",
+      "サービスのばらつき：1件「Terrible service」との否定的評価あり"
+    ],
+    "busy_times_or_waits": "ほぼ常に混雑している状態が複数レビューで言及され、「queues at most times」「Be prepared for queues」と明記されている。混雑によって待ち時間が発生することは一般的な前提として扱われている。",
+    "price_perception": "高めの価格設定だが、品質と体験に見合うと考える顧客が大多数。「pricey for what you get」との指摘がある一方で、「Worth the price」「worth the wait」と肯定的に評価する顧客も多い。",
+    "notable_quotes": [
+      "The OG Mont Blanc at Good Measure is one of the best I had—rich, creamy, and absolutely delicious. I loved it. While it's away from the CBD hype, that certainly doesn't stop people from coming back.",
+      "No because what do you mean this place is open until 1am on Saturdays? My favourite place for a matcha during uni and now my favourite place for a matcha in the evening.",
+      "The space has such a warm, rustic vibe with wooden interiors, and the service was friendly even when it was packed. Definitely worth the wait if you're looking for something a little different and delicious!"
+    ],
+    "summary": "Good Measureは、特にMont Blancコーヒーで知られる高技術なカフェ。コーヒーとデザートの品質が秀逸で、常に混雑しているが、雰囲気とサービスの良さから顧客は待ち時間を許容している。"
+  }
+}

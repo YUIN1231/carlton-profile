@@ -4,3 +4,5 @@ screenshot.png
 *.tmp.json
 .env
 data/place-reviews/
+logs/
+data/_*

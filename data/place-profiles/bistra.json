@@ -1,0 +1,30 @@
+{
+  "slug": "bistra",
+  "name": "Bistra",
+  "generated_at": "2026-06-11T05:10:35.893Z",
+  "review_count": 40,
+  "interview": {
+    "who_goes_there": "カップル向けのデートスポットを求める層、特別な食事体験をしたい層、メルボルン訪問の観光客、常連客",
+    "atmosphere": "気取らないながらも落ち着きがあり、居心地よく、エレガント。照明が素晴らしく、細部へのこだわりが随所に感じられる親密な空間",
+    "strengths": [
+      "食事の質：革新的かつ創意工夫されたメニュー、味のバランスが優れている",
+      "メニューの評価が高い：スカロップ、リコッタ餃子、タイガーエビ、スナッパー、ステーキ、ポテトローストなどが繰り返し褒められている",
+      "ワインプログラム：豊富なワインリスト、スタッフによる知識的でこだわりのあるペアリング提案",
+      "サービス：多くの場合、注意深く温かく、知識豊富で親切。複数のスタッフが個別に好意的に言及されている",
+      "おもてなしの細かさ：誕生日にグラニータを提供するなど、心配りが感じられる"
+    ],
+    "weaknesses": [
+      "サービスの一貫性：一部スタッフが不愛想、距離感がある、関わりが少ないと指摘された",
+      "料理のばらつき：ソースが塩辛い、料理が淡白という複数の指摘",
+      "価格に対する期待値のギャップ：高価格帯での品質期待値に対し、満足度にばらつきがある"
+    ],
+    "busy_times_or_waits": null,
+    "price_perception": "妥当から高めとの評価が混在。高級な位置付けについては認識されているが、複数評価者が高価格に対する品質期待値を指摘している",
+    "notable_quotes": [
+      "This establishment transcends the Melbourne dining scene not through gimmickry, but through flawless, confident execution.",
+      "The moment you walk in it's such a great vibe. All round fantastic experience, it's that perfect mixture of no fuss but obviously so much attention to detail goes into every decision in this place.",
+      "I had a wonderful experience at Bistra tonight. The food was absolutely delicious there wasn't a single dish I didn't enjoy, and I can be quite picky."
+    ],
+    "summary": "Bistra は、上質な食事とワイン、ならびに大多数の親切で注意深いスタッフのサービスで高く評価されている高級ビストロ。一方でサービスの一貫性と料理品質のばらつきに改善の余地がある。"
+  }
+}

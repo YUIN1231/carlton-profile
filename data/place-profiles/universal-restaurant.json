@@ -1,0 +1,30 @@
+{
+  "slug": "universal-restaurant",
+  "name": "Universal Restaurant",
+  "generated_at": "2026-06-11T10:09:29.355Z",
+  "review_count": 29,
+  "interview": {
+    "who_goes_there": "大学生（学生時代からの常連が複数）、家族連れ、友人グループ、海外客を含む常連客。大学街という立地を活かして学生から長年の固定客まで幅広い層が利用",
+    "atmosphere": "活気があり賑やかで、常に多くの客で満席に近い。屋外席では木の下で食事ができる。エネルギッシュで親しみやすい雰囲気",
+    "strengths": [
+      "チキンパルミジャーナ（パルマ）が看板メニューで、『ハブキャップサイズ』と表現される巨大さと一貫して高い品質",
+      "シュニッツェルも同様に大盛りで高く評価されている",
+      "1皿で2人分に相当するほどのボリューム",
+      "提供が早い",
+      "スタッフの教育水準が高く、Cristian、Polly、Tula など個別に名指しで褒められている",
+      "優れたコスパ・手頃な価格"
+    ],
+    "weaknesses": [
+      "ピーク時の長い行列・待ち時間",
+      "予約を受け付けていない"
+    ],
+    "busy_times_or_waits": "ピーク時に長い行列ができることが複数のレビューで言及されている。ただし『長い行列でも来る価値がある』と判断する客が大半",
+    "price_perception": "『good value for money』『unbeatable value』『お腹いっぱいになるのに出費が少ない』と好評。大学街という立地を考慮した相対的な安さの評価も見られる",
+    "notable_quotes": [
+      "Universal Restaurant is the ultimate Melbourne spot for legendary comfort food. Famous for its massive, hubcap-sized chicken parmigiana served on a mountain of chips, the menu delivers incredible Italian-American classics with unbeatable value.",
+      "I've been coming to Universal Restaurant for over 4 years, ever since I was a university student, and the quality has remained absolutely perfect.",
+      "Long lines and lack of reservations suck, but the parma is always a winner and dessert selection delights"
+    ],
+    "summary": "Universal は Carlton の大学街エリアに位置する高人気イタリアンレストランで、巨大で一貫性のあるチキンパルミジャーナと優良なサービス、優れたコスパが顧客満足度を支えている。長い待ち時間が唯一の弱点だが、その価値を上回る食事体験により4年以上の常連客を維持している。"
+  }
+}

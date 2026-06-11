@@ -1,0 +1,31 @@
+{
+  "slug": "karmart",
+  "name": "Karmart",
+  "generated_at": "2026-06-11T05:47:27.984Z",
+  "review_count": 40,
+  "interview": {
+    "who_goes_there": "常連客と観光客を含む一般的なカジュアル層。週単位で継続購入する顧客も存在",
+    "atmosphere": "フレンドリーで前向きな雰囲気。スタッフが笑顔で迎え、顧客との会話を楽しむ環境が特徴。ただし「少し寒い」という指摘もある",
+    "strengths": [
+      "スタッフの友好性と顧客サービスの質（15件以上のレビューで繰り返し言及）",
+      "品揃えの充実度（「A〜Z まで揃っている」「スナック・飲料など多様」と複数言及）",
+      "メルボルン市内での便利さ・品質の高さ",
+      "価格の安さ",
+      "カフェ・ホームメイド食品の品質"
+    ],
+    "weaknesses": [
+      "営業開始時間の遅れ（表示は8時だが30分待っても開かない事例）",
+      "価格表示の不透明性（棚に値札がない、客によって異なる価格提示の疑い）",
+      "製品品質の一貫性欠如（vape製品が新バッチで劣化：1週間持つはずが2日で終了）",
+      "顧客苦情への対応不備（複数回訪問後もフォローアップなし、スタッフが記録を確認しない、苦情を軽視）"
+    ],
+    "busy_times_or_waits": "営業開始時間に遅延が発生する事例が報告されている（8時開始予定だが30分待っても開かない）。その他の混雑・待ち時間についての明確な言及はない",
+    "price_perception": "一般的には「安い」「良い価格」という評価が複数あるが、価格設定の透明性に問題がある。具体例として、ミネラルウォーター1.5L×2本で10豪ドル提示に対し、Woolworths で85セント×2で購入可能との比較から、不公正な価格設定の疑いが指摘されている",
+    "notable_quotes": [
+      "Karmart is a great store, the people here are so sweet especially kareem. You can always expect to have a good chat here. They always treat you with respect.",
+      "This store is the best convincence store as far as I know in melbourne and the guy who works there named Anas is really polite and have been helping me a lot.",
+      "This kind of disregard for paying customers and their concerns is unacceptable. I expect this issue to be addressed immediately."
+    ],
+    "summary": "Karmart はフレンドリーなスタッフと充実した品揃え・安価な価格で高く評価されるメルボルンの便利店だが、営業時間の厳格性、価格表示の透明性、顧客苦情への対応改善が課題である。"
+  }
+}

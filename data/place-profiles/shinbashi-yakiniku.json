@@ -1,0 +1,30 @@
+{
+  "slug": "shinbashi-yakiniku",
+  "name": "Shinbashi Yakiniku",
+  "generated_at": "2026-06-11T10:02:00.672Z",
+  "review_count": 40,
+  "interview": {
+    "who_goes_there": "友達やグループでの来店、カップルやデート利用。フィットネス愛好家（筋トレ後のプロテイン補給目的）。常連客の存在。",
+    "atmosphere": "本格的な炭火焼肉ダイニング。暗めで落ち着いた照明、清潔で温かみのある空間。榻榻米席あり。シティポップが流れる。工業的でありながら上品な雰囲気。",
+    "strengths": [
+      "和牛の高い品質：美しく霜降り、新鮮で柔らかく、口の中で融ける食感",
+      "本格的な炭火焼肉：プロフェッショナルな火加減コントロール",
+      "優れた排煙システム：衣服に匂いが残りにくい",
+      "月〜水のAYCE（$65/90分）による高いコストパフォーマンス",
+      "新鮮で丁寧に厳選された食材と種類の豊富さ"
+    ],
+    "weaknesses": [
+      "サービスの品質が不安定：スタッフが不愛想、顧客対応が失礼または投げやりな事例",
+      "注文対応の遅延や欠落：配達遅延（20～30分）や注文した料理が到着しない",
+      "不透明なサービスチャージ：事前告知不十分で顧客が困惑する"
+    ],
+    "busy_times_or_waits": "月〜水のAYCEメニューについては事前予約を勧められている。その他の時間帯の混雑状況についての言及は限定的。",
+    "price_perception": "AYCEメニューは高いコストパフォーマンスと評価（$65/人、90分）。通常メニューは中価格帯。一般的な支出は$70-80/人。木曜日は酒類30%割引。全体的には品質に見合う価格と評価される傾向。",
+    "notable_quotes": [
+      "The wagyu was definitely the highlight, melting in your mouth with every bite",
+      "This Japanese charcoal BBQ place on Lygon Street is a must-try",
+      "Service so bad I thought I walked into a \"self-service but we still charge you\" experiment"
+    ],
+    "summary": "本格的な炭火焼肉と高品質な和牛が評価される一方で、サービス対応の不安定さと不透明な追加チャージが課題。AYCEメニューの高いコストパフォーマンスは人気。"
+  }
+}

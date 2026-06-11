@@ -1,0 +1,411 @@
+{
+  "_description": "Monthly timeline combining Lygon St pedestrian traffic, UoM academic calendar periods, and place open/close churn events.",
+  "generated_at": "2026-06-11T05:03:38.790Z",
+  "months": [
+    {
+      "month": "2024-07",
+      "pedestrians_total": 287678,
+      "pedestrians_by_sensor": {
+        "Lyg309_T": 149546,
+        "Lyg161_T": 138132
+      },
+      "academic_period": null,
+      "churn": {
+        "opened_count": 0,
+        "closed_count": 0,
+        "opened": [],
+        "closed": []
+      }
+    },
+    {
+      "month": "2024-08",
+      "pedestrians_total": 307017,
+      "pedestrians_by_sensor": {
+        "Lyg309_T": 159441,
+        "Lyg161_T": 147576
+      },
+      "academic_period": null,
+      "churn": {
+        "opened_count": 0,
+        "closed_count": 0,
+        "opened": [],
+        "closed": []
+      }
+    },
+    {
+      "month": "2024-09",
+      "pedestrians_total": 289025,
+      "pedestrians_by_sensor": {
+        "Lyg309_T": 144071,
+        "Lyg161_T": 144954
+      },
+      "academic_period": null,
+      "churn": {
+        "opened_count": 0,
+        "closed_count": 0,
+        "opened": [],
+        "closed": []
+      }
+    },
+    {
+      "month": "2024-10",
+      "pedestrians_total": 327347,
+      "pedestrians_by_sensor": {
+        "Lyg309_T": 166830,
+        "Lyg161_T": 160517
+      },
+      "academic_period": null,
+      "churn": {
+        "opened_count": 0,
+        "closed_count": 0,
+        "opened": [],
+        "closed": []
+      }
+    },
+    {
+      "month": "2024-11",
+      "pedestrians_total": 317015,
+      "pedestrians_by_sensor": {
+        "Lyg309_T": 162223,
+        "Lyg161_T": 154792
+      },
+      "academic_period": null,
+      "churn": {
+        "opened_count": 0,
+        "closed_count": 0,
+        "opened": [],
+        "closed": []
+      }
+    },
+    {
+      "month": "2024-12",
+      "pedestrians_total": 339711,
+      "pedestrians_by_sensor": {
+        "Lyg309_T": 188517,
+        "Lyg161_T": 151194
+      },
+      "academic_period": null,
+      "churn": {
+        "opened_count": 0,
+        "closed_count": 0,
+        "opened": [],
+        "closed": []
+      }
+    },
+    {
+      "month": "2025-01",
+      "pedestrians_total": 323581,
+      "pedestrians_by_sensor": {
+        "Lyg309_T": 164941,
+        "Lyg161_T": 158640
+      },
+      "academic_period": null,
+      "churn": {
+        "opened_count": 0,
+        "closed_count": 0,
+        "opened": [],
+        "closed": []
+      }
+    },
+    {
+      "month": "2025-02",
+      "pedestrians_total": 276149,
+      "pedestrians_by_sensor": {
+        "Lyg309_T": 140059,
+        "Lyg161_T": 136090
+      },
+      "academic_period": null,
+      "churn": {
+        "opened_count": 0,
+        "closed_count": 0,
+        "opened": [],
+        "closed": []
+      }
+    },
+    {
+      "month": "2025-03",
+      "pedestrians_total": 341022,
+      "pedestrians_by_sensor": {
+        "Lyg309_T": 168141,
+        "Lyg161_T": 172881
+      },
+      "academic_period": {
+        "period": "2025 semester_1 teaching",
+        "days_in_period": 29,
+        "days_in_month": 31
+      },
+      "churn": {
+        "opened_count": 0,
+        "closed_count": 0,
+        "opened": [],
+        "closed": []
+      }
+    },
+    {
+      "month": "2025-04",
+      "pedestrians_total": 318020,
+      "pedestrians_by_sensor": {
+        "Lyg309_T": 158102,
+        "Lyg161_T": 159918
+      },
+      "academic_period": {
+        "period": "2025 semester_1 teaching",
+        "days_in_period": 30,
+        "days_in_month": 30
+      },
+      "churn": {
+        "opened_count": 0,
+        "closed_count": 0,
+        "opened": [],
+        "closed": []
+      }
+    },
+    {
+      "month": "2025-05",
+      "pedestrians_total": 313167,
+      "pedestrians_by_sensor": {
+        "Lyg309_T": 155904,
+        "Lyg161_T": 157263
+      },
+      "academic_period": {
+        "period": "2025 semester_1 teaching",
+        "days_in_period": 31,
+        "days_in_month": 31
+      },
+      "churn": {
+        "opened_count": 0,
+        "closed_count": 0,
+        "opened": [],
+        "closed": []
+      }
+    },
+    {
+      "month": "2025-06",
+      "pedestrians_total": 271510,
+      "pedestrians_by_sensor": {
+        "Lyg309_T": 141636,
+        "Lyg161_T": 129874
+      },
+      "academic_period": {
+        "period": "2025 semester_1 teaching",
+        "days_in_period": 1,
+        "days_in_month": 30
+      },
+      "churn": {
+        "opened_count": 0,
+        "closed_count": 0,
+        "opened": [],
+        "closed": []
+      }
+    },
+    {
+      "month": "2025-07",
+      "pedestrians_total": 289432,
+      "pedestrians_by_sensor": {
+        "Lyg309_T": 147744,
+        "Lyg161_T": 141688
+      },
+      "academic_period": {
+        "period": "2025 semester_2 teaching",
+        "days_in_period": 4,
+        "days_in_month": 31
+      },
+      "churn": {
+        "opened_count": 0,
+        "closed_count": 0,
+        "opened": [],
+        "closed": []
+      }
+    },
+    {
+      "month": "2025-08",
+      "pedestrians_total": 309719,
+      "pedestrians_by_sensor": {
+        "Lyg309_T": 155848,
+        "Lyg161_T": 153871
+      },
+      "academic_period": {
+        "period": "2025 semester_2 teaching",
+        "days_in_period": 31,
+        "days_in_month": 31
+      },
+      "churn": {
+        "opened_count": 0,
+        "closed_count": 0,
+        "opened": [],
+        "closed": []
+      }
+    },
+    {
+      "month": "2025-09",
+      "pedestrians_total": 283417,
+      "pedestrians_by_sensor": {
+        "Lyg309_T": 142547,
+        "Lyg161_T": 140870
+      },
+      "academic_period": {
+        "period": "2025 semester_2 teaching",
+        "days_in_period": 30,
+        "days_in_month": 30
+      },
+      "churn": {
+        "opened_count": 0,
+        "closed_count": 0,
+        "opened": [],
+        "closed": []
+      }
+    },
+    {
+      "month": "2025-10",
+      "pedestrians_total": 323609,
+      "pedestrians_by_sensor": {
+        "Lyg309_T": 160196,
+        "Lyg161_T": 163413
+      },
+      "academic_period": {
+        "period": "2025 semester_2 teaching",
+        "days_in_period": 26,
+        "days_in_month": 31
+      },
+      "churn": {
+        "opened_count": 0,
+        "closed_count": 0,
+        "opened": [],
+        "closed": []
+      }
+    },
+    {
+      "month": "2025-11",
+      "pedestrians_total": 313822,
+      "pedestrians_by_sensor": {
+        "Lyg309_T": 162202,
+        "Lyg161_T": 151620
+      },
+      "academic_period": {
+        "period": "summer break 2025/26",
+        "days_in_period": 10,
+        "days_in_month": 30
+      },
+      "churn": {
+        "opened_count": 0,
+        "closed_count": 0,
+        "opened": [],
+        "closed": []
+      }
+    },
+    {
+      "month": "2025-12",
+      "pedestrians_total": 339122,
+      "pedestrians_by_sensor": {
+        "Lyg309_T": 175778,
+        "Lyg161_T": 163344
+      },
+      "academic_period": {
+        "period": "summer break 2025/26",
+        "days_in_period": 31,
+        "days_in_month": 31
+      },
+      "churn": {
+        "opened_count": 0,
+        "closed_count": 0,
+        "opened": [],
+        "closed": []
+      }
+    },
+    {
+      "month": "2026-01",
+      "pedestrians_total": 328252,
+      "pedestrians_by_sensor": {
+        "Lyg309_T": 158100,
+        "Lyg161_T": 170152
+      },
+      "academic_period": {
+        "period": "summer break 2025/26",
+        "days_in_period": 31,
+        "days_in_month": 31
+      },
+      "churn": {
+        "opened_count": 0,
+        "closed_count": 0,
+        "opened": [],
+        "closed": []
+      }
+    },
+    {
+      "month": "2026-02",
+      "pedestrians_total": 294091,
+      "pedestrians_by_sensor": {
+        "Lyg309_T": 144402,
+        "Lyg161_T": 149689
+      },
+      "academic_period": {
+        "period": "summer break 2025/26",
+        "days_in_period": 28,
+        "days_in_month": 28
+      },
+      "churn": {
+        "opened_count": 0,
+        "closed_count": 0,
+        "opened": [],
+        "closed": []
+      }
+    },
+    {
+      "month": "2026-03",
+      "pedestrians_total": 339128,
+      "pedestrians_by_sensor": {
+        "Lyg309_T": 168064,
+        "Lyg161_T": 171064
+      },
+      "academic_period": {
+        "period": "2026 semester_1 teaching",
+        "days_in_period": 30,
+        "days_in_month": 31
+      },
+      "churn": {
+        "opened_count": 0,
+        "closed_count": 0,
+        "opened": [],
+        "closed": []
+      }
+    },
+    {
+      "month": "2026-04",
+      "pedestrians_total": 319596,
+      "pedestrians_by_sensor": {
+        "Lyg309_T": 159848,
+        "Lyg161_T": 159748
+      },
+      "academic_period": {
+        "period": "2026 semester_1 teaching",
+        "days_in_period": 30,
+        "days_in_month": 30
+      },
+      "churn": {
+        "opened_count": 0,
+        "closed_count": 0,
+        "opened": [],
+        "closed": []
+      }
+    },
+    {
+      "month": "2026-05",
+      "pedestrians_total": 316179,
+      "pedestrians_by_sensor": {
+        "Lyg309_T": 174010,
+        "Lyg161_T": 142169
+      },
+      "academic_period": {
+        "period": "2026 semester_1 teaching",
+        "days_in_period": 31,
+        "days_in_month": 31
+      },
+      "churn": {
+        "opened_count": 0,
+        "closed_count": 0,
+        "opened": [],
+        "closed": []
+      }
+    }
+  ]
+}

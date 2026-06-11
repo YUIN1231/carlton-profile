@@ -1,0 +1,32 @@
+{
+  "slug": "queensberry-hotel",
+  "name": "Queensberry Hotel",
+  "generated_at": "2026-06-11T06:05:44.915Z",
+  "review_count": 40,
+  "interview": {
+    "who_goes_there": "職場仲間、家族連れ（4世代含む）、スポーツクラブ（ホッケークラブ50人等）、カンファレンス参加者、誕生日パーティー開催者、地方からの観光客（タスマニア、バララット）、地元の常連客",
+    "atmosphere": "リラックスしたウェルカミング雰囲気。ビアガーデン完備、トリビアナイト開催、プールテーブル、豊富なビール種類。フレンドリーで楽しく、高いエネルギーを持つ空間",
+    "strengths": [
+      "スタッフの対応が一貫して高評価（フレンドリー、親切、プロフェッショナル、大人数イベント対応）",
+      "食事の味とボリュームが優れている",
+      "サービススピードが速い",
+      "ボリュームの割に価格が手頃",
+      "食事制限への個別対応が丁寧"
+    ],
+    "weaknesses": [
+      "食品衛生管理に深刻な問題（食中毒、プラスチック混入、冷凍卵の提供）",
+      "メニュー変更後の調理品質低下",
+      "スタッフの不適切な行動（顧客の食事に手を付ける、接客マナー欠如）",
+      "調理時間の長い遅延（50分以上の待機報告）",
+      "ビアガーデンのスナック価格が割高"
+    ],
+    "busy_times_or_waits": "夕方17:30頃の注文で50分以上の待機報告が1件あり",
+    "price_perception": "全体的に価格に対する満足度は高く、ボリュームの割に手頃という評価が複数。ただしビアガーデンのチップス$12（約12枚）は割高との指摘あり",
+    "notable_quotes": [
+      "This place was great! Really good meals, really premium. They went out of their way to look after us, we were really happy. They noticed problems before they became a problem!",
+      "Caitlin is a legend and the other bar staff are approachable and wonderful to talk to. I am not local but this is my second time coming here and never have I felt more comfortable and welcome to a pub.",
+      "I have never felt such immaculate vibes for a Sunday afternoon lunch. There was a free pool table in the beer garden."
+    ],
+    "summary": "Queensberry Hotelは高い満足度で知られ（25件中20件が4-5★）、親切なスタッフ、質の良い食事、大人数対応が強みである。しかし食品衛生管理（食中毒、異物混入、温度管理）とスタッフの一貫性に重大な懸念が報告されている。"
+  }
+}

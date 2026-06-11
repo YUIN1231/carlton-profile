@@ -1,0 +1,31 @@
+{
+  "slug": "momo-sushi-2",
+  "name": "Momo Sushi",
+  "generated_at": "2026-06-11T05:57:06.354Z",
+  "review_count": 19,
+  "interview": {
+    "who_goes_there": "大学生（Uni Melbourneの学生）、仕事中の利用者や常連が多い。日常的なテイクアウト利用者が中心",
+    "atmosphere": "「pleasant and relaxed」と評価される一方で、テーブルが汚れている（油っぽい、べたついている）という指摘あり。小さくてかわいい店舗",
+    "strengths": [
+      "寿司の鮮度とおいしさ",
+      "スタッフの親切さと友好的な対応",
+      "提供が早い（quick lunch）",
+      "特定の料理（Spicy vegetable、zesty tofu rollなど）への高評価"
+    ],
+    "weaknesses": [
+      "テーブルが汚い（べたついている、油が付いている）",
+      "サービスの質が低い（不親切、失礼なスタッフ）",
+      "価格が高い、コスパが悪い",
+      "最近品質が低下している",
+      "わさび別料金、手巻きが小さい割に高い、おにぎりが割高"
+    ],
+    "busy_times_or_waits": null,
+    "price_perception": "価格に対する不満が顕著。「pretty pricey」「Super expensive」「Quite expensive」と複数指摘。提供量の割に高いという意見多数。わさびやおにぎりなど追加料金に対する不満も",
+    "notable_quotes": [
+      "Sticky tables and unfriendly service. The people around the corner are way nicer with yummier sushi!",
+      "Flat pancake sushi with the salmon only on both ends of the \"roll\" middle was just rice.",
+      "I come here during work almost every day as the sushi is fresh, tasty and the staff are so friendly."
+    ],
+    "summary": "Momo Sushiは新鮮な寿司と親切なスタッフで常連に支持されているが、最近品質の低下、テーブルの汚れ、高価格という課題を抱えており、評価が二分している"
+  }
+}

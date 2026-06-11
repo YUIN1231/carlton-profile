@@ -1,0 +1,31 @@
+{
+  "slug": "shukufuku-japanese-bento",
+  "name": "Shukufuku Japanese Bento",
+  "generated_at": "2026-06-11T10:01:58.736Z",
+  "review_count": 10,
+  "interview": {
+    "who_goes_there": "グループでの来店者、テイクアウト利用者、デリバリー利用者。店がオープン当初から通う常連客がいる一方、初回訪問者も多い",
+    "atmosphere": "居心地が良く清潔で明るい空間。スタッフが友好的で、小さくて居心地の良い環境として複数回言及されている",
+    "strengths": [
+      "スタッフが親切で、来店時に歓迎感がある",
+      "提供が速い場合がある（グループ5人の注文が割と早く来た、テイクアウトがすぐに完成）",
+      "特定の料理は高く評価されている（カレー醤油うどん、テリヤキ豆腐、スパイシーチキンエッグロール）",
+      "新しいドリンク（小市柚子）も好評"
+    ],
+    "weaknesses": [
+      "食事の品質にばらつきがある（本物の和食ではない、調味が悪い、加熱不足、冷凍食品の使用疑い）",
+      "温度管理の問題（鶏肉料理がほぼ温かくない）",
+      "衛生面の問題（海藻サラダに毛髪、人参が生の状態）",
+      "調理時間が長い場合がある（40分待機、2度催促が必要）",
+      "価格が見合わないという指摘（スナックが少し高い、もらう量の割に高い）"
+    ],
+    "busy_times_or_waits": "待ち時間にばらつきがある。グループ5人の場合は「割と早く」来たが、別のグループは40分近く待機し、2度催促が必要だった",
+    "price_perception": "評価が分かれている。『非常にリーズナブル』という意見がある一方で、『スナックが少し高い』『量の割に高い』という批判もある。同じ価格帯でもっと質の良い和食がある、という指摘もある",
+    "notable_quotes": [
+      "I'm sorry but I did not walk into a Japanese restaurant to get served Chinese pre-made frozen food.",
+      "Shukufuku is one of my favorite restaurants in Melbourne. I often dine here or order it for delivery.",
+      "Both chicken dishes were barely warm and hair in my seaweed salad."
+    ],
+    "summary": "スタッフの親切さと立地の雰囲気で常連客から愛されている一方で、食事の品質・温度・衛生管理に一貫性がなく、サービス速度も不安定である。本物の和食としての信頼性に大きな課題がある"
+  }
+}

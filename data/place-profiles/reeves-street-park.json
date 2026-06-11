@@ -1,0 +1,9 @@
+{
+  "slug": "reeves-street-park",
+  "name": "Reeves Street Park",
+  "generated_at": "2026-06-11T06:07:43.776Z",
+  "review_count": 1,
+  "interview": {
+    "raw": "レビュー一覧が提供されていません。「レビュー一覧(評価とコメント):」の後が空白のままです。\n\nReeves Street Park のGoogle Mapsレビューデータを提供いただければ、分析を進めることができます。以下のいずれかの形式でお願いします：\n\n1. レビュー内容をテキストで貼り付け\n2. レビューを含むJSONファイルを指定\n3. スクリーンショットやファイルへのパス\n\nデータ受け取り後、レビューに基づいてのみJSON形式で出力します。"
+  }
+}

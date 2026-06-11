@@ -1,0 +1,28 @@
+{
+  "slug": "susan-beauty-clinic",
+  "name": "Susan Beauty Clinic",
+  "generated_at": "2026-06-11T10:03:23.839Z",
+  "review_count": 9,
+  "interview": {
+    "who_goes_there": "女性客が中心。複数回訪問する常連客も多い",
+    "atmosphere": "年配スタッフが大きい声で話し電話でも大声で話すため、やや騒がしい雰囲気",
+    "strengths": [
+      "若いネイルアーティストの技術レベルが高い",
+      "ペディキュアサービスの質が良い",
+      "基本的な価格設定が手頃"
+    ],
+    "weaknesses": [
+      "年配スタッフの対応が失礼で無礼",
+      "スタッフの対応の一貫性がない",
+      "広告表示価格と実際の価格に相違がある"
+    ],
+    "busy_times_or_waits": null,
+    "price_perception": "基本サービス（$20-$30）については良い値段と評価されているが、広告$30が実際$50という指摘があり、価格表示に信頼感の問題がある",
+    "notable_quotes": [
+      "Her skill is amazing.",
+      "Susan is rude and impolite. She didn't apologize for hurting customers. It's a terrible manicure experience.",
+      "Great value and good job."
+    ],
+    "summary": "若いネイルアーティストの技術は高く好評だが、スタッフの対応に大きなばらつきがあり、特に年配スタッフの失礼な態度や価格表示の不誠実さが信頼を損なっている"
+  }
+}

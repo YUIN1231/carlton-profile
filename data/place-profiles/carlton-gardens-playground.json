@@ -1,0 +1,33 @@
+{
+  "slug": "carlton-gardens-playground",
+  "name": "Carlton Gardens Playground",
+  "generated_at": "2026-06-11T05:20:46.501Z",
+  "review_count": 40,
+  "interview": {
+    "who_goes_there": "小幼児～10歳程度の子連れ家族。週末や長期休暇時に利用する層",
+    "atmosphere": "広々としたオープンスペースで、周囲に美しい庭園がある。一方で迷路のような設計で壁が多く、冷たく想像力に欠けるという指摘もある",
+    "strengths": [
+      "広々としたスペース",
+      "充実した遊び設備（滑り台、登り木など）",
+      "年齢別エリア分け（ビッグキッズ・リトルキッズ区画）",
+      "隠れん坊に適した設計",
+      "木々による日陰",
+      "周囲の芝生でのピクニックに適している"
+    ],
+    "weaknesses": [
+      "トイレが遠く、利用しにくい",
+      "高い壁が多く、子供の見守りが難しく視認性が低い",
+      "親が子供を追いかけるために常に移動する必要がある",
+      "迷路のような設計で子供が迷いやすい可能性",
+      "冷たく想像力に欠けた印象"
+    ],
+    "busy_times_or_waits": "時々子供の誕生日パーティーが開催され、その時期は混雑する",
+    "price_perception": null,
+    "notable_quotes": [
+      "It's a family friendly place for kids to play during long weekend",
+      "Who designed this steel and concrete hellscape?! It is the coldest, least imaginative playground I've ever been to.",
+      "I don't know who designed this but where ever I stand I can only see 5% of playground."
+    ],
+    "summary": "広々とした遊び場と充実した設備で子供連れに人気がある一方、設計の視認性の低さとトイレアクセスの悪さが課題として繰り返し指摘されている"
+  }
+}

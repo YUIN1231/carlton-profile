@@ -1,0 +1,33 @@
+{
+  "slug": "cordelia",
+  "name": "Cordelia",
+  "generated_at": "2026-06-11T05:27:06.956Z",
+  "review_count": 40,
+  "interview": {
+    "who_goes_there": "カップル（記念日ディナー、デート）、夫婦、友人グループ。高級レストラン経験者や、メルボルンのローカル、シドニーからの訪問客。ウォークイン利用も受け付けている。",
+    "atmosphere": "落ち着いた親密な雰囲気（intimate atmosphere）、美しいvibe、シンプルなインテリア。屋外座席あり。夜間は音量がやや高め。テーブルが斜面にあるため若干傾いている。",
+    "strengths": [
+      "食材の質と料理のコンセプト（タコ・チョリソ、牛肉タルタル、カニパスタ、ファルコミルクパン、牡蠣、ステーキ、サーディン）が高く評価されている",
+      "スタッフの親切さと心配り（特に記名されたサーバー: Stephanie, Charlie, Ben, Kinga など）",
+      "ワインの選択肢と知識（一部肯定評価）",
+      "アレルギー対応など特別な配慮への対応"
+    ],
+    "weaknesses": [
+      "調理の実行の一貫性：タコの加熱ムラ、塩辛さのばらつき（ズッキーニパスタ、スナッパー）、カットの不正確さ",
+      "待ち時間の長さ（40分以上、2.5時間など）",
+      "サービスのオーケストレーション：同じ質問の重複、配膳順序の乱れ、忘れ物（サイドサラド）、過度のカジュアルさ（「friend」の連呼）",
+      "ポーション不足への指摘",
+      "ワインリストが高価で平均的との評価",
+      "設備：ナイフがない、テーブルが傾いている",
+      "その他：音量、レシート未提供"
+    ],
+    "busy_times_or_waits": "週末は混雑し、ウォークイン利用には対応しているが待つ可能性あり。待ち時間の報告が複数あり、特に2.5時間のメイン到着待ち、40分以上のミルクパン待ちなど長時間の報告がある。",
+    "price_perception": "高価であり、一部から「massively overpriced」、「Tiny portions...massively overpriced」との批判あり。ただし高級レストラン経験者からは価格に見合う質として評価される例もある。1人当たり約$107（ワイングラス1杯含）～$260+tip。",
+    "notable_quotes": [
+      "My girlfriend and I had our anniversary dinner here. We were served by Ben and Kinga. Such a lovely experience, great recommendations and service. Food was delicious, wine was perfect and were very looked after.",
+      "A fish-leaning (but not fish-limited) place that is ridiculously good at everything they do. Who could have guessed that a fluffy bun with caramelised top would go well with anything on the menu? They did not guess, they knew.",
+      "unfortunately, i would need to express my frustration with my experience at Cordelia - highly recommended by Melbourne locals (we are based in Sydney) and ultimately anticipated, I must say that it was sadly a miss on many levels."
+    ],
+    "summary": "食材の質と料理のコンセプトは高く評価されているが、キッチンの実行の一貫性（特に塩加減とタンパク質の調理）とサービスのオーケストレーション（待ち時間、配膳順序）に課題があり、顧客満足度に大きく影響している。スタッフの親切さは一貫しているものの、運用面での改善が求められている。"
+  }
+}

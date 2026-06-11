@@ -1,0 +1,26 @@
+{
+  "slug": "kfc-carlton",
+  "name": "KFC Carlton",
+  "generated_at": "2026-06-11T05:49:47.968Z",
+  "review_count": 19,
+  "interview": {
+    "who_goes_there": "大学生を含む一般客。「after uni」という言及から学生が利用している可能性がある",
+    "atmosphere": "スタッフと顧客のやりとりは友好的だが、時々音が大きいという指摘あり。スタッフが会話をしている様子も観察されている",
+    "strengths": [
+      "スタッフの親しみやすさと接客態度の良さ（複数のレビューで「amazing customer service」「Lovely staff」「nice energy」と言及）",
+      "食べ物の質（「Good food」「Great food」と繰り返し評価）"
+    ],
+    "weaknesses": [
+      "オーダーピックアップの遅延（20分カウンターで待機し、実際には15分食べ物がカウンターに置かれたままだった事例）",
+      "在庫管理またはピックアッププロセスの問題"
+    ],
+    "busy_times_or_waits": "利用者が「Stood in front of the counter for 20 minutes waiting for our food」と報告。特に「it wasn't even very busy」という指摘から、混雑度に関わらず待ち時間が発生する可能性がある",
+    "price_perception": null,
+    "notable_quotes": [
+      "One worker very nice guy named Salem served me with really nice energy and overall made my day better",
+      "Stood in front of the counter for 20 minutes waiting for our food, watching the staff talk shit, and it wasn't even very busy. Turns out our food had been sitting on the counter for 15 minutes. What's going on with the service?",
+      "Great food, staff are amazing and good looking chads. Would come everyday after uni until I get a fatty liver"
+    ],
+    "summary": "スタッフの親しみやすさと食べ物の質で高く評価されている一方で、オーダーピックアップのプロセスに一貫性の問題が見られ、待ち時間とコミュニケーション不足が顧客体験を損なっている"
+  }
+}

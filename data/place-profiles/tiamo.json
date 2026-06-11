@@ -1,0 +1,30 @@
+{
+  "slug": "tiamo",
+  "name": "Tiamo",
+  "generated_at": "2026-06-11T10:08:20.491Z",
+  "review_count": 40,
+  "interview": {
+    "who_goes_there": "大学生（University of Melbourne）、常連（数十年来の固定客から定期利用者まで）、家族連れ、カップル、グループ。顧客の滞在期間は多様（観光客から長期の定住者まで）",
+    "atmosphere": "Casual で lively、authentic なイタリアンレストラン。小規模な店舗で外席（street cafe）を備える。複数の出入口を持つ敷地配置。混雑時には忙しくなるが、一般的には落ち着いた雰囲気",
+    "strengths": [
+      "食事の品質が高い（特にシグネチャーメニュー：spaghetti marinara、carbonara、pizza など）",
+      "ポーションが大きい",
+      "サービスが総じて丁寧で親切。特定スタッフ（Johnny、Andrea、Saluta）の名前が挙げられるほど顧客満足が高い",
+      "50年近く続く老舗としての信頼と歴史"
+    ],
+    "weaknesses": [
+      "食事の品質が不安定。調理の均等性（焦げ、加熱のばらつき、味付けの問題）が複数報告されている",
+      "スタッフ対応が一貫していない。無愛想、不親切、対応の遅さなどが指摘されている",
+      "衛生面への懸念（汚れたテーブル、グラス、床、ドア、トイレ周り）",
+      "価格が高い。コストパフォーマンスへの不満が複数報告されている"
+    ],
+    "busy_times_or_waits": "「quite busy」「popular restaurant」との言及が複数。特に public holiday や lunch time に混雑する傾向。事前予約を推奨する声がある。朝 10:45 では開店前（営業開始は 12:00）",
+    "price_perception": "高額という認識が一般的（「expensive」「more on the expensive side」）。特別な機会の「treat」として価値を見出す顧客がいる一方、コストパフォーマンスへの不満も指摘されている",
+    "notable_quotes": [
+      "For me, no trip to Melbourne is complete without a meal at Tiamo. The spaghetti marinara is always excellent.",
+      "Tiamo: I no longer can say to you 'ti amo'",
+      "There is a reason why it has lasted almost five decades."
+    ],
+    "summary": "Carlton の老舗イタリアンレストランで、ポーション、サービス、シグネチャーメニューで顧客から高く評価される。しかし食事品質の不安定性、スタッフ対応、衛生面、価格の懸念が指摘され、顧客体験の不安定性が課題である。"
+  }
+}

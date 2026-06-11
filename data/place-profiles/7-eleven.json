@@ -1,0 +1,32 @@
+{
+  "slug": "7-eleven",
+  "name": "7-Eleven",
+  "generated_at": "2026-06-11T01:26:14.132Z",
+  "review_count": 19,
+  "interview": {
+    "who_goes_there": "深夜の利用客が中心。コーヒーやスナックを購入する個人客（学生またはビジネスパーソン）。常連客も複数言及されている",
+    "atmosphere": "深夜営業で利便性は高いが、店舗の清潔性に問題があり、特にコーヒーマシンが汚いと指摘されている。スタッフ対応が不安定で、訪問タイミングによって体験差が大きい",
+    "strengths": [
+      "深夜営業による利便性（after hours営業）",
+      "コーヒーの価格が安い",
+      "スナック購入の手軽さ",
+      "スタッフが親切な場合もある"
+    ],
+    "weaknesses": [
+      "スタッフの対応が不安定で接客対応に差がある（Prajwalの例、アジア系スタッフの過度な干渉など）",
+      "店舗の清潔性が低い（特にコーヒーマシンが汚い）",
+      "ホットフードとドーナツが常に品切れ状態",
+      "店舗の在庫管理が不十分",
+      "深夜の対応が遅い（スタッフが上階にいることが多い）",
+      "ドアを開けるまでの待ち時間が長い"
+    ],
+    "busy_times_or_waits": "深夜営業時間に顧客が店外で数分待つことがある。スタッフが上階にいるため対応が遅くなる傾向",
+    "price_perception": "コーヒーは「good price」と評価される。ただしリワードアプリの不具合で正規料金が適用されないトラブルの報告あり",
+    "notable_quotes": [
+      "You can't always be \"back in 10 minutes\"!",
+      "Convenient and easy even after hours. Thanks!",
+      "I don't know how the 7 eleven series managers agreed on keeping this store as it is."
+    ],
+    "summary": "深夜営業による利便性と手頃な価格が評価される一方で、スタッフ対応の不安定さ、店舗の清潔性不足、ホットフード・ドーナツの品切れが常課題となっている。"
+  }
+}

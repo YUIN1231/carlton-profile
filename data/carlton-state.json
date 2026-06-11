@@ -1,0 +1,50 @@
+{
+  "_description": "Carlton state snapshot — first layer of a longer-term 'town reproduction engine'. Combines latest-available sensor reads with historical hourly patterns and academic calendar context. Sensor reads are NOT real-time (see staleness_days); treat as 'most recent observed state', not 'right now'.",
+  "generated_at": "2026-06-11T12:39:31.744Z",
+  "melbourne_local_time": {
+    "hour": 22,
+    "weekday": "Thursday",
+    "dateStr": "2026-06-11"
+  },
+  "weather": {
+    "source": "meshed-sensor-type-1 (Argyle Square weather station)",
+    "observed_at": "2025-09-11T04:20:04+00:00",
+    "staleness_days": 273,
+    "air_temp_c": 13.4,
+    "relative_humidity_pct": 76,
+    "wind_speed": 2.47,
+    "precipitation": 0
+  },
+  "park_activity": {
+    "source": "meshed-sensor-type-3 (Argyle Square sound/motion stage)",
+    "observed_at": "2025-07-15T14:50:41+00:00",
+    "staleness_days": 331,
+    "latest_reading": {
+      "visit": 0,
+      "motion": 0
+    },
+    "historical_avg_for_this_hour": {
+      "avg_visit": 0.056814921090387376,
+      "avg_motion": 0.3934002869440459,
+      "n": 3485
+    },
+    "relative_activity_vs_avg": 0,
+    "note": "comparison uses the raw sensor hour field for both sides, so it is internally consistent regardless of the timezone the sensor clock uses"
+  },
+  "pedestrian_estimate": {
+    "source": "pedestrian-hourly-profile.json (2026-05)",
+    "melbourne_hour": 22,
+    "weekday": "Thursday",
+    "is_weekend": false,
+    "expected_pedestrians_this_hour": 413.5483870967742,
+    "expected_daily_total": 4408.833333333333
+  },
+  "academic_calendar": {
+    "status": "exam_period",
+    "semester": "semester_1",
+    "period": {
+      "start": "2026-06-08",
+      "end": "2026-06-26"
+    }
+  }
+}

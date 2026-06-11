@@ -1,0 +1,30 @@
+{
+  "slug": "the-lincoln",
+  "name": "The Lincoln",
+  "generated_at": "2026-06-11T10:06:20.863Z",
+  "review_count": 29,
+  "interview": {
+    "who_goes_there": "家族連れ、カップル、友人同士。60代を含む幅広い年齢層。誕生日などの特別な集まりやリピーターが多い。",
+    "atmosphere": "賑やかで活気のある雰囲気。バー前の『bouncy area』と落ち着いた『area behind the bar』の2つの空間がある。暖炉があり、屋外席も完備。冬季は『cosy ambience』が特徴。ただし常に混雑で席が狭く、高い雑音レベルがある。",
+    "strengths": [
+      "食事の質の高さ：特にchicken schnitzel、fish and chips、Sunday roast、sticky date puddingが繰り返し評価される",
+      "サービスの卓越性：スタッフ（特にBrent、Stella）が『above and beyond』の対応をする",
+      "ビール・ワイン選：『amazing selection of tap beers』『great wine list』との評価が複数のレビューで言及",
+      "メニューの多様性と工夫：アジア風のアレンジ、カンガルー等のユニークなメニュー項目"
+    ],
+    "weaknesses": [
+      "常に混雑で席が狭い：『seating felt a little cramped』",
+      "高い雑音レベル：pub特有だが、静かなダイニングを求める客には向かない",
+      "食事の品質が一貫していない可能性：1件のレビューで『fish of the day』が$40でビーフジャーキーのような味との不満、『Over priced poor quality』との評価",
+      "サイド部分の工夫不足：chicken schnitzelに付属する『half a lettuce』について不満のコメント"
+    ],
+    "busy_times_or_waits": "常に『super busy』で、予約が『really good idea』と複数のレビューで推奨されている。日曜午後（Sunday arvo）は『packed』の状態。",
+    "price_perception": "1件のレビューでは『Over priced poor quality』と否定的。一方、Sunday roastは『reasonably priced』と評価。全体的に価格に対する言及は少なく、品質の高さから高めの価格設定を受け入れている雰囲気だが、コスパについての明確な肯定的評価はない。",
+    "notable_quotes": [
+      "Favourite pub in Melbourne. It just delivers in every way, every time.",
+      "honestly one of the best Sunday roasts I've had outside the UK.",
+      "the Lincoln brought it up to 11! From the first contact with Stella, who could not have been more accomodating, to dealing with Brent on the day it was just exceptional"
+    ],
+    "summary": "The Lincolnはメルボルンで高く評価されているパブで、特に食事の質とサービスの卓越性が際立っている。常に混雑で予約必須だが、家族や特別な集まりに理想的な場所として多くのリピーターに愛されている。"
+  }
+}

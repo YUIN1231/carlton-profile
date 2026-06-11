@@ -1,0 +1,31 @@
+{
+  "slug": "carlton-yacht-club",
+  "name": "Carlton Yacht Club",
+  "generated_at": "2026-06-11T05:22:33.855Z",
+  "review_count": 39,
+  "interview": {
+    "who_goes_there": "地元常客(「Locals local」)、カップル、友人グループ。金曜夜に来店。カクテルや高品質なドリンクを楽しむ大人の客層。LGBTQ+コミュニティのメンバーも来店する。",
+    "atmosphere": "居心地の良い(cozy)雰囲気。会話ができるレベルの適切な音量。屋外席とヒーターがあり、20年以上続く地元ローカルスポット。混雑した雰囲気(「always hastling and bustling」)。",
+    "strengths": [
+      "カクテルの質が高い。季節限定メニューや独創的なカクテルが評価されている",
+      "立地が中心的(Lygon Street中心、各レストランへのアクセスが良好)",
+      "営業時間が長い(01:00Amまで営業し、エリアで数少ない深夜営業店)",
+      "ドリンク選択肢が豊富で、ハッピーアワーがある",
+      "一部のスタッフはフレンドリーで知識豊富"
+    ],
+    "weaknesses": [
+      "スタッフの対応の一貫性が欠ける。複数の顧客が無愛想または差別的な対応を報告",
+      "ジェンダーおよびセクシュアリティに関する差別的行動との報告が複数(「misogynistic」、クイア客への安全でない対応)",
+      "店舗環境の問題。粘着性のあるテーブルや不潔なトイレの報告",
+      "価格・請求に関する問題。ハッピーアワーの誤請求、カード手数料、パイント$15の高価格"
+    ],
+    "busy_times_or_waits": "金曜夜は混雑している(「the place is always hastling and bustling」)。サービス速度に関しては「Service was a little slow, but quality takes time」という1件の報告のみ。",
+    "price_perception": "評価が分かれている。肯定的には「Good drinks at decent prices!」、ハッピーアワーで$4割引。否定的には、小型カクテル2杯で$40の請求、パイント$15、カード手数料の不満。",
+    "notable_quotes": [
+      "Incredible cocktails crafted by obviously dedicated staff.",
+      "The Carlton Yacht Club is misogynistic and it's staff can't handle strong woman who have banter!",
+      "I can't urge enough this is NOT A SAFE SPACE for queer woman."
+    ],
+    "summary": "質の高いカクテルと中心的な立地で定評があり、地元常客に支持される一方で、スタッフの一部メンバーの対応がジェンダーやセクシュアリティに関する差別的な行動として複数報告されており、包括的で安全な空間としての課題が顕著である。"
+  }
+}

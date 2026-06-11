@@ -1,0 +1,27 @@
+{
+  "slug": "woodfrog-bakery-carlton",
+  "name": "Woodfrog Bakery Carlton",
+  "generated_at": "2026-06-11T10:11:50.737Z",
+  "review_count": 10,
+  "interview": {
+    "who_goes_there": "パン好きの愛好家。新しい店として地域の住民に発見されている。周辺の高級なパン屋と比較する顧客層",
+    "atmosphere": "新しいパン屋。スタッフが親切（「lovely staff」との言及）",
+    "strengths": [
+      "パンの品質が高い（特にサワードウ、オリーブローフ、フルーツローフ、ダークライ麦ローフが推奨されている）",
+      "周辺の高級なパン屋と比べて価格が安い",
+      "親切なスタッフ"
+    ],
+    "weaknesses": [
+      "品質管理の問題（古い・硬いホットクロスバンズを定価で販売した事例がある）",
+      "営業時間が通常のパン屋より遅い（朝7時に開いていない）"
+    ],
+    "busy_times_or_waits": null,
+    "price_perception": "周辺の高級なパン屋（「bougie options」）よりも安いと評価されている",
+    "notable_quotes": [
+      "Must visit if you are serious about bread.",
+      "The Sourdoughs here are phenomenal! One of the best breads I've ever had.",
+      "Great new bakery. Excellent bread and a fair bit cheaper than the more bougie options around."
+    ],
+    "summary": "高品質のパン（特にサワードウ）と親切なスタッフで評価されている新しいパン屋だが、営業時間の遅さと品質管理のばらつきが課題として指摘されている。"
+  }
+}

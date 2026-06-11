@@ -1,0 +1,31 @@
+{
+  "slug": "nene-chicken-carlton",
+  "name": "Nene Chicken Carlton",
+  "generated_at": "2026-06-11T05:59:09.352Z",
+  "review_count": 10,
+  "interview": {
+    "who_goes_there": "学生（大学建物近辺）、常連客、テイクアウト利用者、価格志向の消費者",
+    "atmosphere": "トラム駅から大学建物を抜けてアクセスできる小さな店で、雰囲気は良好。ただしダイニング空間がなく、テイクアウェイのみ。",
+    "strengths": [
+      "ソースの質が高く、特に辛いソースが好評",
+      "鶏がクリスピーで新鮮（複数レビューで言及）",
+      "ドシラク（韓国弁当）や昼食セットはコスパが良い"
+    ],
+    "weaknesses": [
+      "鶏のサイズが減少傾向（複数の常連が指摘）",
+      "調理師が既にお客様用に計量・盛り付けた鶏を食べてしまう問題（衛生面・ボリューム面の懸念）",
+      "テイクアウェイ注文を優先するため、来店客の待ち時間が長い",
+      "グローブやウェットタオルの提供が不十分で、テイクアウェイで有料化している",
+      "注文精度にばらつき（ドリンク忘れ、翼の本数不足、指定と異なるソース量）",
+      "スタッフのサービス品質にばらつき（フロント店員が電話・イヤホン、クレーム対応で謝罪なし）"
+    ],
+    "busy_times_or_waits": "Uber注文が多く、通常注文の処理が遅れる。テイクアウェイを優先するため、来店客は予想以上の待ち時間を覚悟する必要がある。ただし訪問タイミングによっては短い待ち時間で済む場合もある。",
+    "price_perception": "全体的にはリーズナブル。ドシラクや昼食セットはコスパが高い評価。10個フレーバーリブ（15ドル）やフライドチキンの価格帯は WickedWings/KFC 同等。ただし、内容物の不足や品質問題があると価値を感じられない顧客もいる。",
+    "notable_quotes": [
+      "However, they do hand you these nice little buzzers that are good to toss",
+      "I like the chicken, but sadly, it keeps getting smaller and smaller.",
+      "the kitchen staff keeps eating the fried chicken that has already been weighed and portioned for customers. Not only does this result in customers receiving less than what they paid for, but it also raises serious hygiene concerns"
+    ],
+    "summary": "ソースと鶏の質、そしてロケーション・コスパで評価される一方で、鶏のサイズ縮小、調理師による食べ残し、注文精度、スタッフサービスの一貫性の欠如が繰り返し指摘されている。テイクアウェイ中心のビジネスモデルが来店客の体験を損なっている可能性がある。"
+  }
+}

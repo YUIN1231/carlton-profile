@@ -40,13 +40,15 @@ node scripts/fetch-place-reviews.mjs <slug>     # one place, e.g. brunetti-class
 node scripts/fetch-place-reviews.mjs            # all places in data/places.json
 
 node scripts/interview-place.mjs <slug>         # summarize one place's reviews
+node scripts/build-profile-index.mjs            # regenerate place-profiles/index.json after adding profiles
 ```
 
 | File | Contents |
 |---|---|
-| `data/places.json` | Target place list (name, category, address, search query) — add more entries of any genre to expand coverage |
+| `data/places.json` | Target place list (name, category, address, lat/lng, search query) — add more entries of any genre to expand coverage |
 | `data/place-reviews/<slug>.json` | Raw reviews pulled via Apify's Google Maps Reviews Scraper |
 | `data/place-profiles/<slug>.json` | Claude-generated "interview" profile per place |
+| `data/place-profiles/index.json` | List of slugs that have a profile — lets the dashboard map/cards fetch only what exists. Run `build-profile-index.mjs` after generating new profiles. |
 
 `data/place-reviews/` is gitignored — it contains real reviewer names, photo
 URLs and profile links from Google Maps, which shouldn't be bulk-republished
@@ -64,8 +66,19 @@ node dashboard/server.mjs   # http://localhost:5151/
 ```
 
 Static no-build dashboard (`dashboard/index.html`) that fetches the JSON in
-`data/` and renders the rankings list plus population/industry/pedestrian
-charts. `dashboard/verify.mjs` is a Playwright smoke test (run
+`data/` and renders:
+
+- **Carlton Live Map** — every place in `data/places.json` plotted on a
+  dark Leaflet map (CartoDB dark tiles), with category-group filters
+  (Food & Drink, Shopping, Health & Beauty, Culture & Recreation, Real
+  Estate). Markers with a generated profile are highlighted in the accent
+  color; places still pending review collection/interview generation are
+  shown muted. Clicking a marker pops up the place's interview summary (or
+  "pending" if not yet processed).
+- The rankings list plus population/industry/pedestrian charts.
+- Place review "interview" cards (one per place with a generated profile).
+
+`dashboard/verify.mjs` is a Playwright smoke test (run
 `npm install playwright && npx playwright install chromium` in `dashboard/`
 first) that screenshots the page and dumps each section's rendered text.
 

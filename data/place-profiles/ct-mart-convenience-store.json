@@ -1,0 +1,29 @@
+{
+  "slug": "ct-mart-convenience-store",
+  "name": "CT MART Convenience Store",
+  "generated_at": "2026-06-11T05:27:49.725Z",
+  "review_count": 7,
+  "interview": {
+    "who_goes_there": "地域住民。硬貨両替や飲料購入などの日常的な利用者",
+    "atmosphere": "スタッフの対応に大きなばらつきがあり、フレンドリーな印象の時とそうでない時がある",
+    "strengths": [
+      "フレンドリーなスタッフがいる",
+      "迅速で便利"
+    ],
+    "weaknesses": [
+      "スタッフの態度が無礼で傲慢（複数報告）",
+      "接客中に電話をしており対応が不注意",
+      "硬貨両替への厳格なルール対応",
+      "商品エラー",
+      "営業時間が早い（24時間営業ではない）"
+    ],
+    "busy_times_or_waits": null,
+    "price_perception": null,
+    "notable_quotes": [
+      "Very friendly staff and always a pleasure to talk to",
+      "the girl was really rude and passive aggressive",
+      "Woman behind the counter refused saying you needed to make a purchase, which I had done."
+    ],
+    "summary": "迅速で利便性が高い店である一方で、スタッフの対応が一貫性に欠け、顧客サービスの課題が顕著。営業時間や両替ルール対応の改善が必要。"
+  }
+}

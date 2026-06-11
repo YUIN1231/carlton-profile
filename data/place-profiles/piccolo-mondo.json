@@ -1,0 +1,30 @@
+{
+  "slug": "piccolo-mondo",
+  "name": "Piccolo Mondo",
+  "generated_at": "2026-06-11T06:03:03.353Z",
+  "review_count": 19,
+  "interview": {
+    "who_goes_there": "平日夜に来店するイタリア料理愛好家。友人同士やグループ、家族連れ。観光客も訪問。",
+    "atmosphere": "居心地の良い、温かくウェルカムな雰囲気。照明が良く整備されている。",
+    "strengths": [
+      "本物のイタリア料理の質の高さ（authentic flavor, delicious, extraordinary）",
+      "一部スタッフ（特にFederico）による丁寧で親切なサービス",
+      "雰囲気・アンビエンス",
+      "ワインのセレクション",
+      "質に対する価格の手頃さ"
+    ],
+    "weaknesses": [
+      "待ち時間が長い（1時間待ちの複数報告）",
+      "スタッフの態度にばらつき（複数件の不親切・失礼な対応報告）",
+      "フロアスタッフが不足している時間帯がある"
+    ],
+    "busy_times_or_waits": "1時間以上の待ち時間を経験した顧客が複数存在。待機中に十分な対応を受けられず、料理が来ないまま帰客した事例もある。",
+    "price_perception": "質に対して価格が手頃と評価（Great value for such high quality）",
+    "notable_quotes": [
+      "A special thanks to Federico, who made our evening even more enjoyable. The service was impeccable from start to finish: always attentive, professional, and welcoming with a smile.",
+      "We had been waiting for an hour, while tables that arrived and ordered after us had already finished their meals and left.",
+      "Best in lygon 🍝🍕"
+    ],
+    "summary": "Piccolo Mondoは本物のイタリア料理と一部優秀なスタッフの丁寧なサービスで高く評価されているが、待ち時間の長さとスタッフ対応の一貫性の欠如が大きな課題。"
+  }
+}

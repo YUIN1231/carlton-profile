@@ -1,0 +1,30 @@
+{
+  "slug": "momo-sushi",
+  "name": "MoMo Sushi",
+  "generated_at": "2026-06-11T05:57:32.883Z",
+  "review_count": 28,
+  "interview": {
+    "who_goes_there": "メルボルン大学の学生が主な客層。定期利用者も多い。低価格志向の顧客層。",
+    "atmosphere": "フレンドリーで親切なスタッフがいる一方で、接客対応の一貫性がない。テーブル清潔度に問題が指摘されている。",
+    "strengths": [
+      "新鮮で美味しい寿司",
+      "圧倒的な低価格・高いコストパフォーマンス",
+      "快適な営業時間帯での迅速なサービス",
+      "量とバランスが取れた提供"
+    ],
+    "weaknesses": [
+      "接客対応の一貫性（挨拶やおもてなしのばらつき）",
+      "テーブルの清潔度（乾いた醤油やご飯が残存）",
+      "食材の品質ばらつき（米の質、具材の新鮮さ、食感）",
+      "食品安全上の懸念（腐った卵が提供された事例）"
+    ],
+    "busy_times_or_waits": "火曜日にポークボウル注文で20分の待ち時間が報告されている。",
+    "price_perception": "極めてポジティブ。$3.50の寿司は市内で最安値級と評価。$10のセットメニューも高評価。顧客から価格を変更しないでほしいとの明示的な要望がある。",
+    "notable_quotes": [
+      "this is the best place for sushi near unimelb. i started my undergrad at unimelb at 2019, i'm back at uni now and every time i've been here (which is a lot), i've always enjoyed my sushi.",
+      "Absolute fantastic place!!! They are offering $3.50 sushi which is the cheapest I've seen around the city (NEVER EVER CHANGE THE PRICE PLEASE)",
+      "Amazing sushi and sashimi. Thank you so much for saving uni students"
+    ],
+    "summary": "低価格と新鮮さで学生層に強く支持される寿司店。一方で接客態度の一貫性と店舗環境の管理に課題があり、食品品質のばらつきが懸念される。"
+  }
+}

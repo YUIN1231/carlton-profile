@@ -1,0 +1,35 @@
+{
+  "slug": "melbourne-museum",
+  "name": "Melbourne Museum",
+  "generated_at": "2026-06-11T05:56:05.638Z",
+  "review_count": 19,
+  "interview": {
+    "who_goes_there": "家族連れ（10歳未満の子どもを含む）、観光客、大人グループ",
+    "atmosphere": "広大で複数エリアに分かれた探索型の博物館。庭園が美しい。スクリーン展示が多用されている。",
+    "strengths": [
+      "展示セクションが豊富で多様な内容",
+      "恐竜の骨や歴史的展示が充実",
+      "水族館エリアがある",
+      "子ども向けコンテンツが豊富",
+      "特別展覧会（Rome展示）のクオリティが高い",
+      "展示情報が詳細で学習価値がある"
+    ],
+    "weaknesses": [
+      "入場料が高い",
+      "駐車場料金が高い",
+      "食事代が高い",
+      "スクリーン展示が多く、動画のクオリティが低い",
+      "かつての大規模な剥製展示や標本（大型タクシーダーミー、ジャイアントスクイッド、飛行機、ロケット、ミイラ、隕石など）が撤去されている",
+      "空いたスペースが多く、展示が疎らである",
+      "リニューアル後、かつての「発見の旅」という体験性が失われている"
+    ],
+    "busy_times_or_waits": null,
+    "price_perception": "入場料、食事、駐車場すべてにおいて高額であると指摘されており、「高い割に見どころが減った」という不満が強い",
+    "notable_quotes": [
+      "Expensive entry, food and parking not a great start.",
+      "Great place to spend a day with kids. The garden around the museum is beautiful.",
+      "Where is the large taxidermy display? Gone. The giant squid ?, gone. Where is all the stuff?? Replaced by boring screens and sparce empty space."
+    ],
+    "summary": "子ども向けの豊富な展示と美しい庭園が魅力である一方で、高い料金体系と過去の充実した標本展示の消失、スクリーン多用による体験低下が主な不満点。かつての来館者からの落胆が顕著。"
+  }
+}

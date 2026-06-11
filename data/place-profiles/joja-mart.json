@@ -1,0 +1,23 @@
+{
+  "slug": "joja-mart",
+  "name": "Joja Mart",
+  "generated_at": "2026-06-11T05:45:35.435Z",
+  "review_count": 1,
+  "interview": {
+    "who_goes_there": null,
+    "atmosphere": null,
+    "strengths": [
+      "価格の良さ",
+      "サービスの質"
+    ],
+    "weaknesses": null,
+    "busy_times_or_waits": null,
+    "price_perception": "非常に良心的な価格設定と評価",
+    "notable_quotes": [
+      "This new store just opened, very good price and service.",
+      "Their staffs has very beautiful image great experience.",
+      "Will be back shopping often."
+    ],
+    "summary": "新しくオープンした店舗で、良心的な価格とサービスの質が評価されている。スタッフの対応に満足した客が再来店を約束している。"
+  }
+}

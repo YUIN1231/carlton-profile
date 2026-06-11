@@ -1,0 +1,275 @@
+{
+  "_comment": "Derived purely from data/place-reviews/ — no external API calls. Re-run after fetch-place-reviews.mjs adds places.",
+  "last_updated": "2026-06-11",
+  "places_covered": 217,
+  "total_reviews": 5857,
+  "overall_avg_rating": 4.45,
+  "rankings": [
+    {
+      "category": "highest-rated place (min 10 reviews)",
+      "value": "Barfly Cocktail Catering | Bar Hire Melbourne — 5.00★ (22 reviews)",
+      "slug": "barfly-cocktail-catering-bar-hire-melbourne"
+    },
+    {
+      "category": "lowest-rated place (min 10 reviews)",
+      "value": "7-Eleven — 1.90★ (10 reviews)",
+      "slug": "7-eleven-2"
+    },
+    {
+      "category": "most-reviewed place",
+      "value": "Johnny, Vince And Sam's — 89 reviews (4.88★ avg)",
+      "slug": "johnny-vince-and-sams"
+    },
+    {
+      "category": "highest-rated category group",
+      "value": "Real Estate — 4.67★ avg across 388 reviews"
+    },
+    {
+      "category": "lowest-rated category group",
+      "value": "Shopping — 4.14★ avg across 739 reviews"
+    }
+  ],
+  "category_averages": [
+    {
+      "group": "Real Estate",
+      "avgRating": 4.67,
+      "reviewCount": 388
+    },
+    {
+      "group": "Health & Beauty",
+      "avgRating": 4.61,
+      "reviewCount": 885
+    },
+    {
+      "group": "Food & Drink",
+      "avgRating": 4.45,
+      "reviewCount": 3470
+    },
+    {
+      "group": "Culture & Recreation",
+      "avgRating": 4.42,
+      "reviewCount": 375
+    },
+    {
+      "group": "Shopping",
+      "avgRating": 4.14,
+      "reviewCount": 739
+    }
+  ],
+  "top_10_by_reviews": [
+    {
+      "slug": "johnny-vince-and-sams",
+      "name": "Johnny, Vince And Sam's",
+      "group": "Food & Drink",
+      "reviewCount": 89,
+      "avgRating": 4.876404494382022
+    },
+    {
+      "slug": "copperwood",
+      "name": "Copperwood",
+      "group": "Food & Drink",
+      "reviewCount": 59,
+      "avgRating": 4.6440677966101696
+    },
+    {
+      "slug": "king-and-godfree",
+      "name": "King & Godfree",
+      "group": "Food & Drink",
+      "reviewCount": 49,
+      "avgRating": 3.877551020408163
+    },
+    {
+      "slug": "al-dente-enoteca-restaurant",
+      "name": "Al Dente Enoteca Restaurant",
+      "group": "Food & Drink",
+      "reviewCount": 40,
+      "avgRating": 4.7
+    },
+    {
+      "slug": "atsu",
+      "name": "Atsu",
+      "group": "Food & Drink",
+      "reviewCount": 40,
+      "avgRating": 4.15
+    },
+    {
+      "slug": "baker-d-chirico",
+      "name": "Baker D. Chirico",
+      "group": "Food & Drink",
+      "reviewCount": 40,
+      "avgRating": 4.075
+    },
+    {
+      "slug": "bakers-delight-carlton",
+      "name": "Bakers Delight Carlton",
+      "group": "Food & Drink",
+      "reviewCount": 40,
+      "avgRating": 3.9
+    },
+    {
+      "slug": "ballers-clubhouse-carlton",
+      "name": "Ballers Clubhouse Carlton",
+      "group": "Food & Drink",
+      "reviewCount": 40,
+      "avgRating": 4.875
+    },
+    {
+      "slug": "bar-olo",
+      "name": "Bar Olo",
+      "group": "Food & Drink",
+      "reviewCount": 40,
+      "avgRating": 4.425
+    },
+    {
+      "slug": "beku-gelato-carlton",
+      "name": "Bekù Gelato - Carlton",
+      "group": "Food & Drink",
+      "reviewCount": 40,
+      "avgRating": 4.9
+    }
+  ],
+  "top_10_by_rating": [
+    {
+      "slug": "barfly-cocktail-catering-bar-hire-melbourne",
+      "name": "Barfly Cocktail Catering | Bar Hire Melbourne",
+      "group": "Food & Drink",
+      "reviewCount": 22,
+      "avgRating": 5
+    },
+    {
+      "slug": "belle-property-melbourne",
+      "name": "Belle Property Melbourne",
+      "group": "Real Estate",
+      "reviewCount": 10,
+      "avgRating": 5
+    },
+    {
+      "slug": "bloom-republica",
+      "name": "Bloom Republica",
+      "group": "Shopping",
+      "reviewCount": 18,
+      "avgRating": 5
+    },
+    {
+      "slug": "carlton-set-hairdressing",
+      "name": "Carlton Set Hairdressing",
+      "group": "Health & Beauty",
+      "reviewCount": 15,
+      "avgRating": 5
+    },
+    {
+      "slug": "channie-beauty",
+      "name": "Channie Beauty",
+      "group": "Health & Beauty",
+      "reviewCount": 40,
+      "avgRating": 5
+    },
+    {
+      "slug": "dandelion-at105",
+      "name": "Dandelion.at105",
+      "group": "Food & Drink",
+      "reviewCount": 11,
+      "avgRating": 5
+    },
+    {
+      "slug": "eshel-salon",
+      "name": "ESHEL SALON",
+      "group": "Health & Beauty",
+      "reviewCount": 36,
+      "avgRating": 5
+    },
+    {
+      "slug": "feliz-bakery-cafe",
+      "name": "Feliz Bakery & Cafe",
+      "group": "Food & Drink",
+      "reviewCount": 19,
+      "avgRating": 5
+    },
+    {
+      "slug": "glo-pasticceria",
+      "name": "GLO PASTICCERIA",
+      "group": "Food & Drink",
+      "reviewCount": 12,
+      "avgRating": 5
+    },
+    {
+      "slug": "heebi",
+      "name": "HEEBI",
+      "group": "Food & Drink",
+      "reviewCount": 29,
+      "avgRating": 5
+    }
+  ],
+  "bottom_10_by_rating": [
+    {
+      "slug": "7-eleven-2",
+      "name": "7-Eleven",
+      "group": "Shopping",
+      "reviewCount": 10,
+      "avgRating": 1.9
+    },
+    {
+      "slug": "anytime-fitness-carlton",
+      "name": "Anytime Fitness Carlton",
+      "group": "Health & Beauty",
+      "reviewCount": 10,
+      "avgRating": 2.1
+    },
+    {
+      "slug": "ezymart-599-swanston",
+      "name": "Ezymart 599 Swanston",
+      "group": "Shopping",
+      "reviewCount": 33,
+      "avgRating": 2.3636363636363638
+    },
+    {
+      "slug": "ct-mart",
+      "name": "CT Mart",
+      "group": "Shopping",
+      "reviewCount": 10,
+      "avgRating": 2.5
+    },
+    {
+      "slug": "nene-chicken-carlton",
+      "name": "Nene Chicken Carlton",
+      "group": "Food & Drink",
+      "reviewCount": 10,
+      "avgRating": 2.7
+    },
+    {
+      "slug": "sparks-melbourne",
+      "name": "Sparks Melbourne",
+      "group": "Shopping",
+      "reviewCount": 21,
+      "avgRating": 2.761904761904762
+    },
+    {
+      "slug": "7-eleven",
+      "name": "7-Eleven",
+      "group": "Shopping",
+      "reviewCount": 19,
+      "avgRating": 2.8947368421052633
+    },
+    {
+      "slug": "demartes-pharmacy",
+      "name": "Demartes Pharmacy",
+      "group": "Shopping",
+      "reviewCount": 29,
+      "avgRating": 2.9655172413793105
+    },
+    {
+      "slug": "shukufuku-japanese-bento",
+      "name": "Shukufuku Japanese Bento",
+      "group": "Food & Drink",
+      "reviewCount": 10,
+      "avgRating": 3.2
+    },
+    {
+      "slug": "club-24",
+      "name": "Club 24",
+      "group": "Culture & Recreation",
+      "reviewCount": 40,
+      "avgRating": 3.4
+    }
+  ]
+}

@@ -1,9 +1,10 @@
 // Fetch Google Maps reviews for places in data/places.json via Apify's
 // Google Maps Reviews Scraper (solidcode/google-maps-reviews-scraper).
 // Usage:
-//   node scripts/fetch-place-reviews.mjs            # all places
-//   node scripts/fetch-place-reviews.mjs <slug>     # single place (for testing)
+//   node scripts/fetch-place-reviews.mjs              # all places missing data/place-reviews/<slug>.json
+//   node scripts/fetch-place-reviews.mjs <slug> ...   # one or more places, always re-fetches
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -43,10 +44,10 @@ async function fetchReviews(searchQuery) {
 
 async function main() {
   const { places } = JSON.parse(await readFile(path.join(ROOT, 'data', 'places.json'), 'utf-8'));
-  const targetSlug = process.argv[2];
-  const targets = targetSlug ? places.filter((p) => p.slug === targetSlug) : places;
+  const targetSlugs = process.argv.slice(2);
+  const targets = targetSlugs.length ? places.filter((p) => targetSlugs.includes(p.slug)) : places;
   if (targets.length === 0) {
-    console.error(`No place found with slug "${targetSlug}" in data/places.json`);
+    console.error(`No place found with slug(s) "${targetSlugs.join(', ')}" in data/places.json`);
     process.exit(1);
   }
 
@@ -54,6 +55,11 @@ async function main() {
   await mkdir(outDir, { recursive: true });
 
   for (const place of targets) {
+    const outFile = path.join(outDir, `${place.slug}.json`);
+    if (!targetSlugs.length && existsSync(outFile)) {
+      console.log(`Skipping ${place.name} (data/place-reviews/${place.slug}.json already exists)`);
+      continue;
+    }
     console.log(`Fetching reviews for ${place.name}...`);
     try {
       const reviews = await fetchReviews(place.search_query);
@@ -65,7 +71,6 @@ async function main() {
         review_count: reviews.length,
         reviews,
       };
-      const outFile = path.join(outDir, `${place.slug}.json`);
       await writeFile(outFile, JSON.stringify(out, null, 2) + '\n', 'utf-8');
       console.log(`  -> ${reviews.length} reviews saved to data/place-reviews/${place.slug}.json`);
     } catch (err) {

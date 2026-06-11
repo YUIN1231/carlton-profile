@@ -1,0 +1,29 @@
+{
+  "slug": "carlton-supermarket",
+  "name": "Carlton Supermarket",
+  "generated_at": "2026-06-11T05:21:47.484Z",
+  "review_count": 10,
+  "interview": {
+    "who_goes_there": "高密度住宅地に囲まれた地域の住民。週間ショップで何かを忘れた人や急な必要物資を求める人。Uber Eats 利用者を含む。",
+    "atmosphere": "清潔で整理整頓された店舗。マネージャーが厳格だが効率的に店舗を運営している。スタッフはプロフェッショナルで気配りがあり、居心地の良い快適な雰囲気。",
+    "strengths": [
+      "清潔さと整理整頓",
+      "品揃えの豊富さと多様性（スナック、乳製品、生鮮食品、冷凍食品など）",
+      "スタッフの親切さ・対応の良さ",
+      "デラックス利便店としての合理的な価格設定",
+      "近場で必要なものが手に入る利便性"
+    ],
+    "weaknesses": [
+      "従来のスーパーマーケット比較では割高な価格（例：牛乳1L が$3.00 vs Woolworths $1.80）",
+      "Uber Eats などのオンラインオーダーでの誤配・欠品"
+    ],
+    "busy_times_or_waits": null,
+    "price_perception": "複雑：従来のスーパーマーケットと比較すると割高だが、デラックス利便店として見なすと手頃で合理的。多くのレビュアーは全体的に「手頃な価格」と肯定的に評価。",
+    "notable_quotes": [
+      "Think of it as a supermarket and you'll be disappointed, it's overpriced and under stocked for that. Think of it as a deluxe convenience shop and you'll be delighted, it's very reasonably priced and has a fantastic range for that.",
+      "Made an order via UBER eats for a bag of Worlds Best Cat Litter... I was not sold what I purchased. Shady business.",
+      "I can't praise Carlton Supermarket enough for their exceptional service!"
+    ],
+    "summary": "Carlton Supermarket は清潔で整理整頓されたデラックス利便店として高い評価を受けているが、従来のスーパーマーケットと比較すると割高である。Uber Eats などのオンラインオーダーでの品質保証に課題がある。"
+  }
+}

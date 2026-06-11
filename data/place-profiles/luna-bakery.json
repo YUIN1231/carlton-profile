@@ -1,0 +1,31 @@
+{
+  "slug": "luna-bakery",
+  "name": "Luna Bakery",
+  "generated_at": "2026-06-11T05:54:33.758Z",
+  "review_count": 19,
+  "interview": {
+    "who_goes_there": "定期的に訪れるローカルの常連客、学生や専門職層。自習やカジュアルに時間を過ごすために立ち寄る層も多い。朝の時間帯に訪れるカジュアルな顧客も見られる。",
+    "atmosphere": "明るく清潔で開放的なオープンスペース。柔らかく優しい雰囲気。日式の原木と淡い緑色調の装修で、照明とレイアウトが工夫されている。後厨が見学可能で、キッチン内の整理整頓も見られる。充電スポット完備。",
+    "strengths": [
+      "コーヒー品質：複数レビューで「consistently perfect」「gorgeous coffee」と繰り返し高評価",
+      "ペストリーの美味しさ：アーモンドクロワッサンが「to die for」と称賛。シナモンロール、ペア・デニッシュ、ペイン・スイスなどの個別商品が好評",
+      "スタッフの親切さと笑顔：「always so friendly」「friendly and welcoming」「cute and friendly」と複数レビューで言及",
+      "新鮮で工夫されたペストリー：イタリア技法とアジア風味を融合させたユニークなメニュー",
+      "清潔感と快適な空間設計"
+    ],
+    "weaknesses": [
+      "営業時間が15時30分までと早い（レビューで「太早い」との指摘あり）",
+      "座席数が限定的との指摘あり",
+      "コーヒー価格AUD$8に対し品質が見合わないという批判（1件の2★レビュー：「$8 has to be exceptional coffee. It was not.」）",
+      "ペストリーの仕上がりに一貫性の課題：エスカルゴペストリーの発酵不足による生地の食感、黒ゴマ最中デニッシュの不協和感など"
+    ],
+    "busy_times_or_waits": null,
+    "price_perception": "ペストリー＆コーヒー込みAUD$15程度の価格帯について大多数は満足度が高く、コスパへの不満は限定的。ただし1件のレビューでコーヒー単体のAUD$8価格に対し品質が見合わないと批判。",
+    "notable_quotes": [
+      "Luna Bakery in Carlton is one of my absolute favourite local spots. The coffee is consistently perfect every single time, and their pastries are always fresh and delicious.",
+      "My favorite bakery in Melbourne. Luna over Lune everyday.",
+      "Luna Bakery绝对是我在墨尔本最爱的cafe."
+    ],
+    "summary": "Luna Bakeryはメルボルンで人気のローカルベーカリー。イタリア技法とアジア風味を融合させたペストリーと安定したコーヒー品質、親切なスタッフが高評価を受けている一方で、営業時間の早さ（15時30分閉店）と座席数の限定が課題として複数レビューで指摘されている。"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "the-clyde-hotel",
+  "name": "The Clyde Hotel",
+  "generated_at": "2026-06-11T10:04:36.468Z",
+  "review_count": 39,
+  "interview": {
+    "who_goes_there": "学生、常連、観光客、家族連れ、職場・大学の団体利用者など多様な客層。メルボルン大学が近くにあることもあり、週末や仕事帰り、イベント開催での利用が多い。",
+    "atmosphere": "活発で友好的なカジュアルなパブ。金曜夜などは特に賑やかで楽しい雰囲気。屋内外にゲーム施設もありリラックスできる環境。騒音は混雑時、特に大人数利用時に増加。",
+    "strengths": [
+      "スタッフの親切さ・おもてなし（複数のレビューで繰り返し言及）",
+      "食事の質とコスパの良さ",
+      "カジュアルな雰囲気と居心地の良さ",
+      "大人数・イベント予約への対応と施設充実（PA システム等）"
+    ],
+    "weaknesses": [
+      "ビール品質の問題・ビールライン清掃の必要性（複数のレビューで指摘）",
+      "料理品質のばらつき",
+      "混雑時の騒音",
+      "施設メンテナンス（上階座席の湿気問題など）"
+    ],
+    "busy_times_or_waits": "金曜夜は特に混雑。大人数の場合は聞き取りが困難なほど騒がしくなることがある。一方で予約なしでも通常は席が見つかるほどの収容力があり、火曜夜など他の曜日でも対応可能。",
+    "price_perception": "一般的にコスパが良いと評価。フィッシュタコス$18、ギネス1ジャグ$32など個別の価格例あり。火曜日のパーマナイト($21.50)は割引価格。エリア比較でも適切な価格帯と評価されている。",
+    "notable_quotes": [
+      "Came for a pint of Guinness and discovered that they don't serve Guinness in a Guinness glass. Drinking Guinness out of a regular pint glass tasted amazing, I've always wondered why should I have to drink Guinness out of a silly Guinness glass, you should try it 10/10",
+      "Really friendly and caring staff went out their way to make us feel comfortable and welcome. Gave us some trinkets to take home with us.",
+      "They really need to clean their beer lines. Beers always taste off."
+    ],
+    "summary": "スタッフの親切さと活発な雰囲気で高く評価されるカジュアルなメルボルンのパブ。食事とドリンクのコスパは良好だが、ビールライン清掃などの施設メンテナンスが一部で課題。"
+  }
+}

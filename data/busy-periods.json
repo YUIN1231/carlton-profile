@@ -1,0 +1,1575 @@
+{
+  "vocabulary": {
+    "time_buckets": [
+      "late_night",
+      "morning",
+      "midday",
+      "afternoon",
+      "evening"
+    ],
+    "day_types": [
+      "weekday",
+      "weekend"
+    ]
+  },
+  "places": {
+    "7-eleven-2": {
+      "name": "7-Eleven",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "昼食時にサンドイッチの在庫が少ないという言及があるが、混雑や待ち時間についての明確な言及はない"
+    },
+    "7-eleven": {
+      "name": "7-Eleven",
+      "has_signal": true,
+      "time_buckets": [
+        "late_night"
+      ],
+      "day_types": [],
+      "source_excerpt": "深夜営業時間に顧客が店外で数分待つことがある。スタッフが上階にいるため対応が遅くなる傾向"
+    },
+    "al-dente-enoteca-restaurant": {
+      "name": "Al Dente Enoteca Restaurant",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "バレンタインデーに『スターターとメインの間に30分の待機時間があった』との報告。その他の時期の待ち時間に関する言及は無い"
+    },
+    "aligned-for-life-pilates-carlton": {
+      "name": "Aligned For Life Pilates Carlton",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "anytime-fitness-carlton": {
+      "name": "Anytime Fitness Carlton",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "arrow-cafe-carlton": {
+      "name": "Arrow Cafe Carlton",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "待ち時間は短いと言及されている。混雑についての不満なし。"
+    },
+    "asakusa-ya": {
+      "name": "Asakusa-ya",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "assembly-carlton": {
+      "name": "Assembly - Carlton",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "ピーク時に混雑することがあるが、サービス速度は早い傾向で大きな待ち時間の言及はない"
+    },
+    "atsu": {
+      "name": "Atsu",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "予約推奨。テーブルに約 1 時間の使用時間制限がある。この制限は食事到着後に伝達されることが多く、客の不快感を招いている。予約なしで来た客は、店が空いていてもテーブル待機を説明なく指示されることがある。食事の到着が遅いことがある。"
+    },
+    "attakai-japanese-cafe-carlton": {
+      "name": "Attakai - Japanese Cafe Carlton",
+      "has_signal": true,
+      "time_buckets": [
+        "morning",
+        "midday"
+      ],
+      "day_types": [],
+      "source_excerpt": "ブランチ時間帯が特に混雑。20分～1時間の待ち時間が報告されている。混雑時はサービス品質がばらつき、オーダー確認システムの課題（レシートのみで飲み物と客を対応させる手法）が指摘されている。テイクアウトを推奨する声もある。"
+    },
+    "baker-d-chirico": {
+      "name": "Baker D. Chirico",
+      "has_signal": true,
+      "time_buckets": [
+        "morning"
+      ],
+      "day_types": [],
+      "source_excerpt": "ランチ前に主要商品が売切れになるほど需要が高い。営業時間表示の不備で10分待たされた顧客の事例がある。"
+    },
+    "bakers-delight-carlton": {
+      "name": "Bakers Delight Carlton",
+      "has_signal": true,
+      "time_buckets": [
+        "morning"
+      ],
+      "day_types": [
+        "weekend"
+      ],
+      "source_excerpt": "土曜朝は品揃え不足のため「30分待ってから来てください」との案内あり。ただし詳細な混雑時間帯に関する記載は限定的"
+    },
+    "ballers-clubhouse-carlton": {
+      "name": "Ballers Clubhouse Carlton",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "ダーツなど特定のアクティビティは予約で満杯になることがある。待ち時間の管理にばらつきがある"
+    },
+    "bar-bellamy": {
+      "name": "Bar Bellamy",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "bar-galer": {
+      "name": "Bar Galer",
+      "has_signal": true,
+      "time_buckets": [
+        "evening",
+        "late_night"
+      ],
+      "day_types": [
+        "weekday",
+        "weekend"
+      ],
+      "source_excerpt": "待ち時間について「30分待つ」との言及あり。ライブミュージックは木曜～土曜夜間開催、19:30～22:00 が主な時間帯。"
+    },
+    "bar-olo": {
+      "name": "Bar Olo",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "混雑している場合が多く（bustling）、予約が必須。エントレーからメインまでの待ち時間が長くなることがあり、テーブル間隔が狭く団体客との距離が近い場合もある"
+    },
+    "barfly-cocktail-catering-bar-hire-melbourne": {
+      "name": "Barfly Cocktail Catering | Bar Hire Melbourne",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "beku-gelato-carlton": {
+      "name": "Bekù Gelato - Carlton",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "常に行列ができるほど混雑しているとの言及がある。具体的な待ち時間については記載されていない。"
+    },
+    "belle-property-carlton": {
+      "name": "Belle Property Carlton",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "belle-property-melbourne": {
+      "name": "Belle Property Melbourne",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "benty-flowers": {
+      "name": "Benty Flowers",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "big-momma-s": {
+      "name": "Big Momma's",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "非常に空いている：昼食時や土曜夜でも客がほぼいない状態。バーガーで20分以上待った事例あり。"
+    },
+    "bigmama": {
+      "name": "Bigmama",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "常に混雑している（「always being decently packed」）が、待ち時間に関する具体的な言及はレビューにない。"
+    },
+    "bistra": {
+      "name": "Bistra",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "bloom-republica": {
+      "name": "Bloom Republica",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "body-concert": {
+      "name": "Body Concert",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "bottega-tasca": {
+      "name": "Bottega Tasca",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "bottle-shop-by-press": {
+      "name": "Bottle Shop by Press",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "bottlemart-on-rathdowne": {
+      "name": "Bottlemart On Rathdowne",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "brunetti-classico-carlton": {
+      "name": "Brunetti Classico Carlton",
+      "has_signal": true,
+      "time_buckets": [
+        "morning",
+        "late_night"
+      ],
+      "day_types": [
+        "weekend"
+      ],
+      "source_excerpt": "土曜午前など混雑する時間帯に待ち時間とテーブル片付けの遅れに関する言及あり。深夜帯は友人との集まりの場として利用されている。"
+    },
+    "brunetti-classico-gelato-bar": {
+      "name": "Brunetti Classico Gelato Bar",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "「slowest gelato in the world」と表現されるほど調理・提供に時間がかかるという指摘。2025年12月17日17:50（非混雑時）に番号26で待たされた報告あり。"
+    },
+    "bunjilaka-aboriginal-cultural-centre-museums-victoria": {
+      "name": "Bunjilaka Aboriginal Cultural Centre (Museums Victoria)",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "bws-carlton": {
+      "name": "BWS Carlton",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "営業時間終了時刻付近で混雑し、スタッフが長く不在になることがある。配送遅延は複数事例報告（5時間40分待機、常時配送問題）。"
+    },
+    "bws-lygon-court": {
+      "name": "BWS Lygon Court",
+      "has_signal": true,
+      "time_buckets": [
+        "evening"
+      ],
+      "day_types": [],
+      "source_excerpt": "19時～20時半の時間帯に20分以上の待機が発生した事例あり。複数の顧客が待機後に立ち去っている"
+    },
+    "cafe-carlton": {
+      "name": "Cafe Carlton",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "営業時間中のラッシュ時は混雑。無料マッチャキャンペーン時は1時間待ちの報告あり。通常時も「提供が遅い」「待ち時間が長い」との複数言及"
+    },
+    "cafe-tre-sette": {
+      "name": "Cafe Tre Sette",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "cannoleria-carlton": {
+      "name": "Cannoleria | Carlton",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "夜間営業（8:25pm頃に営業）を確認。混雑時の対応が良い例が1件ある（スタッフが多忙でも丁寧に対応）が、待ち時間の具体的な言及なし。"
+    },
+    "capitano-carlton": {
+      "name": "Capitano Carlton",
+      "has_signal": true,
+      "time_buckets": [
+        "midday"
+      ],
+      "day_types": [
+        "weekend"
+      ],
+      "source_excerpt": "日曜日ランチで約70%席が埋まっていたという言及のみ。待ち時間についての明記はなし。"
+    },
+    "cardigan-street-park": {
+      "name": "Cardigan Street Park",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "carlton-baths": {
+      "name": "Carlton Baths",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "「relatively small gym so does get busy at peak times and you might need to wait a while for some machines」と明記。一方で「never feels overcrowded」との相反する評価もあり。ピーク時の混雑度については一貫性がない"
+    },
+    "carlton-gardens-playground": {
+      "name": "Carlton Gardens Playground",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "時々子供の誕生日パーティーが開催され、その時期は混雑する"
+    },
+    "carlton-gardens": {
+      "name": "Carlton Gardens",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "carlton-mini-market": {
+      "name": "Carlton Mini Market",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "carlton-set-hairdressing": {
+      "name": "Carlton Set Hairdressing",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "carlton-supermarket": {
+      "name": "Carlton Supermarket",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "carlton-wine-room": {
+      "name": "Carlton Wine Room",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "日曜日のメインコース到達に60分以上の待機時間報告。スタッフへの追加催促が必要だった例がある"
+    },
+    "carlton-yacht-club": {
+      "name": "Carlton Yacht Club",
+      "has_signal": true,
+      "time_buckets": [
+        "evening"
+      ],
+      "day_types": [
+        "weekday"
+      ],
+      "source_excerpt": "金曜夜は混雑している(「the place is always hastling and bustling」)。サービス速度に関しては「Service was a little slow, but quality takes time」という1件の報告のみ。"
+    },
+    "casa-del-gelato": {
+      "name": "Casa Del Gelato",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "channie-beauty": {
+      "name": "Channie Beauty",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "children-s-gallery-melbourne-museum": {
+      "name": "Children's Gallery (Melbourne Museum)",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [
+        "weekend"
+      ],
+      "source_excerpt": "混雑が常態的に報告されており、特に休日は著しく混雑。予約システムがあり、繁忙日は予約が必要な場合がある。ウォークインは混雑時には難しい。"
+    },
+    "club-24": {
+      "name": "Club 24",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "club-cardi": {
+      "name": "Club Cardi",
+      "has_signal": true,
+      "time_buckets": [
+        "morning",
+        "midday",
+        "afternoon",
+        "evening"
+      ],
+      "day_types": [],
+      "source_excerpt": "11時以降は行列ができることがある。夜によっては比較的静かなこともある。"
+    },
+    "cm-organics-salon": {
+      "name": "CM Organics Salon",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "coffee-on-drummond": {
+      "name": "Coffee On Drummond",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "coffee-place-189": {
+      "name": "Coffee Place 189",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "coffeeing-korean-eatery-cafe": {
+      "name": "Coffeeing 잉커피 | Korean Eatery & Cafe",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "テイクアウェイで「時間がかかったが価値がある」との言及あり。ウーバーイーツは「最も遅い」と表現されている。夜7〜8時は「2〜3グループで混雑していない」との記載。営業時間間近では静かとの報告。"
+    },
+    "colour-club": {
+      "name": "Colour Club",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "イベント時に非常に多くの人で混雑し、来場者が圧倒される状況がある。特定の待ち時間についての言及はなし。"
+    },
+    "commercial-real-estate-co": {
+      "name": "Commercial Real Estate Co",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "copperwood": {
+      "name": "Copperwood",
+      "has_signal": true,
+      "time_buckets": [
+        "evening"
+      ],
+      "day_types": [
+        "weekend"
+      ],
+      "source_excerpt": "土曜夜は混雑しスタッフが急ぎ気味になるが、時間が経つと落ち着くとの声がある。隣のJohnny Vince and Sam'sと比較して待ち時間がほぼないと評する常連もいる。"
+    },
+    "cordelia": {
+      "name": "Cordelia",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [
+        "weekend"
+      ],
+      "source_excerpt": "週末は混雑し、ウォークイン利用には対応しているが待つ可能性あり。待ち時間の報告が複数あり、特に2.5時間のメイン到着待ち、40分以上のミルクパン待ちなど長時間の報告がある。"
+    },
+    "craig-patterson-real-estate": {
+      "name": "Craig Patterson Real Estate",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "ct-mart-convenience-store": {
+      "name": "CT MART Convenience Store",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "ct-mart": {
+      "name": "CT Mart",
+      "has_signal": true,
+      "time_buckets": [
+        "late_night"
+      ],
+      "day_types": [],
+      "source_excerpt": "夜間（21:30頃）はスタッフが電話対応で忙しく、会計時にも顧客対応が後回しになる傾向。"
+    },
+    "cyrus-artlounge": {
+      "name": "Cyrus Artlounge",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "少なくとも1件、注文から提供まで30分以上待たされたケースが報告されており、その際スタッフ不足が原因として明記されている。その他の具体的な待ち時間言及はなし。"
+    },
+    "d-o-c-osteria-carlton": {
+      "name": "D.O.C Osteria, Carlton",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [
+        "weekend"
+      ],
+      "source_excerpt": "週末の晴れた日は混雑。小ぶりな店舗のため予約が必須"
+    },
+    "da-guido-la-pasta": {
+      "name": "Da Guido La Pasta",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "dandelion-at105": {
+      "name": "Dandelion.at105",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "demartes-pharmacy": {
+      "name": "Demartes Pharmacy",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "待合スペースが限定的で、プライバシーの懸念あり。閉店ぎりぎりでも対応可能との記述あり"
+    },
+    "di-stasio-pizzeria": {
+      "name": "Di Stasio Pizzeria",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "誕生日などの予約イベントで料理提供に1時間以上かかったという深刻な報告がある一方、通常時は「プロフェッショナルな手際の良さで急かされずに楽しめた」という好意的な声もある。"
+    },
+    "dingle-partners-carlton": {
+      "name": "Dingle Partners - Carlton",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "dispensary-on-lygon": {
+      "name": "Dispensary on Lygon",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "don-tojo": {
+      "name": "Don Tojo",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "待ち時間に関する明確な不満は記載されていない。数分以内で提供される、支払い終了時には既に出来上がっているという迅速さが複数回言及されている。"
+    },
+    "donnini-s": {
+      "name": "Donnini's",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "注文までに遅延があったという言及あり。混雑による遅さか人員配置の問題かは特定できない"
+    },
+    "dumpling-chinese-cuisine": {
+      "name": "Dumpling & Chinese Cuisine",
+      "has_signal": true,
+      "time_buckets": [
+        "evening"
+      ],
+      "day_types": [
+        "weekday"
+      ],
+      "source_excerpt": "金曜日19時頃は混雑している"
+    },
+    "duncan-s": {
+      "name": "Duncan's",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "east-imperial": {
+      "name": "East Imperial",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "火曜日は営業が低調で雰囲気が『a little dour』との報告。混雑時間帯や待ち時間についての具体的な言及はない"
+    },
+    "eshel-salon": {
+      "name": "ESHEL SALON",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "ezra-hair-salon-korean-hair-salon": {
+      "name": "Ezra Hair Salon - Korean Hair Salon",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "ezymart-599-swanston": {
+      "name": "Ezymart 599 Swanston",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "feliz-bakery-cafe": {
+      "name": "Feliz Bakery & Cafe",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "fernwood-fitness": {
+      "name": "Fernwood Fitness",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "人気クラスは「満員」になることが言及されているが、具体的な混雑時間帯や待ち時間については記載されていない。"
+    },
+    "flovie-cafe": {
+      "name": "FLOVIE CAFE",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "flowers-of-the-flock-florist-swanston-st": {
+      "name": "Flowers Of The Flock Florist/花店/Swanston st",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "forest-secrets-melbourne-museum": {
+      "name": "Forest Secrets (Melbourne Museum)",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "fu-lu-chinese-cafe-take-away": {
+      "name": "Fu Lu Chinese Cafe & Take Away",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "「調理に20分以上待った」という言及あり。午後に「本当に静か」な時間帯があるとの言及。"
+    },
+    "gandel-gondwana-garden-melbourne-museum": {
+      "name": "Gandel Gondwana Garden (Melbourne Museum)",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "gelatissimo-lygon-st": {
+      "name": "Gelatissimo Lygon St",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "常に混雑している場所であると言及されている。具体的な待ち時間については記載なし。"
+    },
+    "gertrude-grocer-carlton": {
+      "name": "Gertrude Grocer Carlton",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "glo-gelato": {
+      "name": "GLO GELATO",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "glo-pasticceria": {
+      "name": "GLO PASTICCERIA",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "gobi-desert": {
+      "name": "gobi desert",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "good-measure": {
+      "name": "Good Measure",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "ほぼ常に混雑している状態が複数レビューで言及され、「queues at most times」「Be prepared for queues」と明記されている。混雑によって待ち時間が発生することは一般的な前提として扱われている。"
+    },
+    "green-man-s-arms-bar-and-restaurant": {
+      "name": "Green Man's Arms Bar and Restaurant",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "混雑時を避けることが勧められている。予約制度がある。通常はサービスが速い。"
+    },
+    "green-monday-studios": {
+      "name": "Green Monday Studios",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "hair-enhance-carlton": {
+      "name": "Hair Enhance Carlton",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "ダブルブッキングにより30分待機した事例がある。通常は待機時間に関する言及は限定的。"
+    },
+    "hakata-gensuke-carlton-tonkotsu-ramen": {
+      "name": "Hakata Gensuke Carlton Tonkotsu Ramen",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "「40 minutes wait」の報告がある一方で「food is served fast」という肯定的評価もあり、時間帯による差がある可能性。"
+    },
+    "hao-shi-guang": {
+      "name": "Hǎo shí guāng",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "ピーク時には冷房が効きすぎるほどの客足があることが示唆されているが、待ち時間についての具体的な言及はない。"
+    },
+    "harcourts-rpg": {
+      "name": "Harcourts RPG",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "health-hub-pharmacies-carlton": {
+      "name": "Health Hub Pharmacies Carlton",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "heartattack-and-vine": {
+      "name": "Heartattack and Vine",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "待ち時間なしと報告する客もいるが、日曜昼間は「ほぼ空席」との指摘がある（新オーナー下で客足が減少したと推測される）。一方で「待ち時間は7ドルのポーション価値に見合わない」との不満もある"
+    },
+    "heebi": {
+      "name": "HEEBI",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "her-cafe": {
+      "name": "Her Cafe",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "hidden-forest": {
+      "name": "Hidden Forest",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "honey-mi-city": {
+      "name": "Honey Mi (City)",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "il-gambero": {
+      "name": "Il Gambero",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "混雑時でなくてもパスタ・リゾットの提供に1時間近くかかったという報告があり、スタッフ不足(2人体制)が要因として挙げられている。"
+    },
+    "johnny-vince-and-sams": {
+      "name": "Johnny, Vince And Sam's",
+      "has_signal": true,
+      "time_buckets": [
+        "evening"
+      ],
+      "day_types": [
+        "weekday"
+      ],
+      "source_excerpt": "平日夜8時台でもかなり混雑しており、席が空くまでバーで待つケースが報告されている。"
+    },
+    "king-and-godfree": {
+      "name": "King & Godfree",
+      "has_signal": true,
+      "time_buckets": [
+        "late_night"
+      ],
+      "day_types": [
+        "weekend"
+      ],
+      "source_excerpt": "土曜21時近くでも料理・サービスが受けられる点は評価される一方、混雑していない時間帯でもドリンクや料理の提供に時間がかかるという報告が多い。"
+    },
+    "mercury-restaurant": {
+      "name": "Market Cafe / Station Cafe / Mercury Restaurant",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "予約客でも長時間着席できない、注文品が来ない、会計に長時間かかるなど、スタッフ不足を背景にした待ち時間の問題が複数報告されている。"
+    },
+    "panda-hot-pot": {
+      "name": "Panda Hot Pot",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "誕生日利用などの口コミから「予約を忘れずに」という推奨があり、人気時間帯は予約が必要になる場合がある。"
+    },
+    "somachi-yoga": {
+      "name": "SomaChi Yoga",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "sparks-melbourne": {
+      "name": "Sparks Melbourne",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "standing-room-coffee-carlton": {
+      "name": "Standing Room Coffee - Carlton",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "フォトシュート中など特定イベント時には混雑し、スタッフが購入後の顧客体験に十分な注意を払えない場合がある。通常時はサービスが「speedy」と評価されている。待ち時間についての具体的な言及なし。"
+    },
+    "humble-rays-carlton": {
+      "name": "Humble Rays Carlton",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [
+        "weekend"
+      ],
+      "source_excerpt": "ホリデーや土曜日は非常に混雑する。席に案内されるまで15～20分の待ち時間が発生することがある。"
+    },
+    "icake": {
+      "name": "iCake",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "iga-local-grocer-lygon-st-plus-liquor": {
+      "name": "IGA Local Grocer Lygon St Plus Liquor",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "impacta-commercial-advocates": {
+      "name": "Impacta Commercial Advocates",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "international-equities-carlton": {
+      "name": "International Equities Carlton",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "1件のネガティブレビューで、スケジュール済みプロパティ検査の時間に25-30人がロビーで待たされたという報告あり"
+    },
+    "jang-gun-carlton": {
+      "name": "Jang Gun Carlton",
+      "has_signal": true,
+      "time_buckets": [
+        "evening"
+      ],
+      "day_types": [],
+      "source_excerpt": "18時は比較的空いているが、19時には約80％満席に。注文から提供まで1時間以上待つケース複数、食事の到着が一品ずつになることもある"
+    },
+    "jimmy-watson-s": {
+      "name": "Jimmy Watson's",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "土曜夜間に客が少ないという記述がある。待ち時間についての言及はない。"
+    },
+    "johnny-s-green-room": {
+      "name": "Johnny’s Green Room",
+      "has_signal": true,
+      "time_buckets": [
+        "evening"
+      ],
+      "day_types": [
+        "weekend"
+      ],
+      "source_excerpt": "日曜19:45の予約で最低45分以上の待ち時間発生。食事とドリンクの提供に遅延。スタッフ不足が週末の利用時に顕著。注文追跡が必要になるほどの対応遅延"
+    },
+    "joja-mart": {
+      "name": "Joja Mart",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "k-k": {
+      "name": "K&K便利仓",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "kabuki-hair-studio": {
+      "name": "Kabuki Hair Studio",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "kahaani": {
+      "name": "Kahaani",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "kantin-carlton-halal-food": {
+      "name": "Kantin - Carlton (HALAL Food)",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "karmart": {
+      "name": "Karmart",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "営業開始時間に遅延が発生する事例が報告されている（8時開始予定だが30分待っても開かない）。その他の混雑・待ち時間についての明確な言及はない"
+    },
+    "katamo-hair-salon": {
+      "name": "KATAMO HAIR SALON",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "待ち時間なしでの対応が可能なケースが複数あるが、混雑時には混雑している様子もうかがえる。いずれのケースも対応されている。"
+    },
+    "katsuduo": {
+      "name": "KatsuDuo",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "kazuki-s-restaurant": {
+      "name": "Kazuki's Restaurant",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "待ち時間についての言及なし。ただし「7 courses served during 3 hours session」と食事時間の長さが複数言及される"
+    },
+    "kelly-shiel": {
+      "name": "Kelly & Shiel",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "keppel-street-park": {
+      "name": "Keppel Street Park",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "kfc-carlton": {
+      "name": "KFC Carlton",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "利用者が「Stood in front of the counter for 20 minutes waiting for our food」と報告。特に「it wasn't even very busy」という指摘から、混雑度に関わらず待ち時間が発生する可能性がある"
+    },
+    "korean-celebrity-hair-salon-by-cho-a-in-melbourne": {
+      "name": "korean celebrity hair salon by CHO A, in melbourne",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "kumo-kitchen": {
+      "name": "Kumo Kitchen",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "la-cabra-mexican-carlton": {
+      "name": "La Cabra Mexican Carlton",
+      "has_signal": true,
+      "time_buckets": [
+        "afternoon",
+        "evening"
+      ],
+      "day_types": [],
+      "source_excerpt": "夜間（午後5時以降）に特に混雑。子ども連れでの来店の場合は、テーブルを待たずに利用できるよう昼間の早い時間帯の来店が推奨されている。"
+    },
+    "la-spaghettata-restaurant": {
+      "name": "La Spaghettata Restaurant",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "lagoon-dining": {
+      "name": "Lagoon Dining",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "忙しい夜間での効率的な運営が肯定的に言及される一方、セットメニューで初回コース到着まで1時間要した例がある。その後は料理の流れが改善"
+    },
+    "le-ciel-hair-salon": {
+      "name": "Le Ciel Hair Salon",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "lincoln-square-fitness": {
+      "name": "Lincoln Square Fitness",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "lincoln-square": {
+      "name": "Lincoln Square",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "little-lygon-bar": {
+      "name": "Little Lygon Bar",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "食事提供に30分以上の待ち時間が報告されている。サンドイッチのトースト加工は20分以上かかる場合がある。フライト乗車予定がある客は時間に余裕を持つ必要があるとの指摘。"
+    },
+    "local-nail-spa": {
+      "name": "Local Nail Spa",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "lord-lygon": {
+      "name": "Lord Lygon",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "lorenzo-lygon-hairdressers": {
+      "name": "Lorenzo Lygon Hairdressers",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "lukas-barber": {
+      "name": "Lukas Barber",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "luna-bakery": {
+      "name": "Luna Bakery",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "madam-frou-frou": {
+      "name": "Madam Frou Frou",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "Dawnが常に予約で埋まっているとの言及がある"
+    },
+    "madeleine-de-proust-patisserie": {
+      "name": "Madeleine de Proust Patisserie",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "market-lane-coffee-carlton": {
+      "name": "Market Lane Coffee - Carlton",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "待ち時間10分以上との言及あり。複数訪問で毎回注文忘れなどのサービス遅延の報告あり"
+    },
+    "melbourne-museum": {
+      "name": "Melbourne Museum",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "memo-plain": {
+      "name": "MEMO PLAIN",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "moksha-dining-bar": {
+      "name": "Moksha Dining & Bar",
+      "has_signal": true,
+      "time_buckets": [
+        "evening"
+      ],
+      "day_types": [],
+      "source_excerpt": "「busy evening」で対応できたとの報告がある一方、3★レビューでは予約時刻の7時間後の7時pm回転に追われ感を指摘。予約システムは機能しており、早着への対応に課題の可能性。"
+    },
+    "momo-sushi-2": {
+      "name": "Momo Sushi",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "momo-sushi": {
+      "name": "MoMo Sushi",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [
+        "weekday"
+      ],
+      "source_excerpt": "火曜日にポークボウル注文で20分の待ち時間が報告されている。"
+    },
+    "museo-italiano": {
+      "name": "Museo Italiano",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "musu-co": {
+      "name": "musu&co",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "nage-studio": {
+      "name": "Nage Studio",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "nene-chicken-carlton": {
+      "name": "Nene Chicken Carlton",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "Uber注文が多く、通常注文の処理が遅れる。テイクアウェイを優先するため、来店客は予想以上の待ち時間を覚悟する必要がある。ただし訪問タイミングによっては短い待ち時間で済む場合もある。"
+    },
+    "new-international-bookshop": {
+      "name": "New International Bookshop",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "nijuusan": {
+      "name": "NIJUUSAN",
+      "has_signal": true,
+      "time_buckets": [
+        "evening"
+      ],
+      "day_types": [],
+      "source_excerpt": "夜間営業時間終了前の注文による調理待機と時間切れに関する不満（8:20pm 注文で 8:47pm 提供、9pm 閉店）"
+    },
+    "one-plus-convenience": {
+      "name": "One plus convenience 壹家便利店",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "oporto-carlton": {
+      "name": "Oporto Carlton",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "全般的に混雑が少ない。テーブルが十分にあることが多い。「Always quiet」という言及あり。深夜1時の営業時も迅速に対応。"
+    },
+    "organika-hair-carlton": {
+      "name": "Organika Hair Carlton",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "アポイントメント時間が予定を超過することがある（over time）。複数スタッフが別の顧客対応で次の予約を待たせている状況の言及あり。ただし待ち時間についての直接的な言及は少ない。"
+    },
+    "paragon-real-estate": {
+      "name": "Paragon Real Estate",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "鍵の受け取り手続きの著しい遅延と最終通知、ハンドオーバーの繰り返し延期"
+    },
+    "personal-training-prime-40": {
+      "name": "Personal Training Prime 40",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "piazza-italia": {
+      "name": "Piazza Italia",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "予約推奨。事前電話で対応された場合は待機少ないが、予約なし到着では席の選択肢が限定的。小さい店であり混雑時は食事の提供に時間がかかる。"
+    },
+    "piccolo-mondo": {
+      "name": "Piccolo Mondo",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "1時間以上の待ち時間を経験した顧客が複数存在。待機中に十分な対応を受けられず、料理が来ないまま帰客した事例もある。"
+    },
+    "pickford-pharmacy": {
+      "name": "Pickford Pharmacy",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "到着から処方箋処理までが5分以内という迅速な対応。常にできるだけ早く対応しようとしている"
+    },
+    "pidapipo-carlton": {
+      "name": "Pidapipó Carlton",
+      "has_signal": true,
+      "time_buckets": [
+        "late_night"
+      ],
+      "day_types": [],
+      "source_excerpt": "常に混雑。閉店30分前（22時40分）でも長い行列ができ、列の進みが遅い（15分で2～3グループのみサービス）"
+    },
+    "pitch-real-estate": {
+      "name": "Pitch Real Estate",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "players-on-lygon": {
+      "name": "Players on Lygon",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "prince-alfred-carlton": {
+      "name": "Prince Alfred Carlton",
+      "has_signal": true,
+      "time_buckets": [
+        "evening",
+        "late_night"
+      ],
+      "day_types": [],
+      "source_excerpt": "混雑した夜間は会話が難しくなる可能性がある。スポーツイベント（F1グランプリなど）の放映時は混雑する傾向"
+    },
+    "queensberry-hotel": {
+      "name": "Queensberry Hotel",
+      "has_signal": true,
+      "time_buckets": [
+        "afternoon"
+      ],
+      "day_types": [],
+      "source_excerpt": "夕方17:30頃の注文で50分以上の待機報告が1件あり"
+    },
+    "rathdowne-reeves-cafe": {
+      "name": "Rathdowne & Reeves Cafe",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "raw-element": {
+      "name": "Raw Element",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "「squeezed me in at the last minute」という予約対応の言及があるのみ。待ち時間に関する記載なし。"
+    },
+    "readings-carlton": {
+      "name": "Readings Carlton",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "readings-kids-carlton": {
+      "name": "Readings Kids (Carlton)",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "reeves-street-park": {
+      "name": "Reeves Street Park",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "rented-property-management": {
+      "name": "Rented Property Management",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "road-to-zero-experience-melbourne-museum": {
+      "name": "Road to Zero experience (Melbourne Museum)",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "schneier-pharmacy": {
+      "name": "Schneier Pharmacy",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "scopri-italian-food-and-wine": {
+      "name": "Scopri Italian Food and Wine",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [
+        "weekday"
+      ],
+      "source_excerpt": "予約は「絶対必須」。金曜日は混雑。小さな店舗のため高需要で、約90分後にテーブルが必要になることを想定すべき。"
+    },
+    "secret-agent-property-advisory-research": {
+      "name": "Secret Agent Property Advisory & Research",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "seoul-pocha-korean-eatery-pub": {
+      "name": "Seoul Pocha - Korean Eatery & Pub",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "混雑している状況は言及されるが、待ち時間の長さについての具体的な苦情はない。むしろ注文から提供までが速いという好評コメントあり。"
+    },
+    "seven-seeds-coffee-roasters": {
+      "name": "Seven Seeds Coffee Roasters",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "複数レビューで「いつも混雑している」と言及されているが、待ち時間についての具体的な言及はない。スタッフの効率性により混雑への対応は良好とされている。ただし1レビューでは「混雑していない」と観察されている。"
+    },
+    "shimbashi-soba-sake-bar-carlton-north": {
+      "name": "Shimbashi Soba & Sake Bar - Carlton North",
+      "has_signal": true,
+      "time_buckets": [
+        "evening"
+      ],
+      "day_types": [
+        "weekend"
+      ],
+      "source_excerpt": "土曜夜に混雑時があり、その際もサービスは好評。一方で、注文後1時間以上待っても到着しない事例も報告されており、混雑度による対応品質のばらつきがある可能性"
+    },
+    "shinbashi-yakiniku": {
+      "name": "Shinbashi Yakiniku",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [
+        "weekday"
+      ],
+      "source_excerpt": "月〜水のAYCEメニューについては事前予約を勧められている。その他の時間帯の混雑状況についての言及は限定的。"
+    },
+    "shukufuku-japanese-bento": {
+      "name": "Shukufuku Japanese Bento",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "待ち時間にばらつきがある。グループ5人の場合は「割と早く」来たが、別のグループは40分近く待機し、2度催促が必要だった"
+    },
+    "snackmonster-bar": {
+      "name": "SnackMonster Bar",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "station-street-park": {
+      "name": "Station Street Park",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "steve-schem-pharmacy": {
+      "name": "Steve’sChem pharmacy",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "super-norma": {
+      "name": "Super Norma",
+      "has_signal": true,
+      "time_buckets": [
+        "evening"
+      ],
+      "day_types": [
+        "weekday"
+      ],
+      "source_excerpt": "混雑時は非常に騒がしく、静かな食事を望む場合は早めの時間帯を推奨するレビューあり。金曜夜は特に人が行き来し『ヴァイブ』がある状態。待ち時間についての明確な言及はない。"
+    },
+    "susan-beauty-clinic": {
+      "name": "Susan Beauty Clinic",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "sushi-ten": {
+      "name": "Sushi Ten",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "注文後50分以上の待機や著しい待ち時間が複数報告されている。一方、提供時間が長くても『worth it』と評価する顧客も存在。営業時間（夕方5時以降）での対応が限定的な可能性"
+    },
+    "tamagold-property-solutions": {
+      "name": "Tamagold Property Solutions",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "the-clyde-hotel": {
+      "name": "The Clyde Hotel",
+      "has_signal": true,
+      "time_buckets": [
+        "evening",
+        "late_night"
+      ],
+      "day_types": [
+        "weekday"
+      ],
+      "source_excerpt": "金曜夜は特に混雑。大人数の場合は聞き取りが困難なほど騒がしくなることがある。一方で予約なしでも通常は席が見つかるほどの収容力があり、火曜夜など他の曜日でも対応可能。"
+    },
+    "the-curtin-john-curtin-hotel": {
+      "name": "THE CURTIN (John Curtin hotel)",
+      "has_signal": true,
+      "time_buckets": [
+        "midday"
+      ],
+      "day_types": [],
+      "source_excerpt": "昼食時間帯は混雑して座席が満杯になることもある（最近人気上昇）。日曜午後や平日午後は比較的静か。"
+    },
+    "the-french-lettuce": {
+      "name": "The French Lettuce",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "早朝に常連客による忠実な取引がある。待ち時間について直接的な言及は少ないが、スタッフが電話中で3分待たせたという事例がある"
+    },
+    "the-heart-of-carlton": {
+      "name": "The Heart of Carlton",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "列ができることがあり、スタッフは非常に忙しく動いているが、列の進みは速い。"
+    },
+    "the-lincoln": {
+      "name": "The Lincoln",
+      "has_signal": true,
+      "time_buckets": [
+        "afternoon"
+      ],
+      "day_types": [
+        "weekend"
+      ],
+      "source_excerpt": "常に『super busy』で、予約が『really good idea』と複数のレビューで推奨されている。日曜午後（Sunday arvo）は『packed』の状態。"
+    },
+    "the-martini-lounge-nightclub": {
+      "name": "The Martini Lounge & Nightclub",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "the-motley-bauhaus": {
+      "name": "The Motley Bauhaus",
+      "has_signal": true,
+      "time_buckets": [
+        "morning"
+      ],
+      "day_types": [],
+      "source_excerpt": "営業終了間際（11時前）に来店した際、バーテンダーの前で5～10分待っても対応されなかったという報告がある。"
+    },
+    "the-village-seafood-steakhouse-bar": {
+      "name": "The Village Seafood & Steakhouse Bar",
+      "has_signal": true,
+      "time_buckets": [
+        "evening"
+      ],
+      "day_types": [
+        "weekday"
+      ],
+      "source_excerpt": "混雑時には厨房が忙しくなり、正しい注文が来るまで時間がかかることがある。金曜夜の予約時間帯は人気が高い。"
+    },
+    "tiamo": {
+      "name": "Tiamo",
+      "has_signal": true,
+      "time_buckets": [
+        "midday"
+      ],
+      "day_types": [],
+      "source_excerpt": "「quite busy」「popular restaurant」との言及が複数。特に public holiday や lunch time に混雑する傾向。事前予約を推奨する声がある。朝 10:45 では開店前（営業開始は 12:00）"
+    },
+    "timber-greens-carlton": {
+      "name": "Timber + Greens - Carlton",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "topp-view-real-estate": {
+      "name": "Topp View Real Estate",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "torissong": {
+      "name": "Torissong",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "テーブル確保が困難「incredibly lucky to walk in and manage to get a table」。ただし注文後の調理・提供は「Quick, little to no wait」と迅速。"
+    },
+    "universal-restaurant": {
+      "name": "Universal Restaurant",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "ピーク時に長い行列ができることが複数のレビューで言及されている。ただし『長い行列でも来る価値がある』と判断する客が大半"
+    },
+    "university-cafe": {
+      "name": "University Cafe",
+      "has_signal": true,
+      "time_buckets": [
+        "midday",
+        "afternoon",
+        "evening"
+      ],
+      "day_types": [],
+      "source_excerpt": "忙しい日中・夜間は事前予約が必要。混雑時でも雰囲気が良好という肯定的な描写がある。"
+    },
+    "urban-antidote-wedding-event-florist": {
+      "name": "Urban Antidote Wedding & Event Florist",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "villa-pilates-carlton": {
+      "name": "Villa Pilates Carlton",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "vintage-cellars-carlton": {
+      "name": "Vintage Cellars Carlton",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "waves-hair-studio": {
+      "name": "WAVES HAIR STUDIO",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "whitefox-real-estate-carlton": {
+      "name": "WHITEFOX Real Estate - Carlton",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "woodfrog-bakery-carlton": {
+      "name": "Woodfrog Bakery Carlton",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "woolworths-carlton": {
+      "name": "Woolworths Carlton",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "有人レジでの待ち時間が発生し、列を作ることがある。具体的な時間帯については記載なし"
+    },
+    "yoga-bhuja": {
+      "name": "YOGA Bhuja",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "yoga-with-ml": {
+      "name": "Yoga with ML",
+      "has_signal": false,
+      "time_buckets": [],
+      "day_types": []
+    },
+    "yours-mine": {
+      "name": "Yours&Mine",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "過密状態が発生している"
+    },
+    "zap-fitness-24-7-carlton": {
+      "name": "Zap Fitness 24/7 Carlton",
+      "has_signal": true,
+      "time_buckets": [
+        "afternoon",
+        "evening",
+        "late_night"
+      ],
+      "day_types": [],
+      "source_excerpt": "ピーク時間帯（16:00～22:00、特に夜間）は常に満員で、機材・スペースが全く空いていない状態。朝方は混雑なし。顧客サービスへのアクセス困難（30分待ってスタッフ出現なし）。リアルタイム混雑表示機能の要望あり。"
+    },
+    "zowie-evans-hairdressing": {
+      "name": "Zowie Evans Hairdressing",
+      "has_signal": true,
+      "time_buckets": [],
+      "day_types": [],
+      "source_excerpt": "数ヶ月先まで予約が埋まる可能性があり、事前予約が必須。レビューでは『品質重視・数よりも質』というスタンスとして言及されている。"
+    }
+  },
+  "generated_at": "2026-06-11T11:03:50.185Z"
+}

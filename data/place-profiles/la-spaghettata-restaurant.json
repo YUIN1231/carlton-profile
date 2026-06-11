@@ -1,0 +1,31 @@
+{
+  "slug": "la-spaghettata-restaurant",
+  "name": "La Spaghettata Restaurant",
+  "generated_at": "2026-06-11T05:51:25.263Z",
+  "review_count": 40,
+  "interview": {
+    "who_goes_there": "20年以上の常連客から新規客まで、家族連れ、デートカップル、友人グループなど多様な客層。年齢層は広い",
+    "atmosphere": "イタリアンで家族的(familial)、コージーで美的(cosy, aesthetic)、音楽が流れており、リノベーション済みで現代的",
+    "strengths": [
+      "パスタの美味しさ・本物のシチリア料理",
+      "スタッフの親切さとサービスの質（繰り返し言及）",
+      "雰囲気・アンビエンス",
+      "ポーション・食事のボリュームが多い",
+      "食材の新鮮さと味の深さ"
+    ],
+    "weaknesses": [
+      "品質のばらつき（乾いたピザ、焼きすぎた食材、前客の食べ残しの提供報告）",
+      "過去（5年前）と比較して品質が低下している可能性",
+      "価格が高い（$29のパスタで満足度が低い報告）",
+      "スタッフの不適切な行動（客の皿から食べる、顧客要望への非協力的対応）"
+    ],
+    "busy_times_or_waits": null,
+    "price_perception": "高価格帯として認識されている。長期常連は「good value」と評価するが、価格に見合わないと感じる客も複数あり、意見が分かれている",
+    "notable_quotes": [
+      "Remains our go to after 20 years of visiting. Honest good value.",
+      "Little old man on his way out serving someone's food ate a chip from the customers plate!",
+      "The food was actually so good like honestly I wish I could eat this food for the rest of my life."
+    ],
+    "summary": "本物のシチリア料理とサービス、雰囲気で高く評価される長期常連が多い一方で、品質のばらつき、高価格、スタッフ対応の問題により負の経験も報告されている。20年以上の営業継続を支える強いコアファンと、一度限りの不満客に二極化している。"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "ct-mart",
+  "name": "CT Mart",
+  "generated_at": "2026-06-11T05:28:06.171Z",
+  "review_count": 10,
+  "interview": {
+    "who_goes_there": "近所の住民の常連、ホテル・アパート宿泊者を含む観光客、Melbourne訪問者。24時間営業のため夜間利用者も多い。",
+    "atmosphere": "スタッフの対応にばらつきが大きく、親切で社交的なスタッフがいる一方で、客に対して不親切・不敬意な態度を示すスタッフもいる。夜間はスタッフが忙しく、電話対応に注力している傾向。",
+    "strengths": [
+      "24時間営業で営業時間が長い",
+      "品揃えが充実している（『a bit of everything』『everything that you could possibly need』と複数言及）",
+      "場所が良い（strategic location）",
+      "全体的に価格が安い・リーズナブル",
+      "オーナーが親切で良い人という評判"
+    ],
+    "weaknesses": [
+      "スタッフの接客態度が悪い（『rude』『filthy stairs』『very bad behaviour』と複数言及）",
+      "スタッフが顧客対応の知識や技能に欠ける（Sendle手続きを知らないなど）",
+      "差別的行為や客を馬鹿にする行動がある",
+      "品質管理が不十分（『stale products』『off milk』『expiry dates』が近い商品の販売）",
+      "一部商品は過度に高い価格設定"
+    ],
+    "busy_times_or_waits": "夜間（21:30頃）はスタッフが電話対応で忙しく、会計時にも顧客対応が後回しになる傾向。",
+    "price_perception": "基本的には『cheap』『reasonable prices』と安さが評価されているが、『overpriced rip-off』『could have got for 15 dollars at Coles』と割高感を指摘するレビューもあり、商品によって価格設定にばらつきがある可能性。",
+    "notable_quotes": [
+      "Cheap masks among other apartment/hotel over night necessities that are needed. The other ones will break your bank, just go here 😆",
+      "they were talking in their own language (Indian) and when I was leaving the store they were laughing loudly and making fun of me.",
+      "Definitely a must stop when in Melbourne. It really has everything that you could possibly need, and if you get a chance to chat to the owner, he really is a nice guy."
+    ],
+    "summary": "24時間営業で場所が良く、品揃えが充実した便利な駅前コンビニだが、スタッフの接客態度と品質管理が大きな課題。価格はリーズナブルだが、一部商品は高めの傾向。"
+  }
+}

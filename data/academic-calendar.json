@@ -1,0 +1,37 @@
+{
+  "_source": "University of Melbourne official key dates (unimelb.edu.au/dates), retrieved via web search 2026-06-11",
+  "_note": "Carlton's foot traffic is heavily driven by the adjacent University of Melbourne (Parkville campus). This calendar is for overlaying teaching/break/exam periods onto pedestrian-traffic-history.json and churn-log.json. 2024 dates are not included (not found in available sources) - pedestrian history before 2024-07 will have no calendar overlay.",
+  "years": {
+    "2025": {
+      "semester_1": {
+        "teaching_start": "2025-03-03",
+        "teaching_end": "2025-06-01",
+        "confidence": "confirmed"
+      },
+      "semester_2": {
+        "teaching_start": "2025-07-28",
+        "teaching_end": "2025-10-26",
+        "confidence": "confirmed"
+      }
+    },
+    "2026": {
+      "semester_1": {
+        "teaching_start": "2026-03-02",
+        "teaching_end": "2026-05-31",
+        "mid_semester_break": { "start": "2026-04-03", "end": "2026-04-12" },
+        "exams": { "start": "2026-06-08", "end": "2026-06-26" },
+        "confidence": "confirmed"
+      },
+      "semester_2": {
+        "teaching_start": "2026-07-27",
+        "teaching_end": "2026-10-25",
+        "mid_semester_break": { "start": "2026-09-28", "end": "2026-10-04" },
+        "exams": { "start": "2026-11-02", "end": "2026-11-20" },
+        "confidence": "confirmed"
+      }
+    }
+  },
+  "long_breaks": [
+    { "label": "summer break 2025/26", "start": "2025-11-21", "end": "2026-03-01", "confidence": "approximate (between S2 2025 end and S1 2026 start)" }
+  ]
+}
