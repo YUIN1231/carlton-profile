@@ -132,6 +132,40 @@
   .loading { color: var(--muted); font-family: 'JetBrains Mono', monospace; font-size: 13px; }
 
   .section-intro { color: var(--muted); font-size: 14px; margin: -8px 0 16px; max-width: 60ch; }
+
+  .now-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+  }
+  .now-card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    padding: 16px;
+  }
+  .now-card .label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 8px;
+  }
+  .now-card .value {
+    font-size: 22px;
+    font-weight: 700;
+  }
+  .now-card .sub {
+    margin-top: 6px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .now-card.stale .value {
+    font-size: 16px;
+    font-weight: 400;
+    color: var(--muted);
+  }
   .place-card {
     border: 1px solid var(--line);
     border-radius: 3px;
@@ -152,6 +186,49 @@
     color: var(--muted);
     white-space: nowrap;
   }
+  .card-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+  }
+  .btn-mono {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    background: var(--panel);
+    color: var(--muted);
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    padding: 6px 10px;
+    cursor: pointer;
+  }
+  .btn-mono:hover, .btn-mono.active { color: var(--accent); border-color: var(--accent); }
+
+  .discord-embed-preview { margin-top: 12px; }
+  .discord-embed {
+    background: #2b2d31;
+    border-left: 4px solid var(--accent);
+    border-radius: 4px;
+    padding: 12px 16px;
+    font-family: 'gg sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    color: #dbdee1;
+    font-size: 14px;
+  }
+  .discord-embed .embed-title { font-weight: 700; color: #f2f3f5; margin-bottom: 6px; }
+  .discord-embed .embed-desc { margin-bottom: 10px; white-space: pre-wrap; }
+  .discord-embed .embed-fields {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 8px 16px;
+    margin-bottom: 8px;
+  }
+  .discord-embed .embed-field.full { grid-column: 1 / -1; }
+  .discord-embed .embed-field-name { font-weight: 700; font-size: 12px; color: #f2f3f5; margin-bottom: 2px; }
+  .discord-embed .embed-field-value { font-size: 13px; white-space: pre-wrap; }
+  .discord-embed .embed-footer { font-size: 12px; color: #949ba4; margin-top: 10px; }
+  .discord-embed-preview .btn-mono { margin-top: 8px; }
   .place-card .summary { margin: 8px 0 12px; }
   .place-card .who, .place-card .atmosphere { color: var(--muted); font-size: 14px; margin: 4px 0; }
   .place-card .who strong, .place-card .atmosphere strong { color: var(--text); }
@@ -301,6 +378,12 @@
 </header>
 <main>
   <section>
+    <h2>Carlton Now</h2>
+    <p class="section-intro" id="now-intro">Loading…</p>
+    <div id="now-grid" class="now-grid loading">Loading…</div>
+  </section>
+
+  <section>
     <h2>Carlton Live Map</h2>
     <p class="section-intro">Every place in Carlton we've identified from Google Maps, plotted by location. Highlighted markers have a review-based "interview" profile already; muted markers are still pending. Click a marker for details.</p>
     <div class="map-filters" id="map-filters"></div>
@@ -372,6 +455,78 @@ function buildTagsHtml(insight, sceneTagMeta) {
   return all.length ? `<div class="place-tags">${all.join('')}</div>` : '';
 }
 
+const CATEGORY_EMOJI = {
+  'Food & Drink': '🍽️',
+  'Shopping': '🛍️',
+  'Health & Beauty': '💆',
+  'Culture & Recreation': '🎨',
+  'Real Estate': '🏠',
+  'Other': '📍',
+};
+
+function bulletList(items, max = 3) {
+  const list = (items ?? []).slice(0, max);
+  return list.length ? list.map((s) => `• ${escapeHtml(s)}`).join('\n') : '—';
+}
+
+function buildDiscordEmbed(place, profile, insight, sceneTagMeta, signal) {
+  const iv = profile.interview;
+  const group = categoryGroup(place.category);
+  const emoji = CATEGORY_EMOJI[group] ?? CATEGORY_EMOJI.Other;
+
+  let tagLine = null;
+  if (insight) {
+    const sceneBadges = (insight.tags ?? []).map((key) => {
+      const meta = sceneTagMeta[key];
+      return meta ? `${meta.emoji} ${meta.label}` : null;
+    });
+    const itemBadges = (insight.signature_items ?? []).map((item) => `★ ${item}`);
+    const all = [...sceneBadges, ...itemBadges].filter(Boolean);
+    if (all.length) tagLine = all.join('  ');
+  }
+
+  const avgRating = signal?.overall_avg_rating;
+  const reviewCount = signal?.review_count ?? place.review_count;
+
+  return {
+    title: `${emoji} ${place.name}`,
+    description: iv.summary ?? '',
+    color: 0xe0743c,
+    fields: [
+      ...(tagLine ? [{ name: 'タグ', value: tagLine }] : []),
+      { name: '客層', value: iv.who_goes_there ?? '—' },
+      { name: '雰囲気', value: iv.atmosphere ?? '—' },
+      { name: '👍 強み', value: bulletList(iv.strengths), inline: true },
+      { name: '👎 弱み', value: bulletList(iv.weaknesses), inline: true },
+      ...(iv.busy_times_or_waits ? [{ name: '混雑・待ち時間', value: iv.busy_times_or_waits }] : []),
+      ...(iv.price_perception ? [{ name: '価格感', value: iv.price_perception }] : []),
+      ...(iv.notable_quotes?.[0] ? [{ name: '💬 印象的なレビュー', value: `"${iv.notable_quotes[0]}"` }] : []),
+    ],
+    footer: {
+      text: avgRating != null
+        ? `⭐ ${avgRating.toFixed(2)} (${reviewCount}件のレビューより) · Carlton Profile Project`
+        : 'Carlton Profile Project',
+    },
+  };
+}
+
+function renderDiscordEmbed(embed) {
+  const fieldsHtml = embed.fields.map((f) => `
+    <div class="embed-field${f.inline ? '' : ' full'}">
+      <div class="embed-field-name">${escapeHtml(f.name)}</div>
+      <div class="embed-field-value">${escapeHtml(f.value)}</div>
+    </div>
+  `).join('');
+  return `
+    <div class="discord-embed">
+      <div class="embed-title">${escapeHtml(embed.title)}</div>
+      ${embed.description ? `<div class="embed-desc">${escapeHtml(embed.description)}</div>` : ''}
+      <div class="embed-fields">${fieldsHtml}</div>
+      ${embed.footer ? `<div class="embed-footer">${escapeHtml(embed.footer.text)}</div>` : ''}
+    </div>
+  `;
+}
+
 function categoryGroup(category) {
   const c = (category ?? '').toLowerCase();
   if (/restaurant|cafe|coffee|bakery|bar|pub|pastry|cake|dessert|ice cream|food/.test(c)) return 'Food & Drink';
@@ -397,6 +552,58 @@ function barChart(container, rows, { labelKey, valueKey, formatValue = (v) => v.
     container.appendChild(div);
   }
 }
+
+(async () => {
+  try {
+    const state = await getJSON('../data/carlton-state.json');
+    const { melbourne_local_time: mlt, pedestrian_estimate: ped, academic_calendar: cal, weather, park_activity: park } = state;
+
+    document.getElementById('now-intro').textContent =
+      `As of ${mlt.dateStr} (${mlt.weekday}), ${String(mlt.hour).padStart(2, '0')}:00 Melbourne time. Pedestrian estimate and academic calendar are computed fresh each day; weather and park-activity sensors show their most recent available reading (often days or months old — see "observed").`;
+
+    const ACADEMIC_LABELS = {
+      exam_period: 'Exam period',
+      teaching_period: 'Teaching period',
+      mid_semester_break: 'Mid-semester break',
+      long_break: cal.label ?? 'Long break',
+      unknown: 'Unknown',
+    };
+
+    const parkRatio = park.historical_avg_for_this_hour.avg_visit > 0
+      ? `${park.relative_activity_vs_avg.toFixed(2)}x typical for this hour`
+      : 'no comparable baseline';
+
+    const cards = [
+      `<div class="now-card">
+        <div class="label">Lygon St foot traffic (est.)</div>
+        <div class="value">~${Math.round(ped.expected_pedestrians_this_hour).toLocaleString()} / hr</div>
+        <div class="sub">${ped.weekday}, ${String(ped.melbourne_hour).padStart(2, '0')}:00 · ~${Math.round(ped.expected_daily_total).toLocaleString()} expected today</div>
+      </div>`,
+      `<div class="now-card">
+        <div class="label">UoM academic calendar</div>
+        <div class="value">${ACADEMIC_LABELS[cal.status] ?? cal.status}</div>
+        <div class="sub">${cal.period ? `${cal.period.start} – ${cal.period.end}` : ''}${cal.semester ? ` · ${cal.semester.replace('_', ' ')}` : ''}</div>
+      </div>`,
+      `<div class="now-card stale">
+        <div class="label">Weather (last reading)</div>
+        <div class="value">${weather.air_temp_c}°C, ${weather.relative_humidity_pct}% humidity</div>
+        <div class="sub">Argyle Square sensor · observed ${weather.staleness_days} days ago</div>
+      </div>`,
+      `<div class="now-card stale">
+        <div class="label">Argyle Square park activity (last reading)</div>
+        <div class="value">${park.latest_reading.visit} visits, ${park.latest_reading.motion} motion</div>
+        <div class="sub">${parkRatio} · observed ${park.staleness_days} days ago</div>
+      </div>`,
+    ];
+
+    const nowGrid = document.getElementById('now-grid');
+    nowGrid.className = 'now-grid';
+    nowGrid.innerHTML = cards.join('');
+  } catch (e) {
+    document.getElementById('now-grid').textContent = `Failed to load carlton-state.json: ${e.message}`;
+    document.getElementById('now-intro').textContent = '';
+  }
+})();
 
 (async () => {
   try {
@@ -459,6 +666,7 @@ function barChart(container, rows, { labelKey, valueKey, formatValue = (v) => v.
   let profiles = [];
   let insightsBySlug = new Map();
   let sceneTagMeta = {};
+  let signalsBySlug = new Map();
   try {
     ({ places } = await getJSON('../data/places.json'));
     const { slugs: profiledSlugs } = await getJSON('../data/place-profiles/index.json');
@@ -477,6 +685,13 @@ function barChart(container, rows, { labelKey, valueKey, formatValue = (v) => v.
     sceneTagMeta = insights.scene_tags;
   } catch (e) {
     console.warn(`Failed to load review-insights.json: ${e.message}`);
+  }
+
+  try {
+    const signals = await getJSON('../data/review-signals.json');
+    signalsBySlug = new Map(signals.per_place.map((s) => [s.slug, s]));
+  } catch (e) {
+    console.warn(`Failed to load review-signals.json: ${e.message}`);
   }
 
   if (places.length) {
@@ -561,7 +776,12 @@ function barChart(container, rows, { labelKey, valueKey, formatValue = (v) => v.
       card.dataset.name = p.name.toLowerCase();
       card.dataset.category = group;
       card.innerHTML = `
-        <h3>${escapeHtml(p.name)}<span class="review-count">${p.review_count} reviews</span></h3>
+        <h3>${escapeHtml(p.name)}
+          <div class="card-actions">
+            <span class="review-count">${p.review_count} reviews</span>
+            <button class="btn-mono discord-toggle" type="button">🃏 Discord</button>
+          </div>
+        </h3>
         ${buildTagsHtml(insightsBySlug.get(p.slug), sceneTagMeta)}
         <p class="who"><strong>Who goes there</strong> — ${escapeHtml(iv.who_goes_there ?? '—')}</p>
         <p class="atmosphere"><strong>Atmosphere</strong> — ${escapeHtml(iv.atmosphere ?? '—')}</p>
@@ -577,8 +797,35 @@ function barChart(container, rows, { labelKey, valueKey, formatValue = (v) => v.
           </div>
         </div>
         ${iv.notable_quotes?.[0] ? `<blockquote class="place-quote">"${escapeHtml(iv.notable_quotes[0])}"</blockquote>` : ''}
+        <div class="discord-embed-preview" hidden></div>
       `;
       placesEl.appendChild(card);
+
+      const toggleBtn = card.querySelector('.discord-toggle');
+      const previewEl = card.querySelector('.discord-embed-preview');
+      let embed = null;
+      toggleBtn.addEventListener('click', () => {
+        if (!previewEl.hidden) {
+          previewEl.hidden = true;
+          toggleBtn.classList.remove('active');
+          return;
+        }
+        if (!embed) {
+          const place = placesBySlug.get(p.slug);
+          embed = buildDiscordEmbed(place, p, insightsBySlug.get(p.slug), sceneTagMeta, signalsBySlug.get(p.slug));
+          const copyBtn = `<button class="btn-mono discord-copy" type="button">Copy embed JSON</button>`;
+          previewEl.innerHTML = renderDiscordEmbed(embed) + copyBtn;
+          previewEl.querySelector('.discord-copy').addEventListener('click', async () => {
+            const copy = previewEl.querySelector('.discord-copy');
+            await navigator.clipboard.writeText(JSON.stringify({ embeds: [embed] }, null, 2));
+            copy.textContent = 'Copied!';
+            setTimeout(() => { copy.textContent = 'Copy embed JSON'; }, 1500);
+          });
+        }
+        previewEl.hidden = false;
+        toggleBtn.classList.add('active');
+      });
+
       return card;
     });
 

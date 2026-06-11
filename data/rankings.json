@@ -1,7 +1,7 @@
 {
   "_comment": "Top-level index of every '#1 in category' finding for Carlton, VIC. Each entry points to the source file with full detail. Regenerate the 'live' entries with scripts/fetch-clue-data.mjs.",
   "suburb": "Carlton, VIC 3053",
-  "last_updated": "2026-06-11",
+  "last_updated": "2026-06-12",
   "rankings": [
     {
       "category": "population (postcode 3053)",
@@ -170,6 +170,18 @@
       "value": "AUD 800.6M across 253 building permits — led by a $77.3M mixed-use residential build at 482-492 Drummond St, plus $46.8M for new student accommodation at 4-12 Leicester Place",
       "kind": "live",
       "source_file": "development-pipeline.json#summary"
+    },
+    {
+      "category": "category with the strongest 1-year reputation trend (Google reviews)",
+      "value": "Food & Drink is the only category improving — average rating trend +0.13 over the past year (n=38 places with full review history). Shopping is the steepest decliner at -0.44 (n=22), followed by Health & Beauty at -0.36 (n=22)",
+      "kind": "live",
+      "source_file": "review-signals.json#rankings.category_trends"
+    },
+    {
+      "category": "destination vs. foot-traffic-driven places — rating & reputation trend",
+      "value": "Foot-traffic-driven places (19, mostly evening restaurants/bars on Lygon St) rate higher on average (4.30★) but their reputation is declining (1-yr trend -0.434). Destination places (8, e.g. late-night convenience & bakeries with their own draw) rate lower (3.80★) but are trending up (+0.203)",
+      "kind": "live",
+      "source_file": "traffic-reputation-cross.json#groups"
     }
   ],
   "open_questions_for_next_pass": [

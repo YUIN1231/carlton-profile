@@ -7,6 +7,7 @@ node scripts\fetch-pedestrian-history.mjs >> logs\daily.log 2>&1
 node scripts\fetch-clue-data.mjs >> logs\daily.log 2>&1
 node scripts\fetch-building-permits.mjs >> logs\daily.log 2>&1
 node scripts\fetch-pedestrian-hourly-profile.mjs >> logs\daily.log 2>&1
+node scripts\build-carlton-state.mjs >> logs\daily.log 2>&1
 node scripts\snapshot-places.mjs >> logs\daily.log 2>&1
 node scripts\diff-snapshots.mjs >> logs\daily.log 2>&1
 node scripts\build-timeline.mjs >> logs\daily.log 2>&1

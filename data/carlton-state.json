@@ -1,8 +1,8 @@
 {
   "_description": "Carlton state snapshot — first layer of a longer-term 'town reproduction engine'. Combines latest-available sensor reads with historical hourly patterns and academic calendar context. Sensor reads are NOT real-time (see staleness_days); treat as 'most recent observed state', not 'right now'.",
-  "generated_at": "2026-06-11T12:39:31.744Z",
+  "generated_at": "2026-06-11T13:17:33.635Z",
   "melbourne_local_time": {
-    "hour": 22,
+    "hour": 23,
     "weekday": "Thursday",
     "dateStr": "2026-06-11"
   },
@@ -33,10 +33,10 @@
   },
   "pedestrian_estimate": {
     "source": "pedestrian-hourly-profile.json (2026-05)",
-    "melbourne_hour": 22,
+    "melbourne_hour": 23,
     "weekday": "Thursday",
     "is_weekend": false,
-    "expected_pedestrians_this_hour": 413.5483870967742,
+    "expected_pedestrians_this_hour": 191.51612903225805,
     "expected_daily_total": 4408.833333333333
   },
   "academic_calendar": {
